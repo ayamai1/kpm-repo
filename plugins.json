@@ -1,6 +1,225 @@
 {
   "plugins": [
     {
+      "id": "zwyQuietBurst",
+      "name": "QuietBurst",
+      "author": "@zwylair",
+      "version": "1.0.0",
+      "icon": "zwyPluginsIcons/14",
+      "description": "Plays the notification sound only once when someone sends a burst of messages in a row.\n\n> Requires **[ZwyLib](https://t.me/zwyPlugins/48)** v2.0.6 or greater!",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/zwyQuietBurst.plugin",
+      "hash": "c36cb0f9615b1b0f78e8d6554e1700bfcd3ba950cee87e61a627685742ef627f",
+      "app_version": ">=12.10.6",
+      "deps": [
+        "zwylib"
+      ],
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ]
+    },
+    {
+      "id": "touchwiz_artworks",
+      "name": "TouchWiz Artworks",
+      "author": "@Slucket",
+      "version": "1.0.0",
+      "description": "Ports TouchWiz Nature UX random player artworks to exteraGram",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/touchwiz_artworks.eaf",
+      "hash": "a75562faa3c89225d14bc9bb36efc062fc1b4ee6b8daa2c36918f629e288132a",
+      "app_version": ">=13.2.0",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ]
+    },
+    {
+      "id": "spoiler_gif",
+      "name": "Spoiler GIF",
+      "author": "@XPlugins_hub",
+      "version": "1.0R",
+      "icon": "XPlugin_etg/2",
+      "description": "Упрощает отправку GIF со спойлером, добавляя кнопку в меню удержания гифки",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/spoiler_gif.plugin",
+      "hash": "db1884dcb1fad11e437b525e4369a946d43bf2fd8ee1ed779fbcfe3cdbdde8d6",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ]
+    },
+    {
+      "id": "sn",
+      "name": "Spoiler Number",
+      "author": "@la_cringe",
+      "version": "1.0",
+      "icon": "LoreleiStickers/44",
+      "description": "Скрытие номера под спойлер как в Ayugram Desktop",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/sn.plugin",
+      "hash": "db1ccc3c5da8841aad869ea4838c62a81b2a6911f708bae1b7deab9c0ecaa0bc",
+      "app_version": ">=13.2.2",
+      "tags": [
+        [
+          "Informational",
+          "key_color_lightblue"
+        ]
+      ]
+    },
+    {
+      "id": "slowed_reverb",
+      "name": "Slowed + Reverb",
+      "author": "@stemulator",
+      "version": "1.0.0",
+      "icon": "equalize344/1",
+      "description": "Музыка в плеере играет в стиле slowed + reverb: замедление с понижением тона, реверберация, bass boost и эффект «под водой». Настройки запоминаются для каждого трека отдельно.\n\nSlowed + reverb for the music player: slow-down with a lower pitch, reverb, bass boost and an underwater effect. Settings are saved separately for each track.\n\n> Требуется / Requires **[ZwyLib](https://t.me/zwyPlugins/48)** 2.0.6+",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/slowed_reverb.plugin",
+      "hash": "7b6534ea6cd3879035155dca3e33f880fdf88bbf3bb566c9ebf7e2cb33d7554c",
+      "app_version": ">=13.1.1",
+      "deps": [
+        "zwylib"
+      ],
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ]
+    },
+    {
+      "id": "dancing_frog",
+      "name": "Dancing Frog",
+      "author": "@DeathSpank17",
+      "version": "1.6",
+      "icon": "exteraPlugins/1",
+      "description": "Танцующая жаба, которая гуляет по экрану (по кругу или по краю) и квакает при нажатии.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/dancing_frog.plugin",
+      "hash": "26febe8e48415457c33d18fbe0bd39fab2c2e9a575ecb3640bf0d5c561b7bc67",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Fun",
+          "key_avatar_background2Cyan"
+        ]
+      ]
+    },
+    {
+      "id": "sticker_conv",
+      "name": "Sticker Converter",
+      "author": "@stalnox",
+      "version": "1.3.0",
+      "icon": "DMJDuckX2/35",
+      "description": "Конвертирует любое фото/видео/GIF/стикер в стикеры .webm/.webp.\n\nОтветьте на медиа или стикер сообщением .webp/.webm",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/sticker_conv.plugin",
+      "hash": "c07ebb566822c4dac6eed0eaa7ed5b3dacecb1ea886a4ad55ca40b619ed1f462",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ]
+    },
+    {
+      "id": "ios_message_menu",
+      "name": "iOS Message Menu",
+      "author": "@nufxa",
+      "version": "1.3.4",
+      "icon": "exteraPlugins/1",
+      "description": "Контекстное меню сообщений в стиле iOS с живым размытием экрана, Liquid Glass списком, свайп-выбором и полной MD3-кастомизацией без изменения кнопок exteraGram.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/ios_message_menu.plugin",
+      "hash": "374fac3515c13112d728a066afc0d7bea182dea6304b6ae0dce2d440253cad9d",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ]
+    },
+    {
+      "id": "ios_chat_list",
+      "name": "iOS Chat List",
+      "author": "@nufxa",
+      "version": "1.4.0",
+      "icon": "exteraPlugins/1",
+      "description": "Мульти-свайпы по чатам с точной spring-физикой Telegram iOS 26 (круглые кнопки и классика, полный свайп с дотягом) и iOS Peek & Pop предпросмотр по зажатию с живым GPU-блюром и Liquid Glass меню.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/ios_chat_list.plugin",
+      "hash": "c7818f0d1b19a8031db55bb57c7941158838d3aaec3ea4142897f1508e1fb22a",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ]
+    },
+    {
+      "id": "headerly_m3e",
+      "name": "Headerly m3e",
+      "author": "@artgora_dev",
+      "version": "1.0.0",
+      "description": "Оформление заголовков и элементов интерфейса exteraGram в стиле Material 3 Expressive.\n\nПлавные формы, адаптивные цвета и живое прогрессивное размытие. Headerly преображает шапки чатов и каналов, панель главного экрана, вкладки папок и другие элементы, сохраняя привычный интерфейс Telegram.\n\nНастраивайте оформление под себя, выбирая подходящие элементы и эффекты.\n\n**После применения плагина перезапустите приложение.**",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/headerly_m3e.eaf",
+      "hash": "696b8af2a02fcdbc13f3b84b1acc5c25084f7b0208d771555097cef1768521ba",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ]
+    },
+    {
+      "id": "glass_touch",
+      "name": "Glass Touch",
+      "author": "@vibecodersnotes, Claude",
+      "version": "1.0",
+      "icon": "glasstouch/0",
+      "description": "Тактильный Telegram: стеклянные анимации нажатий, переходов, выделения сообщений, меню и жеста «назад».",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/glass_touch.plugin",
+      "hash": "203a312127f149b09c92dda0a0efc87c85734926f2451c5ed308ffc88ee68f15",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ]
+    },
+    {
+      "id": "meeow_reswaga",
+      "name": "reSwaga",
+      "author": "@meeownnews",
+      "version": "2.1.0",
+      "icon": "remusic/7",
+      "description": "Плагин для отправки карточек и аудиофайлов треков что вы сейчас слушаете",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/meeow_reswaga.eaf",
+      "hash": "4efbcd287fe773c2f4ead6e2f85e18839195aa19ccc916a2e71d3e02ef6d66bf",
+      "app_version": ">=12.9.0",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ],
+      "versions": {
+        "2.0.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/meeow_reswaga/meeow_reswaga_v2.0.0.eaf"
+        },
+        "2.0.1": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/meeow_reswaga/meeow_reswaga_v2.0.1.eaf"
+        },
+        "2.0.2": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/meeow_reswaga/meeow_reswaga_v2.0.2.eaf"
+        }
+      }
+    },
+    {
       "id": "auto_proxy_collector",
       "name": "Proxy Collector",
       "author": "@EvilHotDead",
@@ -6384,31 +6603,6 @@
           "key_avatar_backgroundViolet"
         ]
       ]
-    },
-    {
-      "id": "meeow_reswaga",
-      "name": "reSwaga",
-      "author": "@meeownnews",
-      "version": "2.0.2",
-      "icon": "remusic/7",
-      "description": "Плагин для отправки карточек и аудиофайлов треков что вы сейчас слушаете",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/meeow_reswaga.eaf",
-      "hash": "6f10f6805b2e02c51348ac21d3b84552935bf44aaee294ac74f36368a8420c28",
-      "app_version": ">=12.9.0",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ],
-      "versions": {
-        "2.0.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/meeow_reswaga/meeow_reswaga_v2.0.0.eaf"
-        },
-        "2.0.1": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/meeow_reswaga/meeow_reswaga_v2.0.1.eaf"
-        }
-      }
     },
     {
       "id": "boykisser_meow",
