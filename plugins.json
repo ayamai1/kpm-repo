@@ -1,6 +1,34 @@
 {
   "plugins": [
     {
+      "id": "music_player_actions_cactus",
+      "name": "Music Player Actions",
+      "author": "@CactusPlugins | @exteraFeatures",
+      "version": "1.5.5",
+      "icon": "CactusPlugins/1",
+      "description": "Actions for controlling the music player + control of music playing outside Telegram",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/music_player_actions_cactus.plugin",
+      "hash": "f1f274792ee4b795a86043c0706971b7f8b1c87b4445b4b9706577ed9f78dccd",
+      "app_version": ">=12.10.6",
+      "tags": [
+        [
+          "Informational",
+          "key_color_lightblue"
+        ]
+      ],
+      "versions": {
+        "1.3.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/music_player_actions_cactus/music_player_actions_cactus_v1.3.0.plugin"
+        },
+        "1.4.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/music_player_actions_cactus/music_player_actions_cactus_v1.4.0.plugin"
+        },
+        "1.5.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/music_player_actions_cactus/music_player_actions_cactus_v1.5.0.plugin"
+        }
+      }
+    },
+    {
       "id": "zwyQuietBurst",
       "name": "QuietBurst",
       "author": "@zwylair",
@@ -3073,31 +3101,6 @@
           "key_avatar_backgroundViolet"
         ]
       ]
-    },
-    {
-      "id": "music_player_actions_cactus",
-      "name": "Music Player Actions",
-      "author": "@CactusPlugins | @exteraFeatures",
-      "version": "1.5.0",
-      "icon": "CactusPlugins/1",
-      "description": "Actions for controlling the music player + control of music playing outside Telegram",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/music_player_actions_cactus.plugin",
-      "hash": "6b6ace5c75aa547318173f20b89fdbf13c7680d66488c091f020e1a541a27289",
-      "app_version": ">=12.10.6",
-      "tags": [
-        [
-          "Informational",
-          "key_color_lightblue"
-        ]
-      ],
-      "versions": {
-        "1.3.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/music_player_actions_cactus/music_player_actions_cactus_v1.3.0.plugin"
-        },
-        "1.4.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/music_player_actions_cactus/music_player_actions_cactus_v1.4.0.plugin"
-        }
-      }
     },
     {
       "id": "mini_app_float",
