@@ -1,6 +1,28 @@
 {
   "plugins": [
     {
+      "id": "sticky_notes_overlay",
+      "name": "Sticky Notes Native",
+      "author": "@the_kubicki | @mr_Vestr",
+      "version": "4.0.0",
+      "icon": "UtyaDuck/26",
+      "description": "Плавающие заметки внутри Telegram",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/sticky_notes_overlay.plugin",
+      "hash": "b3ac39e7f70c22b6988eedbd5f3ddd3924f236bc8ab5d31306078ce56d9eb25e",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ],
+      "versions": {
+        "3.4.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/sticky_notes_overlay/sticky_notes_overlay_v3.4.0.plugin"
+        }
+      }
+    },
+    {
       "id": "currency_lens",
       "name": "Currency Lens",
       "author": "@rz3nx | @Sub5Plugins",
@@ -6938,23 +6960,6 @@
           "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/sync_powersaver/sync_powersaver_v2.0_1.plugin"
         }
       }
-    },
-    {
-      "id": "sticky_notes_overlay",
-      "name": "Sticky Notes Native",
-      "author": "@the_kubick  @mr_Vestr",
-      "version": "3.4.0",
-      "icon": "UtyaDuck/26",
-      "description": "Плавающие заметки поверх Telegram",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/sticky_notes_overlay.plugin",
-      "hash": "ae95de019f36de371c3f3b2b1ae33f78c5025a246cfef5e06e1ab6f8dedda71e",
-      "app_version": ">=12.1.1",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ]
     },
     {
       "id": "OCR_2_Clip",
