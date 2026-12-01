@@ -1,6 +1,31 @@
 {
   "plugins": [
     {
+      "id": "murintranslator",
+      "name": "Murin Language",
+      "author": "@Em_Apbyz, @drunsoft",
+      "version": "2.0",
+      "icon": "msg_smile2",
+      "description": "Муринский язык v2.0: -ость, склонения, опечатки, мемы, перевод сообщений и фильтры чатов.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/murintranslator.plugin",
+      "hash": "ce40cf62280ac2dd0f5731e275500b00b2779adf7c51c728da97b9c337f747df",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Fun",
+          "key_avatar_background2Cyan"
+        ]
+      ],
+      "versions": {
+        "1.2": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/murintranslator/murintranslator_v1.2.plugin"
+        },
+        "1.3": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/murintranslator/murintranslator_v1.3.plugin"
+        }
+      }
+    },
+    {
       "id": "zwylib",
       "name": "ZwyLib",
       "author": "@zwylair",
@@ -10997,28 +11022,6 @@
       "versions": {
         "1.0.0": {
           "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/voice_relay/voice_relay_v1.0.0.plugin"
-        }
-      }
-    },
-    {
-      "id": "murintranslator",
-      "name": "Murin Language",
-      "author": "@Em_Apbyz, @drunsoft",
-      "version": "1.3",
-      "icon": "msg_smile2",
-      "description": "Превращает обычный текст в муринский язык с -остью и мемами.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/murintranslator.plugin",
-      "hash": "c4f0afee6ecb9b8e635c1a30050e4a9b3018dfebeb26c038a5dee54601b940fc",
-      "app_version": ">=11.12.0",
-      "tags": [
-        [
-          "Fun",
-          "key_avatar_background2Cyan"
-        ]
-      ],
-      "versions": {
-        "1.2": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/murintranslator/murintranslator_v1.2.plugin"
         }
       }
     },
