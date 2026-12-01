@@ -1,6 +1,23 @@
 {
   "plugins": [
     {
+      "id": "currency_lens",
+      "name": "Currency Lens",
+      "author": "@rz3nx | @Sub5Plugins",
+      "version": "1.0.0",
+      "icon": "sub5plugins/1",
+      "description": "Подсвечивает цены в сообщениях, подписях и описаниях. Тап — пересчёт в твою валюту, удержание сообщения — все суммы сразу.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/currency_lens.plugin",
+      "hash": "dcbd5fe6df963a0b3f3f8c1a80281f78c1a8a54f4145e5eb6e5c88454758eb40",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Messages",
+          "key_avatar_backgroundGreen"
+        ]
+      ]
+    },
+    {
       "id": "murintranslator",
       "name": "Murin Language",
       "author": "@Em_Apbyz, @drunsoft",
