@@ -1,6 +1,107 @@
 {
   "plugins": [
     {
+      "id": "inline_reply",
+      "name": "Inline Reply",
+      "author": "@dekma0091 && @DefinitelyNotDekma",
+      "version": "1.0",
+      "icon": "pixelcamera/17",
+      "description": "Инлайн блок ответа с фиксацией скролла и красивыми анимками, идея с Telegram Designers",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/inline_reply.plugin",
+      "hash": "a399596312b2bd0b170afd54f8b74c16454f3ed2a947188c49eb1ded8130e61d",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ]
+    },
+    {
+      "id": "forward_plus",
+      "name": "Forward Plus",
+      "author": "@zxplugins",
+      "version": "1.0",
+      "icon": "UtyaDuckFull/37",
+      "description": "Редактирование пересылаемых сообщений, ответ при пересылке и скрепка при вводе.\nEdit forwarded messages, reply while forwarding, and keep the attach button while typing.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/forward_plus.plugin",
+      "hash": "96a49b68c30144a8a004cd1b34a82b5c1408a5c12b73fff9d4e62d4661af892d",
+      "app_version": ">=13.2.2",
+      "tags": [
+        [
+          "Informational",
+          "key_color_lightblue"
+        ]
+      ]
+    },
+    {
+      "id": "seasons_flow",
+      "name": "Seasons Flow",
+      "author": "@exteraFlow",
+      "version": "2.0.0",
+      "icon": "ForPlugin/0",
+      "description": "🌸 Атмосферные эффекты и сезонный декор интерфейса для exteraGram и AyuGram.\n\n✨ 6 тем частиц: Зима (снег и снежинки), Весна (лепестки сакуры), Осень (листья), Космос (звёзды), Романтика (сердечки) и Непогода (дождь).\n📱 Физика наклона: частицы реагируют на наклон телефона через датчик гравитации.\n⚡ Высокая оптимизация: запечённые спрайты и статичный декор — стабильно высокий FPS при скролле и бережный расход батареи.\n🎄 Декор панелей: снежные шапки, гирлянды, сосульки и морозная обводка (идея декора: @coshize).",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/seasons_flow.plugin",
+      "hash": "c03aebaefe94faeed774ec07990f58664df30b668bd2b178032df1aaa8362bda",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ]
+    },
+    {
+      "id": "hide_bots_blacklist",
+      "name": "Hide Bots in Blacklist",
+      "author": "@thefantiq",
+      "version": "1.0",
+      "description": "скрывает ботов из черного списка",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/hide_bots_blacklist.plugin",
+      "hash": "94ef5232fa03a95bf9d6bcee35ddd8b1aecb24c0d77cdb4487eb4a205814cef2",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ]
+    },
+    {
+      "id": "tl_split_screen",
+      "name": "TL Split Screen",
+      "author": "@Toolgool",
+      "version": "1.0.0",
+      "icon": "TLplugins/7",
+      "description": "Позволяет открыть два чата на одном экране. Можно читать и отправлять сообщения в обоих чатах, менять их размер и расположение.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/tl_split_screen.plugin",
+      "hash": "1154ba59def21f99792ff2e5c24a61aee8b01ba036b568a584e115302f4ea3ce",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ]
+    },
+    {
+      "id": "swipe_reaction_carousel",
+      "name": "Swipe Reaction Carousel",
+      "author": "@arthonek & ClaudeAI & GeminiAI",
+      "version": "1.0.0",
+      "icon": "MejMej111/11",
+      "description": "Удержание на быстрой реакции в карусели свайпа открывает карусель реакций.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/swipe_reaction_carousel.plugin",
+      "hash": "5740003395d83ff4d0e095cd71882e2e229e409393efa8ea5ce11068f400c200",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ]
+    },
+    {
       "id": "kangel_plugins_manager",
       "name": "Kangel Plugins Manager",
       "author": "@KangelPluginsManager",
