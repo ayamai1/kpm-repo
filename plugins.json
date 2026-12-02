@@ -1,6 +1,28 @@
 {
   "plugins": [
     {
+      "id": "message_tags",
+      "name": "Local Tags",
+      "author": "@venerr",
+      "version": "1.1.0",
+      "icon": "PusheenFull/37",
+      "description": "Add local tags to any message and search them per chat",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/message_tags.plugin",
+      "hash": "5fe1f1e13fe1a680837879783661b7655bc2358927e5a213aabde278641d3283",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ],
+      "versions": {
+        "1.0.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/message_tags/message_tags_v1.0.0.plugin"
+        }
+      }
+    },
+    {
       "id": "settings_deeplinks",
       "name": "Settings Deeplinks",
       "author": "@dekma0091 && @DefinitelyNotDekma",
@@ -10086,23 +10108,6 @@
           "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/whyfantiq_lyricsplus_plugin/whyfantiq_lyricsplus_plugin_v2.1.0.plugin"
         }
       }
-    },
-    {
-      "id": "message_tags",
-      "name": "Local Tags",
-      "author": "@venerr",
-      "version": "1.0.0",
-      "icon": "PusheenFull/37",
-      "description": "Add local tags to any message and search them per chat",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/message_tags.plugin",
-      "hash": "128e98f32a2a615a40e64b08881c1c5974448ee420c98ce2fe0c9b0822fc0924",
-      "app_version": ">=12.5.1",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ]
     },
     {
       "id": "channel_autoread",
