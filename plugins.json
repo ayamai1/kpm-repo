@@ -1,6 +1,65 @@
 {
   "plugins": [
     {
+      "id": "side_panel",
+      "name": "Chats Menu",
+      "author": "@d1zzy412 • @d1zplug",
+      "version": "3.5.1",
+      "icon": "madokamoustache_by_fStikBot/0",
+      "description": "RU: боковая панель и плавающая кнопка для быстрого доступа к чатам.\nEN: side panel and floating button for quick chat access.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/side_panel.plugin",
+      "hash": "1b099f4425458ed487489250cd1959753ec7552d4701bf8d8f306eb211c6fbfe",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ],
+      "versions": {
+        "1.0.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/side_panel/side_panel_v1.0.0.plugin"
+        },
+        "2.1.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/side_panel/side_panel_v2.1.0.plugin"
+        },
+        "2.5.3": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/side_panel/side_panel_v2.5.3.plugin"
+        },
+        "2.9.1": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/side_panel/side_panel_v2.9.1.plugin"
+        },
+        "3.2.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/side_panel/side_panel_v3.2.0.plugin"
+        }
+      }
+    },
+    {
+      "id": "whyfantiq_lyricsplus_plugin",
+      "name": "LyricsPlus",
+      "author": "@thefantiq",
+      "version": "3.1",
+      "icon": "whyPlugins/4",
+      "description": "**Плагин для просмотра текста песен.**\n\n**Источники:** LiriQo, LRCLIB, Genius, Karalyr и Lyrics.ovh",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/whyfantiq_lyricsplus_plugin.plugin",
+      "hash": "b4f2bd0ecdd19c5fb9ffa236ddb15c236b71bc11a155d6ab05126ac484f304fa",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ],
+      "versions": {
+        "2.1.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/whyfantiq_lyricsplus_plugin/whyfantiq_lyricsplus_plugin_v2.1.0.plugin"
+        },
+        "2.1.1": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/whyfantiq_lyricsplus_plugin/whyfantiq_lyricsplus_plugin_v2.1.1.plugin"
+        }
+      }
+    },
+    {
       "id": "message_tags",
       "name": "Local Tags",
       "author": "@venerr",
@@ -2424,37 +2483,6 @@
       "versions": {
         "1.0.0": {
           "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/atmospheric_snow/atmospheric_snow_v1.0.0.plugin"
-        }
-      }
-    },
-    {
-      "id": "side_panel",
-      "name": "Chats Menu",
-      "author": "@d1zzy412 • @d1zplug",
-      "version": "3.2.0",
-      "icon": "madokamoustache_by_fStikBot/0",
-      "description": "RU: быстрый доступ к чатам через боковую панель/плавающую кнопку.\nEN: quick access to chats through the side panel/floating button.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/side_panel.plugin",
-      "hash": "105989fc0af1333ca68c05ae2fb9b73f3ece2262e1521ed0b8e7561dedb2bddf",
-      "app_version": ">=12.10.6",
-      "tags": [
-        [
-          "Customization",
-          "key_avatar_backgroundViolet"
-        ]
-      ],
-      "versions": {
-        "1.0.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/side_panel/side_panel_v1.0.0.plugin"
-        },
-        "2.1.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/side_panel/side_panel_v2.1.0.plugin"
-        },
-        "2.5.3": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/side_panel/side_panel_v2.5.3.plugin"
-        },
-        "2.9.1": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/side_panel/side_panel_v2.9.1.plugin"
         }
       }
     },
@@ -10084,28 +10112,6 @@
         },
         "1.1.0": {
           "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/hide_members_count/hide_members_count_v1.1.0.plugin"
-        }
-      }
-    },
-    {
-      "id": "whyfantiq_lyricsplus_plugin",
-      "name": "LyricsPlus",
-      "author": "@whyfantiq",
-      "version": "2.1.1",
-      "icon": "whyPlugins/4",
-      "description": "Плагин для просмотра текста песен.\n**Чтобы открыть текст** нажмите на три точки в плеере → «Показать текст». Двойной тап по строке перематывает трек.\n\n**Источники:** LRCLIB и Genius",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/whyfantiq_lyricsplus_plugin.plugin",
-      "hash": "5bbd337eeac07f2c503896be9eb90163adf69ff07a483d6d6953bd769db412b1",
-      "app_version": ">=11.12.1",
-      "tags": [
-        [
-          "Customization",
-          "key_avatar_backgroundViolet"
-        ]
-      ],
-      "versions": {
-        "2.1.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/whyfantiq_lyricsplus_plugin/whyfantiq_lyricsplus_plugin_v2.1.0.plugin"
         }
       }
     },
