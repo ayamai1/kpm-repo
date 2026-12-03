@@ -1,6 +1,23 @@
 {
   "plugins": [
     {
+      "id": "tweaklet",
+      "name": "Tweaklet",
+      "author": "@akresik",
+      "version": "1.2.0",
+      "icon": "Catz5Emoji/2",
+      "description": "Набор различных твиков в одном плагине. Каждый твик включается отдельно в настройках плагина.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/tweaklet.eaf",
+      "hash": "f42496d051615d2b0439ef74d7f4d55386dbfecbf73382329c10d8498a315654",
+      "app_version": ">=13.2.2",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ]
+    },
+    {
       "id": "player_below",
       "name": "Player+",
       "author": "@Kcharter",
