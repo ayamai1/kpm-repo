@@ -1,6 +1,23 @@
 {
   "plugins": [
     {
+      "id": "ForwardTools",
+      "name": "转发专用工具",
+      "author": "@Norden9527",
+      "version": "1.0.0",
+      "icon": "PhoebeX/2",
+      "description": "无引用转发、隐藏说明、静默转发与转发说明编辑",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/ForwardTools.plugin",
+      "hash": "b488f0b4cb709ca525cb4cddffa1ceffd4e5bed7939a020f6db7241c00494329",
+      "app_version": ">=12.5.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ]
+    },
+    {
       "id": "tweaklet",
       "name": "Tweaklet",
       "author": "@akresik",
