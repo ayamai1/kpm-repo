@@ -1,6 +1,28 @@
 {
   "plugins": [
     {
+      "id": "pills_row_etg",
+      "name": "search pills [etg fork]",
+      "author": "@d1zzy412 • @d1zplug | orig: @huecoder",
+      "version": "1.7.2",
+      "icon": "pillsrow_by_W1fmaSnc23f0akxcmbot/0",
+      "description": "replaces the search bar with an expanded Pill Stack featuring widgets",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/pills_row_etg.plugin",
+      "hash": "30bb353fe597f58c4f9f50b1ab75252898a6b1fd0321ef1a351a993d46d1053f",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ],
+      "versions": {
+        "1.7.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/pills_row_etg/pills_row_etg_v1.7.0.plugin"
+        }
+      }
+    },
+    {
       "id": "ForwardTools",
       "name": "转发专用工具",
       "author": "@Norden9527",
@@ -1141,23 +1163,6 @@
           "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/material_settings_list/material_settings_list_v1.1.0.plugin"
         }
       }
-    },
-    {
-      "id": "pills_row_etg",
-      "name": "search pills [etg fork]",
-      "author": "@d1zzy412 • @d1zplug | orig: @huecoder",
-      "version": "1.7.0",
-      "icon": "pillsrow_by_W1fmaSnc23f0akxcmbot/0",
-      "description": "replaces the search bar with an expanded Pill Stack featuring widgets",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/pills_row_etg.plugin",
-      "hash": "8956aac8121ecc40b4475485009926341bc6d281f894b2f0269baa595ba22d5e",
-      "app_version": ">=13.1.1",
-      "tags": [
-        [
-          "Customization",
-          "key_avatar_backgroundViolet"
-        ]
-      ]
     },
     {
       "id": "wallet_bank_cards",
