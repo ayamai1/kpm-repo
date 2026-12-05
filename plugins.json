@@ -1,6 +1,37 @@
 {
   "plugins": [
     {
+      "id": "auto_read",
+      "name": "Auto Read",
+      "author": "~GRED~(@GREDpl) модификация от @l_Nuril_l и Е̷в̷г̷е̷н̷и̷й̷ ",
+      "version": "2.3",
+      "icon": "exteraPlugins/0",
+      "description": "Авто-чтение выбранных чатов, папок и тем форумов в рабработке так так же участвовали @l_Nuril_l и Е̷в̷г̷е̷н̷и̷й̷.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/auto_read.plugin",
+      "hash": "b01ff710d0f61f19be75b3236f41e93a2d2322bfd0754eb292183f782cbb58cd",
+      "app_version": ">=11.12.0",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ],
+      "versions": {
+        "2.0.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/auto_read/auto_read.plugin"
+        },
+        "1.0.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/auto_read/auto_read_v1.0.0.plugin"
+        },
+        "2.1": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/auto_read/auto_read_v2.1.plugin"
+        },
+        "2.2": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/auto_read/auto_read_v2.2.plugin"
+        }
+      }
+    },
+    {
       "id": "pills_row_etg",
       "name": "search pills [etg fork]",
       "author": "@d1zzy412 • @d1zplug | orig: @huecoder",
@@ -1602,34 +1633,6 @@
           "key_avatar_background2Orange"
         ]
       ]
-    },
-    {
-      "id": "auto_read",
-      "name": "Auto Read",
-      "author": "~GRED~(@GREDpl) модификацияот @l_Nuril_l",
-      "version": "2.2",
-      "icon": "exteraPlugins/0",
-      "description": "Авто-чтение выбранных чатов, папок и тем форумов.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/auto_read.plugin",
-      "hash": "f6d27ea04d4fe37acb92b2712929fce17c76a18d1d60124c63e44fb089696a78",
-      "app_version": ">=11.12.0",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ],
-      "versions": {
-        "2.0.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/auto_read/auto_read.plugin"
-        },
-        "1.0.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/auto_read/auto_read_v1.0.0.plugin"
-        },
-        "2.1": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/auto_read/auto_read_v2.1.plugin"
-        }
-      }
     },
     {
       "id": "lastfm",
