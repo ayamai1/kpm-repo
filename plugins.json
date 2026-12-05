@@ -1,6 +1,48 @@
 {
   "plugins": [
     {
+      "id": "petpet",
+      "name": "petpet",
+      "author": "@limeplug",
+      "version": "1.0.9",
+      "icon": "masquernya/14",
+      "description": "Создает гифку где рука гладит аватарку, фото или стикер и отправляет ее в текущий чат",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/petpet.plugin",
+      "hash": "d276d702f3b19f6e7783fa3e65a14c65d1319d5c5ecd423a6285f2e85ba92ce7",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Messages",
+          "key_avatar_backgroundGreen"
+        ]
+      ],
+      "versions": {
+        "1.1.2": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/petpet/petpet_v1.1.2_1.plugin"
+        },
+        "1.0.6": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/petpet/petpet_v1.0.6.plugin"
+        }
+      }
+    },
+    {
+      "id": "quanta",
+      "name": "Quanta!",
+      "author": "@luvztroy",
+      "version": "1.0.0",
+      "icon": "luvztroyIcons/0",
+      "description": "Tweak it like we intended!",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/quanta.eaf",
+      "hash": "e5a025e289047203e2b02ce0e8a9a210f0418af71f5e6a7fb49993d2cb738b54",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ]
+    },
+    {
       "id": "lcvw",
       "name": "Logcat Viewer",
       "author": "@jaxbastard | Fork by @pyginx & @MLPlugins",
@@ -7017,28 +7059,6 @@
           "key_avatar_backgroundViolet"
         ]
       ]
-    },
-    {
-      "id": "petpet",
-      "name": "petpet",
-      "author": "@limeplug",
-      "version": "1.0.6",
-      "icon": "masquernya/14",
-      "description": "Creates a petpet gif from avatars, photos, stickers, or image URLs",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/petpet.plugin",
-      "hash": "c862230a83cd1fc177c3e8fa3dfea9f5eb33462b73f4dc438445aa8f6586626a",
-      "app_version": ">=12.5.1",
-      "tags": [
-        [
-          "Messages",
-          "key_avatar_backgroundGreen"
-        ]
-      ],
-      "versions": {
-        "1.1.2": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/petpet/petpet_v1.1.2_1.plugin"
-        }
-      }
     },
     {
       "id": "animtou",
