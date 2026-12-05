@@ -1,6 +1,28 @@
 {
   "plugins": [
     {
+      "id": "quanta",
+      "name": "Quanta!",
+      "author": "@luvztroy",
+      "version": "1.0.1",
+      "icon": "luvztroyIcons/0",
+      "description": "Tweak it like we intended!",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/quanta.eaf",
+      "hash": "ce6ae539c48927b7819e33d696c6b85bd68e86ce11aecb937a2bd16f8949c1c2",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ],
+      "versions": {
+        "1.0.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/quanta/quanta_v1.0.0.eaf"
+        }
+      }
+    },
+    {
       "id": "petpet",
       "name": "petpet",
       "author": "@limeplug",
@@ -24,23 +46,6 @@
           "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/petpet/petpet_v1.0.6.plugin"
         }
       }
-    },
-    {
-      "id": "quanta",
-      "name": "Quanta!",
-      "author": "@luvztroy",
-      "version": "1.0.0",
-      "icon": "luvztroyIcons/0",
-      "description": "Tweak it like we intended!",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/quanta.eaf",
-      "hash": "e5a025e289047203e2b02ce0e8a9a210f0418af71f5e6a7fb49993d2cb738b54",
-      "app_version": ">=13.1.1",
-      "tags": [
-        [
-          "Customization",
-          "key_avatar_backgroundViolet"
-        ]
-      ]
     },
     {
       "id": "lcvw",
