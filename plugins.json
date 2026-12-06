@@ -1,6 +1,28 @@
 {
   "plugins": [
     {
+      "id": "unlimited_rounds",
+      "name": "Unlimited Rounds",
+      "author": "@Vernyak6",
+      "version": "1.1",
+      "icon": "UtyaDuckFull/21",
+      "description": "Убирает ограничение на длительность кружка, а затем отправляет его несколькими частями",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/unlimited_rounds.plugin",
+      "hash": "ba41823feb96b0703eaa48372274175c35a2aa3d7d7f6471bcec2b9adb5cec16",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ],
+      "versions": {
+        "1.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/unlimited_rounds/unlimited_rounds_v1.0.plugin"
+        }
+      }
+    },
+    {
       "id": "quanta",
       "name": "Quanta!",
       "author": "@luvztroy",
@@ -1840,23 +1862,6 @@
         [
           "Customization",
           "key_avatar_backgroundViolet"
-        ]
-      ]
-    },
-    {
-      "id": "unlimited_rounds",
-      "name": "Unlimited Rounds",
-      "author": "@Vernyak6",
-      "version": "1.0",
-      "icon": "UtyaDuckFull/21",
-      "description": "Убирает ограничение на длительность кружка, а затем отправляет его несколькими частями",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/unlimited_rounds.plugin",
-      "hash": "214569834ba0826f704ff01677954c2a98ef3b6f30664093f8f31c0be41e4cfa",
-      "app_version": ">=12.10.6",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
         ]
       ]
     },
