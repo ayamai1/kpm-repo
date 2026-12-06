@@ -1,6 +1,31 @@
 {
   "plugins": [
     {
+      "id": "songlinker",
+      "name": "Song Linker",
+      "author": "@kotilnyaplugins",
+      "version": "2.0.0",
+      "icon": "Konataizumi0_by_fStikBot/6",
+      "description": "Converts a link into hypertext.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/songlinker.plugin",
+      "hash": "a49be75c11c376346782f063db9d054714d4ae9d66ccecc07ed228f8466029db",
+      "app_version": ">=13.2.2",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ],
+      "versions": {
+        "1.0.2": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/songlinker/songlinker_v1.0.2.plugin"
+        },
+        "1.0.4": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/songlinker/songlinker_v1.0.4.plugin"
+        }
+      }
+    },
+    {
       "id": "plugin_guard",
       "name": "Plugin Guard",
       "author": "@dekma0091 && @DefinitelyNotDekma",
@@ -6175,28 +6200,6 @@
         },
         "2.8.0": {
           "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/audiovizualizer_plugin/audiovizualizer_plugin_v2.8.0.plugin"
-        }
-      }
-    },
-    {
-      "id": "songlinker",
-      "name": "Song Linker",
-      "author": "@thrzxd • @kotilnya",
-      "version": "1.0.4",
-      "icon": "Konataizumi0_by_fStikBot/6",
-      "description": "Converts a link into hypertext.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/songlinker.plugin",
-      "hash": "19317876f6d86a7a81fd63773ff422292b1db1e529d7799caeb5df7c2366f0b1",
-      "app_version": ">=12.10.6",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ],
-      "versions": {
-        "1.0.2": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/songlinker/songlinker_v1.0.2.plugin"
         }
       }
     },
