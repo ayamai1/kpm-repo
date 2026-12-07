@@ -1,6 +1,26 @@
 {
   "plugins": [
     {
+      "id": "zwyCompactPlugins",
+      "name": "CompactPlugins",
+      "author": "@zwylair",
+      "version": "1.0.0",
+      "icon": "zwyPluginsIcons/12",
+      "description": "Hides plugin descriptions in the plugins list and adds a button to expand them.\n\n> Requires **[ZwyLib](https://t.me/zwyPlugins/48)** v2.0.6 or greater!",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/zwyCompactPlugins.plugin",
+      "hash": "4fde9970a08de994a62de45168b228db9c1fab43f361bc7921f5eb032690239d",
+      "app_version": ">=12.10.6",
+      "deps": [
+        "zwylib"
+      ],
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ]
+    },
+    {
       "id": "photo_studio",
       "name": "PhotoStudio",
       "author": "@Dkaq1",
