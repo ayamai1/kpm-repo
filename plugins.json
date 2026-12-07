@@ -1,6 +1,28 @@
 {
   "plugins": [
     {
+      "id": "photo_studio",
+      "name": "PhotoStudio",
+      "author": "@Dkaq1",
+      "version": "2.2.0",
+      "icon": "vnbkjdfhgjkdfhg/0",
+      "description": "Быстрый встроенный редактор фото и видео внутри Telegram. Фото: замазка прямоугольниками (пиксели, размытие, цвет фона, чёрный блок, шум), 14 фильтров, свет, кадрирование, поворот, очистка EXIF и спойлер. Видео: 5 стилей замазки на кадре, обрезка на одной полосе времени и по кадрам, кадрирование, удаление звука, спойлер и сохранение в исходном качестве (MP4, HEVC, GIF). Нажмите волшебную палочку в предпросмотре или выберите «Открыть в PhotoStudio» в меню сообщения.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/photo_studio.eaf",
+      "hash": "794e2efceba9d7ff71e273509a1aab2aef84bc8f5db6c0bed230d90ef2094727",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ],
+      "versions": {
+        "2.1.4": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/photo_studio/photo_studio_v2.1.4.eaf"
+        }
+      }
+    },
+    {
       "id": "songlinker",
       "name": "Song Linker",
       "author": "@kotilnyaplugins",
@@ -1329,23 +1351,6 @@
           "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/advanced_search/advanced_search_v1.3.plugin"
         }
       }
-    },
-    {
-      "id": "photo_studio",
-      "name": "PhotoStudio",
-      "author": "@Dkaq1",
-      "version": "2.1.4",
-      "icon": "vnbkjdfhgjkdfhg/0",
-      "description": "Быстрый встроенный редактор фото и видео внутри Telegram. Фото: замазка прямоугольниками (пиксели, размытие, цвет фона, чёрный блок, шум), 14 фильтров, свет, кадрирование, поворот, очистка EXIF и спойлер. Видео: 5 стилей замазки на кадре, обрезка на одной полосе времени и по кадрам, кадрирование, удаление звука, спойлер и сохранение в исходном качестве (MP4, HEVC, GIF). Нажмите волшебную палочку в предпросмотре или выберите «Открыть в PhotoStudio» в меню сообщения.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/photo_studio.eaf",
-      "hash": "23d6c09987810f79c599bc71eeee09740b88443bd7eb6566fa3237c0ebca89bb",
-      "app_version": ">=13.1.1",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ]
     },
     {
       "id": "material_settings_list",
