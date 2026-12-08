@@ -1,6 +1,23 @@
 {
   "plugins": [
     {
+      "id": "malware_blocker",
+      "name": "Malware Blocker",
+      "author": "@top1skiper",
+      "version": "1.0.0",
+      "icon": "MalwareBlocker/0",
+      "description": "Блокирует установку плагинов из базы вредоносов @MalwareBlocker. Жалобы и проверка: @MalwareBlocker_bot.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/malware_blocker.eaf",
+      "hash": "611cabb19e255c2a5cce12511be0bdd29598542acd23cf58efc21d17d41ed9a7",
+      "app_version": ">=12.5.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ]
+    },
+    {
       "id": "game_arcade",
       "name": "Arcade Games",
       "author": "@Art_727 & @lerowplug",
