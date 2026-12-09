@@ -1,6 +1,48 @@
 {
   "plugins": [
     {
+      "id": "glassify",
+      "name": "Glassify",
+      "author": "@VladSamsung",
+      "version": "0.6.0",
+      "icon": "exteraPlugins/1",
+      "description": "Добавляет в exteraGram нативные эффекты Liquid Glass в стиле iOS: регулируемую интенсивность стекла, улучшенные стеклянные панели и опциональный каталог расширений.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/glassify.plugin",
+      "hash": "9fc4e3c5c8769a00db910c12f76be06c70b0e7020536319bc6dd3b326519869c",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ],
+      "versions": {
+        "0.2.1": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/glassify/glassify_v0.2.1.plugin"
+        },
+        "0.3.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/glassify/glassify_v0.3.0.plugin"
+        }
+      }
+    },
+    {
+      "id": "auto_leave_channels",
+      "name": "Auto Leave Channels",
+      "author": "@Happy_F666",
+      "version": "12.4",
+      "icon": "UtyaDuck/27",
+      "description": "Automatically leave channels: select channels, set individual timers, and choose what happens after joining.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/auto_leave_channels.plugin",
+      "hash": "149aae3dcf814b7245bd4bb12756f412425ec8be7d165db876157f0d870a9ee3",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ]
+    },
+    {
       "id": "shikimori_search",
       "name": "Shikimori Search",
       "author": "@obsidiphoria • @kaltsitu",
@@ -8650,28 +8692,6 @@
           "key_avatar_background2Orange"
         ]
       ]
-    },
-    {
-      "id": "glassify",
-      "name": "Glassify",
-      "author": "@VladSamsung",
-      "version": "0.3.0",
-      "icon": "TgDuckX/26",
-      "description": "Добавляет в exteraGram нативные эффекты Liquid Glass в стиле iOS: регулируемую интенсивность стекла, улучшенные стеклянные панели и безопасный каталог расширений.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/glassify.plugin",
-      "hash": "680c87a2dbc21d6ee28515bc7001789ed1c76fc426a55365643ef2451c53841f",
-      "app_version": ">=12.9.0",
-      "tags": [
-        [
-          "Customization",
-          "key_avatar_backgroundViolet"
-        ]
-      ],
-      "versions": {
-        "0.2.1": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/glassify/glassify_v0.2.1.plugin"
-        }
-      }
     },
     {
       "id": "tgws",
