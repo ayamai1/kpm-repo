@@ -1,6 +1,91 @@
 {
   "plugins": [
     {
+      "id": "sticker_previews",
+      "name": "Sticker Previews",
+      "author": "@kotilnyaplugins",
+      "version": "1.0.0",
+      "icon": "siesta718/32",
+      "description": "Shows sticker previews instead of emoji in chat list, pinned messages and reply panel.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/sticker_previews.plugin",
+      "hash": "7d89f98bd91cb7804f5f211be6f9aa63ad1a5f16e510fd67a828033d080483b6",
+      "app_version": ">=13.2.2",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ]
+    },
+    {
+      "id": "local_bubble_skins",
+      "name": "Custom Bubble Addon",
+      "author": "@sigaretanervo",
+      "version": "1.2.0",
+      "icon": "CBAlol/0",
+      "description": "Настраивайте входящие и исходящие пузырьки сообщений в exteraGram. Меняйте фон, форму и шрифт, добавляйте эффекты и наклейки. Сохраняйте пресеты и задавайте стили для отдельных чатов и авторов.\n\n",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/local_bubble_skins.plugin",
+      "hash": "df00c6093487bb29010ff334782f992b3d419d02e92a3727f1adff17e0f24fa9",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ]
+    },
+    {
+      "id": "yt_dlp_lab_medyzua",
+      "name": "yt-dlp Lab",
+      "author": "@medyzua, @rei_plugins, ChatGPT, Claude",
+      "version": "5.5.0",
+      "icon": "Dzhekee/1",
+      "description": "Музыкальный менеджер для Telegram: плейлисты из YouTube Music, VK, Яндекс Музыки, Spotify и SoundCloud, автозагрузка новых треков в твои каналы, без дублей.\nНа основе Playlist to Profile от @rei_plugins.\n\nMusic manager for Telegram: playlists from YouTube Music, VK, Yandex Music, Spotify and SoundCloud, auto-upload of new tracks to your channels, no duplicates.\nBased on Playlist to Profile by @rei_plugins.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/yt_dlp_lab_medyzua.plugin",
+      "hash": "a3f3d51cb850be401b131be1cca2aa8f0002f5570b2843650c1296a05e3923bf",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ]
+    },
+    {
+      "id": "notif_reaction",
+      "name": "Notification Reaction",
+      "author": "@zxplugins",
+      "version": "1.0",
+      "icon": "UtyaDuckFull/46",
+      "description": "Добавляет в уведомление кнопку с эмодзи для быстрой реакции прямо из шторки. Поддерживает быструю реакцию Telegram (включая премиум-эмодзи) или своё эмодзи, индивидуальные настройки для каждого аккаунта в отдельном окне и переключение режима прочтения.\n\nAdds an emoji reaction button directly to message notifications. Supports Telegram's default quick reaction (including Premium emoji) or a custom emoji, per-account settings in a BottomSheet, and reliable multi-account read marking.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/notif_reaction.plugin",
+      "hash": "45aafa5b9011b9a718166a7cf0e205bf49594d729c318cb836a28b21f7129a14",
+      "app_version": ">=13.2.2",
+      "tags": [
+        [
+          "Informational",
+          "key_color_lightblue"
+        ]
+      ]
+    },
+    {
+      "id": "link_syntax_fixer",
+      "name": "AyuGram Link Optimizer",
+      "author": "@ZephyrsPath | @Mkataba & Gemini",
+      "version": "1.0.4",
+      "icon": "tmebocchipixels_by_fStikBot/20",
+      "description": "Fixes missing link syntax in AyuGram and optimizes copied links with the shortest active username:\n• Album ?single fix: restores missing ?single when copying media album posts in AyuGram\n• Comment link fix: converts linked-group links copied in channel comments back to ?comment= links\n• Shortest username: automatically uses the shortest active username for public posts, comments, groups, and profiles\n• Profile quick copy: displays the shortest @username on profiles; tap to copy @username, long-press to copy https://t.me/ link\n• Localization: supports English, Russian, and Chinese (EN / RU / ZH)",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/link_syntax_fixer.plugin",
+      "hash": "6a1a4f5d6b6246adfcebb5a5e54f0650bd6c812293026d84aa12e8b8ef8bb9dc",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ]
+    },
+    {
       "id": "tl_quick_reply",
       "name": "TL Quick Reply",
       "author": "@Toolgool",
