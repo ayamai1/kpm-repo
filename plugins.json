@@ -1,6 +1,43 @@
 {
   "plugins": [
     {
+      "id": "shikimori_search",
+      "name": "Shikimori Search",
+      "author": "@obsidiphoria • @kaltsitu",
+      "version": "1.8",
+      "icon": "shikimorisearch/0",
+      "description": "Shikimori в Telegram: окно поиска с обложками, расписание онгоингов, случайное аниме и ваша статистика",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/shikimori_search.eaf",
+      "hash": "bd08757240958fbf2ef0c0ae416ac032c22d85f812fd9e0aac1cdfc3a0de842d",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ],
+      "versions": {
+        "1.2": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/shikimori_search/shikimori_search_v1.2.plugin"
+        },
+        "1.3": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/shikimori_search/shikimori_search_v1.3.plugin"
+        },
+        "1.4": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/shikimori_search/shikimori_search_v1.4.plugin"
+        },
+        "1.5": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/shikimori_search/shikimori_search_v1.5.plugin"
+        },
+        "1.6": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/shikimori_search/shikimori_search_v1.6.plugin"
+        },
+        "1.7": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/shikimori_search/shikimori_search_v1.7.plugin"
+        }
+      }
+    },
+    {
       "id": "malware_blocker",
       "name": "Malware Blocker",
       "author": "@top1skiper",
@@ -2519,40 +2556,6 @@
           "key_avatar_background2Orange"
         ]
       ]
-    },
-    {
-      "id": "shikimori_search",
-      "name": "Shikimori Search",
-      "author": "@obsidiphoria • @kaltsitu",
-      "version": "1.7",
-      "icon": "shikimorisearch/0",
-      "description": "Shikimori в Telegram: окно поиска с обложками, расписание онгоингов, случайное аниме и ваша статистика",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/shikimori_search.plugin",
-      "hash": "13b8acc7b8127114ceb517c1c6e91740945fad2a12007d45e733e534d64a2040",
-      "app_version": ">=12.10.6",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ],
-      "versions": {
-        "1.2": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/shikimori_search/shikimori_search_v1.2.plugin"
-        },
-        "1.3": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/shikimori_search/shikimori_search_v1.3.plugin"
-        },
-        "1.4": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/shikimori_search/shikimori_search_v1.4.plugin"
-        },
-        "1.5": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/shikimori_search/shikimori_search_v1.5.plugin"
-        },
-        "1.6": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/shikimori_search/shikimori_search_v1.6.plugin"
-        }
-      }
     },
     {
       "id": "message_cleaner",
