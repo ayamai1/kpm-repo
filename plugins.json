@@ -1,6 +1,23 @@
 {
   "plugins": [
     {
+      "id": "bedrock",
+      "name": "Bedrock",
+      "author": "@aaXnet",
+      "version": "1.0.0",
+      "icon": "Kotoktoli_by_fStikBot/0",
+      "description": "Мини-библиотека для плагинов: кэш с TTL, кулдауны, рейт-лимиты, планировщик, async-мост, безопасные настройки, реестр команд, guard'ы и диагностика.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/bedrock.plugin",
+      "hash": "ca2dd7a66f5792b216b275a2335f9a69adcbfb6e6dd650bab54e9877ef63a682",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Library",
+          "key_avatar_backgroundInProfileBlue"
+        ]
+      ]
+    },
+    {
       "id": "sticker_previews",
       "name": "Sticker Previews",
       "author": "@kotilnyaplugins",
