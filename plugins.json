@@ -1,6 +1,184 @@
 {
   "plugins": [
     {
+      "id": "discord_rpc",
+      "name": "Discord RPC",
+      "author": "@kexol",
+      "version": "2.0.0",
+      "icon": "UtyaDuck/16",
+      "description": "Показывает вашу активность из Discord (игры, музыку, стримы, видео) прямо в описании профиля Telegram.\n\n**WebSocket в реальном времени**, защита от FloodWait, умные шаблоны с условными блоками, фильтры и живое превью.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/discord_rpc.plugin",
+      "hash": "91e7c8a9f29f0ec7f79cf93e6e148b79c35268cda454483da67aac7d6bb3b20e",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ],
+      "versions": {
+        "1.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/discord_rpc/discord_rpc_v1.0.plugin"
+        }
+      }
+    },
+    {
+      "id": "phone_region",
+      "name": "Phone Region",
+      "author": "@tiptop_super7",
+      "version": "1.0.1",
+      "icon": "UtyaDuckFull/13",
+      "description": "Показывает страну, ISO-код и флаг номера телефона в меню при зажатии или нажатии на номер в профиле и чатах. Использует официальную базу кодов Telegram.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/phone_region.plugin",
+      "hash": "d8bf92226eb66eb894f95bd213a66c3f2f12374ed6c458da7b04462b0be261dd",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ],
+      "versions": {
+        "1.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/phone_region/phone_region_v1.0.plugin"
+        }
+      }
+    },
+    {
+      "id": "swipe_reaction_carousel",
+      "name": "Swipe Reaction Carousel",
+      "author": "@arthonek & ClaudeAI & GeminiAI",
+      "version": "1.7.7",
+      "icon": "MejMej111/11",
+      "description": "Удержание на быстрой реакции в карусели свайпа открывает карусель реакций.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/swipe_reaction_carousel.plugin",
+      "hash": "4b29b6df49a625efa1aa63fb2f7a06e6ac3893d1e8f0051462923e0d3c51b6a6",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ],
+      "versions": {
+        "1.0.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/swipe_reaction_carousel/swipe_reaction_carousel_v1.0.0.plugin"
+        }
+      }
+    },
+    {
+      "id": "antispam",
+      "name": "Antispam",
+      "author": "@lisurgut",
+      "version": "3.0.35",
+      "icon": "SillyKittens6/1",
+      "description": "Сворачивает повторы и быстрый спам в выбранных чатах.\nFolds repeated messages and rapid spam in selected chats.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/antispam.eaf",
+      "hash": "2dfa6ba2a994cec3c50e212284424c0af5c6ce791e8c3198f06b23a92bd8859c",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ],
+      "versions": {
+        "2.3.15": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/antispam/antispam_v2.3.15.eaf"
+        },
+        "2.3.21": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/antispam/antispam_v2.3.21.eaf"
+        },
+        "2.3.30": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/antispam/antispam_v2.3.30.eaf"
+        }
+      }
+    },
+    {
+      "id": "my_wave",
+      "name": "Моя волна · My Wave",
+      "author": "@floppamother, Claude opus5.5",
+      "version": "2.3.14",
+      "icon": "FloppatmotherSet/0",
+      "description": "Бесконечная персональная волна во встроенном плеере Telegram — как «Моя волна» в Яндекс Музыке. • Треки из выбранных вами каналов, Избранного и плейлистов Music Library • Учится на прослушиваниях: дослушали — плюс, пропустили в начале — минус • За сессию треки не повторяются, пока вы не смените настроение • Карусель вайбов из ваших каналов: жанры, 18 настроений, язык, исполнители — нажатие сразу включает • Вкладка «Волна» внизу: свайп влево или вправо меняет трек, капсула трека перематывает • Фан-факты об исполнителях и серия прослушиваний (обе можно выключить) • Характер волны открывается, когда она узнает ваш вкус • Похожие исполнители из Deezer, по желанию из Last.fm • Скробблинг в Last.fm (включается в настройках) Запуск: вкладка «Волна» внизу или меню ⋮ плеера (если вкладку выключить, в меню ⋮ на экране чатов появится «Моя волна»). Каналы добавляются в настройках плагина или через ⋮ в самом канале. Интерфейс подстраивается под язык приложения или системы (русский или английский). ——— An endless personal wave in Telegram''s built-in player, inspired by My Vibe in Yandex Music. • Tracks from channels you choose, Saved Messages and Music Library playlists • Learns from your listening: a track played to the end is a plus, a track skipped early is a minus • No track repeats within a session until you change the mood • A carousel of vibes from your channels: genres, 18 moods, language, artists, one tap plays it • A «Wave» tab at the bottom: swipe left or right to change the track, drag the track capsule to seek • Fun facts about artists and a listening streak (both can be turned off) • Wave characters unlock once the wave learns your taste • Similar artists from Deezer, or from Last.fm if you want • Last.fm scrobbling (turn it on in the settings) To start: the «Wave» tab at the bottom or the player''s ⋮ menu (with the tab turned off, “My Wave” appears in the ⋮ menu on the chats screen). Add channels in the plugin settings or via ⋮ inside the channel. The interface follows the app or system language (Russian or English).",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/my_wave.eaf",
+      "hash": "c0cc0eb10b94dbb0c9c53b55dcf03e1fcd3236a81a41a9e0e162d56f6b53a91e",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ],
+      "versions": {
+        "1.6.4": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/my_wave/my_wave_v1.6.4.plugin"
+        },
+        "1.6.10": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/my_wave/my_wave_v1.6.10.plugin"
+        },
+        "1.6.12": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/my_wave/my_wave_v1.6.12.plugin"
+        }
+      }
+    },
+    {
+      "id": "passguard",
+      "name": "Security Manager",
+      "author": "@xeate, @xeplagin",
+      "version": "1.6.0",
+      "icon": "zamokdliamoegoebanogonikomunenujnogoplagina/0",
+      "description": "Комплексная защита exteraGram: скрытые чаты с блокировкой уведомлений, защитой от скриншотов и автоблокировкой по таймеру; код экстренного выхода; динамический пароль по времени; блокировка настроек плагина; журнал инцидентов и тихие алерты с фото и телеметрией.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/passguard.plugin",
+      "hash": "b5b55fe8fea76c58efd96869ea925912e23bed55a26c11dfe3f1c30753481236",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ],
+      "versions": {
+        "1.0.7": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/passguard/passguard_v1.0.7.plugin"
+        },
+        "1.1.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/passguard/passguard_v1.1.0.plugin"
+        },
+        "1.2.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/passguard/passguard_v1.2.0.plugin"
+        },
+        "1.3.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/passguard/passguard_v1.3.0.plugin"
+        }
+      }
+    },
+    {
+      "id": "voice_soundpad",
+      "name": "Voice Soundpad",
+      "author": "@TapeSix",
+      "version": "2.2.1",
+      "icon": "Idi_gahuy/8",
+      "description": "Soundpad для голосовых сообщений и звонков Telegram: звуки в микрофон, компактная панель в экране звонка и режим «Только музыка» без голоса с микрофона во время воспроизведения. / Soundpad for Telegram voice messages and calls, with in-call controls and music-only playback.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/voice_soundpad.plugin",
+      "hash": "c15c5611a09c1509e8ac748df85491a53c03eb5d27995bb17f26040650db8466",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ],
+      "versions": {
+        "1.0.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/voice_soundpad/voice_soundpad_v1.0.0.plugin"
+        },
+        "1.5.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/voice_soundpad/voice_soundpad_v1.5.0.plugin"
+        }
+      }
+    },
+    {
       "id": "glassify",
       "name": "Glassify",
       "author": "@VladSamsung",
@@ -617,23 +795,6 @@
         [
           "Customization",
           "key_avatar_backgroundViolet"
-        ]
-      ]
-    },
-    {
-      "id": "swipe_reaction_carousel",
-      "name": "Swipe Reaction Carousel",
-      "author": "@arthonek & ClaudeAI & GeminiAI",
-      "version": "1.0.0",
-      "icon": "MejMej111/11",
-      "description": "Удержание на быстрой реакции в карусели свайпа открывает карусель реакций.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/swipe_reaction_carousel.plugin",
-      "hash": "5740003395d83ff4d0e095cd71882e2e229e409393efa8ea5ce11068f400c200",
-      "app_version": ">=13.1.1",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
         ]
       ]
     },
@@ -1793,23 +1954,6 @@
       }
     },
     {
-      "id": "phone_region",
-      "name": "Phone Region",
-      "author": "@tiptop_super7",
-      "version": "1.0",
-      "icon": "UtyaDuckFull/13",
-      "description": "Показывает страну, ISO-код и флаг номера телефона в меню при зажатии или нажатии на номер в профиле и чатах. Использует официальную базу кодов Telegram.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/phone_region.plugin",
-      "hash": "c713a075bc846b7191d2a86750daa7fc9121f6ee342ffa8d784b704201beb23a",
-      "app_version": ">=12.10.6",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ]
-    },
-    {
       "id": "ser",
       "name": "Screenshot Export Remove",
       "author": "@ka1Plugins",
@@ -2474,31 +2618,6 @@
       }
     },
     {
-      "id": "my_wave",
-      "name": "Моя волна · My Wave",
-      "author": "@floppamother, Claude opus5.5",
-      "version": "1.6.12",
-      "icon": "FloppatmotherSet/0",
-      "description": "Бесконечная персональная волна во встроенном плеере Telegram — как «Моя волна» в Яндекс Музыке.\n\n• Треки из выбранных вами каналов и из Избранного\n• Учится на прослушиваниях: дослушали — плюс, пропустили в начале — минус\n• Настроения: грустное, бодрое, спокойное, мрачное\n• Характер волны открывается, когда она узнает ваш вкус\n• Похожие исполнители из Deezer, по желанию из Last.fm\n• Скробблинг в Last.fm (включается в настройках)\n\nЗапуск: три точки на экране чатов или боковое меню → «Моя волна», либо меню ⋮ плеера. Каналы добавляются в настройках плагина или через ⋮ в самом канале. Интерфейс подстраивается под язык приложения или системы (русский или английский).\n\n———\n\nAn endless personal wave in Telegram's built-in player, inspired by My Vibe in Yandex Music.\n\n• Tracks from channels you choose and from Saved Messages\n• Learns from your listening: a track played to the end is a plus, a track skipped early is a minus\n• Moods: sad, energetic, calm, dark\n• Wave characters unlock once the wave learns your taste\n• Similar artists from Deezer, or from Last.fm if you want\n• Last.fm scrobbling (turn it on in the settings)\n\nTo start: the three dots on the chats screen or the side menu → “My Wave”, or the player's ⋮ menu. Add channels in the plugin settings or via ⋮ inside the channel. The interface follows the app or system language (Russian or English).",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/my_wave.plugin",
-      "hash": "bf83bf6323677c2ed2462235e06c5815416f028eede4663da7f985751d95a271",
-      "app_version": ">=12.10.6",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ],
-      "versions": {
-        "1.6.4": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/my_wave/my_wave_v1.6.4.plugin"
-        },
-        "1.6.10": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/my_wave/my_wave_v1.6.10.plugin"
-        }
-      }
-    },
-    {
       "id": "music_dl",
       "name": "Music Downloader",
       "author": "@s1mclick, codex(a bit)",
@@ -2529,34 +2648,6 @@
         },
         "5.0.0-beta": {
           "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/music_dl/music_dl_v5.0.0-beta.plugin"
-        }
-      }
-    },
-    {
-      "id": "passguard",
-      "name": "Security Manager",
-      "author": "@xeate, @xeplagin",
-      "version": "1.3.0",
-      "icon": "zamokdliamoegoebanogonikomunenujnogoplagina/0",
-      "description": "Скрытые чаты: исчезают из общего списка и открываются только по секретному паролю в поиске. Динамический пароль приложения по времени телефона. Экстренный выход из аккаунта по коду-приманке. Тихие уведомления с фото при неверном пароле.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/passguard.plugin",
-      "hash": "d161e81b25f4863d0a374f56f39c5a565f84b0743b55925acb1b3573d23458c8",
-      "app_version": ">=12.10.6",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ],
-      "versions": {
-        "1.0.7": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/passguard/passguard_v1.0.7.plugin"
-        },
-        "1.1.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/passguard/passguard_v1.1.0.plugin"
-        },
-        "1.2.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/passguard/passguard_v1.2.0.plugin"
         }
       }
     },
@@ -5434,31 +5525,6 @@
           "key_avatar_background2Cyan"
         ]
       ]
-    },
-    {
-      "id": "antispam",
-      "name": "Antispam",
-      "author": "@lisurgut",
-      "version": "2.3.30",
-      "icon": "SillyKittens6/1",
-      "description": "Сворачивает повторы и быстрый спам в выбранных чатах.\nFolds repeated messages and rapid spam in selected chats.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/antispam.eaf",
-      "hash": "12709675a11c7dc06292b7a1d6ebf1906da7e09b38b7ff168741c9887153974d",
-      "app_version": ">=12.5.1",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ],
-      "versions": {
-        "2.3.15": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/antispam/antispam_v2.3.15.eaf"
-        },
-        "2.3.21": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/antispam/antispam_v2.3.21.eaf"
-        }
-      }
     },
     {
       "id": "delete_gifts",
@@ -9237,28 +9303,6 @@
           "key_avatar_background2Orange"
         ]
       ]
-    },
-    {
-      "id": "voice_soundpad",
-      "name": "Voice Soundpad",
-      "author": "@TapeSix",
-      "version": "1.5.0",
-      "icon": "Idi_gahuy/8",
-      "description": "Проигрывает и подмешивает звуки в голосовые сообщения, кружки, звонки и войс-чаты. Команды: .sounds .soundpad",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/voice_soundpad.plugin",
-      "hash": "1ca655437c7ca9b6eb9683bfeaf384ab5307b709887023b7affc03d623deb00a",
-      "app_version": ">=12.5.1",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ],
-      "versions": {
-        "1.0.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/voice_soundpad/voice_soundpad_v1.0.0.plugin"
-        }
-      }
     },
     {
       "id": "Gos_censorship",
@@ -16930,23 +16974,6 @@
       "description": "Helps you stay focused in chats by reducing visual noise, highlighting relevant messages, and offering flexible filters and moderation tools.\n\nПомогает сосредоточиться в чатах, снижая визуальный шум, выделяя важные сообщения и предоставляя гибкие инструменты фильтрации и модерации.",
       "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/FocusMode.plugin",
       "hash": "798ddc7ec9d59db259daffd160899d0363a12d946ce8be2536961814d6b29f49",
-      "app_version": ">=11.12.0",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ]
-    },
-    {
-      "id": "discord_rpc",
-      "name": "Discord RPC",
-      "author": "@kexol / @kexolPlugins",
-      "version": "1.0",
-      "icon": "UtyaDuck/16",
-      "description": "Реализует поддержку Discord Rich Presence, и автоматически обновляет ваше описание, показывая, во что вы играете или слушаете (Использовать на свой страх и риск)",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/discord_rpc.plugin",
-      "hash": "e315e7aa6f9f2e4f843309d3c3e9090a4c2ebd979d70297927ec3cbfba878c68",
       "app_version": ">=11.12.0",
       "tags": [
         [
