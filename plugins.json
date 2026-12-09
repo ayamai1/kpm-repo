@@ -1,6 +1,40 @@
 {
   "plugins": [
     {
+      "id": "tl_quick_reply",
+      "name": "TL Quick Reply",
+      "author": "@Toolgool",
+      "version": "1.0.0",
+      "icon": "TLplugins/9",
+      "description": "Шесть ответов, которые можно выбрать жестом рядом с полем ввода. / Choose one of six saved replies with a gesture beside the message field.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/tl_quick_reply.plugin",
+      "hash": "b3517e712020134afe4e939cf8cd3d1635ccd579b48f4250598a97af0d50aa37",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ]
+    },
+    {
+      "id": "tgrate",
+      "name": "TG Rate",
+      "author": "@myoec, @merkaplug",
+      "version": "1.4.0",
+      "icon": "exteraPlugins/1",
+      "description": "Shows the exact unlock schedule and countdown for pending Telegram profile rating points from the 21-day Stars hold.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/tgrate.plugin",
+      "hash": "b867454386df702d779ff33df2b043e37bf2921eb2e483c41240fc693fee430e",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Informational",
+          "key_color_lightblue"
+        ]
+      ]
+    },
+    {
       "id": "discord_rpc",
       "name": "Discord RPC",
       "author": "@kexol",
