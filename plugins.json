@@ -1,6 +1,23 @@
 {
   "plugins": [
     {
+      "id": "classic_ui",
+      "name": "ClassicUI",
+      "author": "@sterepando",
+      "version": "1.0",
+      "icon": "AyuExteraDere/1",
+      "description": "Старый интерфейс Telegram: панели, шапки, профиль и настройки.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/classic_ui.eaf",
+      "hash": "a11e5e52c6bf43b1ec7469b71535155134d42ccaf73ad3cb9b03082b2429305b",
+      "app_version": ">=12.5.1",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ]
+    },
+    {
       "id": "bedrock",
       "name": "Bedrock",
       "author": "@aaXnet",
