@@ -1,6 +1,28 @@
 {
   "plugins": [
     {
+      "id": "forward_plus",
+      "name": "Forward Plus",
+      "author": "@zxplugins",
+      "version": "1.1",
+      "icon": "UtyaDuckFull/37",
+      "description": "Редактирование пересылаемых сообщений, ответ при пересылке и скрепка при вводе.\nEdit forwarded messages, reply while forwarding, and keep the attach button while typing.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/forward_plus.plugin",
+      "hash": "38c16e1e1eaae9d928882c30db5c55a120c417cbc738723b00e312c67b3c9fa5",
+      "app_version": ">=13.2.2",
+      "tags": [
+        [
+          "Informational",
+          "key_color_lightblue"
+        ]
+      ],
+      "versions": {
+        "1.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/forward_plus/forward_plus_v1.0.plugin"
+        }
+      }
+    },
+    {
       "id": "classic_ui",
       "name": "ClassicUI",
       "author": "@sterepando",
@@ -903,23 +925,6 @@
         [
           "Customization",
           "key_avatar_backgroundViolet"
-        ]
-      ]
-    },
-    {
-      "id": "forward_plus",
-      "name": "Forward Plus",
-      "author": "@zxplugins",
-      "version": "1.0",
-      "icon": "UtyaDuckFull/37",
-      "description": "Редактирование пересылаемых сообщений, ответ при пересылке и скрепка при вводе.\nEdit forwarded messages, reply while forwarding, and keep the attach button while typing.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/forward_plus.plugin",
-      "hash": "96a49b68c30144a8a004cd1b34a82b5c1408a5c12b73fff9d4e62d4661af892d",
-      "app_version": ">=13.2.2",
-      "tags": [
-        [
-          "Informational",
-          "key_color_lightblue"
         ]
       ]
     },
