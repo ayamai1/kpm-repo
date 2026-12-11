@@ -1,6 +1,23 @@
 {
   "plugins": [
     {
+      "id": "heatmap",
+      "name": "Heatmap",
+      "author": "@nonPlugins",
+      "version": "0.200",
+      "icon": "nonPlugins/4",
+      "description": "График контрибуций GitHub в профилях пользователей.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/heatmap.eaf",
+      "hash": "1670e36e4f415153e8fe772181faae3c1d749ed5410827f516be6361086cb5d2",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ]
+    },
+    {
       "id": "chat_summary",
       "name": "Chat Summary",
       "author": "@aaxnet",
