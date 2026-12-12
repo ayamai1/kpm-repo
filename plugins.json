@@ -1,6 +1,28 @@
 {
   "plugins": [
     {
+      "id": "tl_quick_reply",
+      "name": "TL Quick Reply",
+      "author": "@Toolgool",
+      "version": "1.0.1",
+      "icon": "TLplugins/9",
+      "description": "Шесть ответов, которые можно выбрать жестом рядом с полем ввода. / Choose one of six saved replies with a gesture beside the message field.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/tl_quick_reply.plugin",
+      "hash": "655e09e4a5dd1bfce2db227de95adc33c5baf6896b71aa240f2ae59bacb3c573",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ],
+      "versions": {
+        "1.0.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tl_quick_reply/tl_quick_reply_v1.0.0.plugin"
+        }
+      }
+    },
+    {
       "id": "heatmap",
       "name": "Heatmap",
       "author": "@nonPlugins",
@@ -188,23 +210,6 @@
         [
           "Utilities",
           "key_avatar_background2Orange"
-        ]
-      ]
-    },
-    {
-      "id": "tl_quick_reply",
-      "name": "TL Quick Reply",
-      "author": "@Toolgool",
-      "version": "1.0.0",
-      "icon": "TLplugins/9",
-      "description": "Шесть ответов, которые можно выбрать жестом рядом с полем ввода. / Choose one of six saved replies with a gesture beside the message field.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/tl_quick_reply.plugin",
-      "hash": "b3517e712020134afe4e939cf8cd3d1635ccd579b48f4250598a97af0d50aa37",
-      "app_version": ">=13.1.1",
-      "tags": [
-        [
-          "Customization",
-          "key_avatar_backgroundViolet"
         ]
       ]
     },
