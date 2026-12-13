@@ -1,6 +1,28 @@
 {
   "plugins": [
     {
+      "id": "heatmap",
+      "name": "Heatmap",
+      "author": "@nonPlugins",
+      "version": "1.0.1",
+      "icon": "nonPlugins/4",
+      "description": "График контрибуций GitHub в профилях пользователей.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/heatmap.eaf",
+      "hash": "82f6f661fd4f4d10e3282457864e9ace21c1071574b75a13bac2b7df1f217504",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Informational",
+          "key_color_lightblue"
+        ]
+      ],
+      "versions": {
+        "1.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/heatmap/heatmap_v1.0.eaf"
+        }
+      }
+    },
+    {
       "id": "chat_summary",
       "name": "Chat Summary",
       "author": "@aaxnet",
@@ -67,23 +89,6 @@
           "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/passguard/passguard_v1.6.0.plugin"
         }
       }
-    },
-    {
-      "id": "heatmap",
-      "name": "Heatmap",
-      "author": "@nonPlugins",
-      "version": "1.0",
-      "icon": "nonPlugins/4",
-      "description": "График контрибуций GitHub в профилях пользователей.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/heatmap.eaf",
-      "hash": "24e861092bcbf997a152a6895a0c118446eb66308a70a83a89996e04cd5a23c0",
-      "app_version": ">=13.1.1",
-      "tags": [
-        [
-          "Informational",
-          "key_color_lightblue"
-        ]
-      ]
     },
     {
       "id": "elyx_player_widget",
