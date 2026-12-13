@@ -1,6 +1,23 @@
 {
   "plugins": [
     {
+      "id": "heatmap",
+      "name": "Heatmap",
+      "author": "@nonPlugins",
+      "version": "1.0",
+      "icon": "nonPlugins/4",
+      "description": "График контрибуций GitHub в профилях пользователей.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/heatmap.eaf",
+      "hash": "24e861092bcbf997a152a6895a0c118446eb66308a70a83a89996e04cd5a23c0",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Informational",
+          "key_color_lightblue"
+        ]
+      ]
+    },
+    {
       "id": "elyx_player_widget",
       "name": "Player Widget",
       "author": "@dtfserega, Gemini",
@@ -231,23 +248,6 @@
         [
           "Informational",
           "key_color_lightblue"
-        ]
-      ]
-    },
-    {
-      "id": "heatmap",
-      "name": "Heatmap",
-      "author": "@nonPlugins",
-      "version": "1.0",
-      "icon": "nonPlugins/4",
-      "description": "График контрибуций GitHub в профилях пользователей.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/heatmap.eaf",
-      "hash": "934a7f43911560187d7a792e8db316021a776fa1935ac5e174f5359d57f4c936",
-      "app_version": ">=13.1.1",
-      "tags": [
-        [
-          "Customization",
-          "key_avatar_backgroundViolet"
         ]
       ]
     },
