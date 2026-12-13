@@ -1,6 +1,40 @@
 {
   "plugins": [
     {
+      "id": "passguard",
+      "name": "Security Manager",
+      "author": "@xeate, @xeplagin",
+      "version": "1.7.0",
+      "icon": "zamokdliamoegoebanogonikomunenujnogoplagina/0",
+      "description": "Комплексная защита exteraGram: скрытые чаты с блокировкой уведомлений, защитой от скриншотов и автоблокировкой по таймеру; код экстренного выхода; динамический пароль по времени; блокировка настроек плагина; журнал инцидентов, уведомления с фото и зашифрованная копия настроек.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/passguard.plugin",
+      "hash": "d1b5b913cb9c9b85f346dbe22fd5853446f164886c3658ec1938ddfb554fce2f",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ],
+      "versions": {
+        "1.0.7": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/passguard/passguard_v1.0.7.plugin"
+        },
+        "1.1.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/passguard/passguard_v1.1.0.plugin"
+        },
+        "1.2.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/passguard/passguard_v1.2.0.plugin"
+        },
+        "1.3.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/passguard/passguard_v1.3.0.plugin"
+        },
+        "1.6.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/passguard/passguard_v1.6.0.plugin"
+        }
+      }
+    },
+    {
       "id": "heatmap",
       "name": "Heatmap",
       "author": "@nonPlugins",
@@ -586,37 +620,6 @@
         },
         "1.6.12": {
           "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/my_wave/my_wave_v1.6.12.plugin"
-        }
-      }
-    },
-    {
-      "id": "passguard",
-      "name": "Security Manager",
-      "author": "@xeate, @xeplagin",
-      "version": "1.6.0",
-      "icon": "zamokdliamoegoebanogonikomunenujnogoplagina/0",
-      "description": "Комплексная защита exteraGram: скрытые чаты с блокировкой уведомлений, защитой от скриншотов и автоблокировкой по таймеру; код экстренного выхода; динамический пароль по времени; блокировка настроек плагина; журнал инцидентов и тихие алерты с фото и телеметрией.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/passguard.plugin",
-      "hash": "b5b55fe8fea76c58efd96869ea925912e23bed55a26c11dfe3f1c30753481236",
-      "app_version": ">=13.1.1",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ],
-      "versions": {
-        "1.0.7": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/passguard/passguard_v1.0.7.plugin"
-        },
-        "1.1.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/passguard/passguard_v1.1.0.plugin"
-        },
-        "1.2.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/passguard/passguard_v1.2.0.plugin"
-        },
-        "1.3.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/passguard/passguard_v1.3.0.plugin"
         }
       }
     },
