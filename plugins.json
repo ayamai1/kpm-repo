@@ -1,6 +1,89 @@
 {
   "plugins": [
     {
+      "id": "chat_write_lock",
+      "name": "Chat Write Lock",
+      "author": "@GetXetra",
+      "version": "1.0.0",
+      "icon": "Xetra/0",
+      "description": "Запрещает отправку сообщений в выбранных чатах, чтобы случайно ничего не написать. Можно ограничить блокировку ночными часами и временно снять её.\n\nВключить: три точки в чате → Плагины → «Запрет писать» или команда .lock\nСнять: .unlock, на время: .unlock 15 (минут)\n",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/chat_write_lock.plugin",
+      "hash": "17f5185501b70f87cf4e62e7c43653f6b9e72540a57a3982241a7e136a3e9bbc",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ]
+    },
+    {
+      "id": "tl_reactions_cleaner",
+      "name": "TL Reactions Cleaner",
+      "author": "@Toolgool",
+      "version": "1.0.0",
+      "icon": "TLplugins/11",
+      "description": "Очистка собственных реакций: быстрый поиск, предварительный просмотр, настройки скорости и статистика.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/tl_reactions_cleaner.plugin",
+      "hash": "b7b0992ff5947b26d4755fee1ca78946c08f93890ec07bc9b3587928c51d50e0",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ]
+    },
+    {
+      "id": "chat_search_history",
+      "name": "Chat Search History",
+      "author": "@kirasinplugins",
+      "version": "1.0",
+      "description": "Общая история запросов поиска по сообщениям во всех чатах аккаунта",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/chat_search_history.plugin",
+      "hash": "24bfa12d7bbd96578d99ef34fbb08637c4ac53de780e74a016f3b9ec23f7c718",
+      "app_version": ">=13.2.2",
+      "tags": [
+        [
+          "Informational",
+          "key_color_lightblue"
+        ]
+      ]
+    },
+    {
+      "id": "blocklist_filter",
+      "name": "Block_Filter",
+      "author": "@pluginsvibe, @gufyx, Claude",
+      "version": "1.10",
+      "icon": "AnimatedEmojies/58",
+      "description": "Сортировка пользователей находящихся в чёрном списке, поиск, массовая разблокировка\nSorting of users in the blacklist, search, mass unblock",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/blocklist_filter.plugin",
+      "hash": "7eaa9b3c32d038319614e8385ef65f4add96497d308c5740e7df45d568969e68",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ]
+    },
+    {
+      "id": "nft_unlock_time",
+      "name": "NFT Unlock Time",
+      "author": "@py2di",
+      "version": "1.3.0",
+      "description": "При нажатии «Продать / Передать / Вывести» у NFT показывает точное время разблокировки до секунд / Shows the exact NFT unlock time",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/nft_unlock_time.plugin",
+      "hash": "243c77cd3ed7a4d6bcd75e4a84bf768df6d6705da34187a1a0fde68edba2da4e",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Informational",
+          "key_color_lightblue"
+        ]
+      ]
+    },
+    {
       "id": "heatmap",
       "name": "Heatmap",
       "author": "@nonPlugins",
