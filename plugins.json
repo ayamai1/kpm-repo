@@ -1,6 +1,40 @@
 {
   "plugins": [
     {
+      "id": "chat_summary",
+      "name": "Chat Summary",
+      "author": "@aaxnet",
+      "version": "4.4.5",
+      "icon": "Kotoktoli_by_fStikBot/6",
+      "description": "AI-саммари, фильтры, авто-дайджест, вопросы к чату, свой промпт и OCR: OpenAI, Claude, Gemini, Ollama и совместимые API. Плашка непрочитанных, дайджест всех чатов и расшифровка голосовых.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/chat_summary.plugin",
+      "hash": "41c0da2f9b8b583f4d82f05e2c886ab40ac8f6051421a718aa9ed73e753fa2b1",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ],
+      "versions": {
+        "1.0.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/chat_summary/chat_summary_v1.0.0.plugin"
+        },
+        "2.0.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/chat_summary/chat_summary_v2.0.0.plugin"
+        },
+        "3.2.1": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/chat_summary/chat_summary_v3.2.1.plugin"
+        },
+        "4.1.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/chat_summary/chat_summary_v4.1.0.plugin"
+        },
+        "4.4.4": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/chat_summary/chat_summary_v4.4.4.plugin"
+        }
+      }
+    },
+    {
       "id": "passguard",
       "name": "Security Manager",
       "author": "@xeate, @xeplagin",
@@ -284,37 +318,6 @@
           "key_color_lightblue"
         ]
       ]
-    },
-    {
-      "id": "chat_summary",
-      "name": "Chat Summary",
-      "author": "@aaxnet",
-      "version": "4.4.4",
-      "icon": "Kotoktoli_by_fStikBot/6",
-      "description": "AI-саммари, фильтры, авто-дайджест, вопросы к чату, свой промпт и OCR: OpenAI, Claude, Gemini, Ollama и совместимые API. Плашка непрочитанных, дайджест всех чатов и расшифровка голосовых.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/chat_summary.plugin",
-      "hash": "530a5a762eb514e99b1a3abc1f19047c43263327226bcf2c50df6cc8e47adfff",
-      "app_version": ">=13.1.1",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ],
-      "versions": {
-        "1.0.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/chat_summary/chat_summary_v1.0.0.plugin"
-        },
-        "2.0.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/chat_summary/chat_summary_v2.0.0.plugin"
-        },
-        "3.2.1": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/chat_summary/chat_summary_v3.2.1.plugin"
-        },
-        "4.1.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/chat_summary/chat_summary_v4.1.0.plugin"
-        }
-      }
     },
     {
       "id": "tl_quick_reply",
