@@ -1,6 +1,23 @@
 {
   "plugins": [
     {
+      "id": "xkdiff",
+      "name": "xkDiff",
+      "author": "@xokeza, @exteraDiff",
+      "version": "1.2.0",
+      "icon": "xkplugg/2",
+      "description": "Сравнивает два скачанных текстовых файла. В меню первого файла выберите «Выбрать для сравнения», в меню второго — «Сравнить с выбранным». Если выделены два файла, нажмите «Сравнить файлы». Через ответ на файл: .xdiff old для первого, .xdiff для второго.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/xkdiff.plugin",
+      "hash": "247fe0c2f56a578a85b71bfaa73409a3248b34e8bbf69857c547a39221e2f080",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Informational",
+          "key_color_lightblue"
+        ]
+      ]
+    },
+    {
       "id": "chat_write_lock",
       "name": "Chat Write Lock",
       "author": "@GetXetra",
