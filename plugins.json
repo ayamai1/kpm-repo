@@ -1,23 +1,6 @@
 {
   "plugins": [
     {
-      "id": "advanced_autodownload",
-      "name": "Advanced Download",
-      "author": "@KUNSESHBOY",
-      "version": "1.0.0",
-      "icon": "M_A665/3",
-      "description": "Автозагрузка фото, видео и файлов отдельно для каждого чата и канала. Управление через сабменю «Плагины» в меню «три точки». Дополнительно настройки лимита кэша и максимальный вес файла/фото/видео для автозагрузки.\n\nОтключите встроенную автозагрузку для мобильной сети и Wi-Fi. Обе ссылки доступны в настройках плагина → «Автозагрузка в Telegram».",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/advanced_autodownload.plugin",
-      "hash": "dffbb0892661aacbb90219590bae56522d9f60c8cfdd9fcd330e8fc8a9e64b7d",
-      "app_version": ">=13.1.1",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ]
-    },
-    {
       "id": "heatmap",
       "name": "Heatmap",
       "author": "@nonPlugins",
