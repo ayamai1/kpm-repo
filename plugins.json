@@ -1,6 +1,23 @@
 {
   "plugins": [
     {
+      "id": "more_music",
+      "name": "MoreMusic",
+      "author": "@Snaps_Game, @Electro_gg, Claude",
+      "version": "2.1",
+      "icon": "exteraPlugins/1",
+      "description": "Музыкальный раздел: YouTube Music (играет без входа), Яндекс Музыка, SoundCloud, VK Музыка (вход во встроенном окне), Radio Browser; плейлисты, поиск, плеер, офлайн.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/more_music.plugin",
+      "hash": "e508e3edacc120279f326bf1daa487985d5cbd3a0ef39e3abbd607024c16abb9",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ]
+    },
+    {
       "id": "advanced_autodownload",
       "name": "Advanced Download",
       "author": "@KUNSESHBOY",
