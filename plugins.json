@@ -1,6 +1,73 @@
 {
   "plugins": [
     {
+      "id": "md3Icons",
+      "name": "Avatar Shapes",
+      "author": "@RedPlugin",
+      "version": "1.0",
+      "icon": "moonplug/1",
+      "description": "Меняет форму аватарок",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/md3Icons.plugin",
+      "hash": "622917b48042558f98b1af4ed9ff239c0bab828e4deafd00854bc962f971928e",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ]
+    },
+    {
+      "id": "circle_flash_color",
+      "name": "Circle Flash Color",
+      "author": "@plugi_dev @Pluginarium ChatGPT",
+      "version": "0.4.5",
+      "description": "RU: Цветная экранная вспышка для кружочков: градиенты, плавное переливание и пресеты. Откройте палитру при записи или в настройках плагина.\n\nEN: Custom screen flash for video messages: gradients, smooth color cycling and presets. Open the palette while recording or in plugin settings.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/circle_flash_color.plugin",
+      "hash": "801bbcbf62f48cd1303e36ca866e4235b0c83371540c85a02666a548a56be81e",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ]
+    },
+    {
+      "id": "flat_spoilers",
+      "name": "Flat Spoilers",
+      "author": "@iamfatalplugin",
+      "version": "1.0.3",
+      "icon": "y_by_plumpyy_bot/100",
+      "description": "заменяет спойлер на обычный блюр без летающих точек",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/flat_spoilers.plugin",
+      "hash": "55f0f02bea0add07e719a881e5c32a1f1383dd83fca9bbccd876f30af70d788d",
+      "app_version": ">=13.2.2",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ]
+    },
+    {
+      "id": "doubletapread",
+      "name": "Double Tap Read",
+      "author": "@AVSplugins & @avushev",
+      "version": "1.0.0",
+      "icon": "AVSpl/0",
+      "description": "Двойной тап по вкладке папки отмечает её чаты прочитанными.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/doubletapread.plugin",
+      "hash": "2cd9296c876718edd93711b4ec48d44777145fc433c392bb31bf630edad56cff",
+      "app_version": ">=13.2.2",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ]
+    },
+    {
       "id": "chat_write_lock",
       "name": "Chat Write Lock",
       "author": "@GetXetra",
