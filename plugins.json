@@ -1,6 +1,73 @@
 {
   "plugins": [
     {
+      "id": "soundalive",
+      "name": "SoundAlive",
+      "author": "@oodze & @Slucket",
+      "version": "1.0.0",
+      "description": "Ports SoundAlive music effects from Samsung S3",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/soundalive.eaf",
+      "hash": "0bb600b529e6bc77ee4b906e413bd4f5705cff0798c248dcc8b553cdfb141533",
+      "app_version": ">=13.2.0",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ]
+    },
+    {
+      "id": "fruit_ninja",
+      "name": "Fruit Ninja",
+      "author": "@itzMahmudj",
+      "version": "1.0.2",
+      "icon": "Eglop/11",
+      "description": "Fruit Ninja! разрезай фрукты, собирай комбо и делись рекордами прямо в чате.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/fruit_ninja.plugin",
+      "hash": "0a09a7cc48ec48ea9d408f4a7107866ebe11cb008255d929156ef536b5f391d4",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Fun",
+          "key_avatar_background2Cyan"
+        ]
+      ]
+    },
+    {
+      "id": "type_flow_exteraflow",
+      "name": "Type Flow",
+      "author": "@exteraFlow",
+      "version": "1.7",
+      "icon": "ForPlugin/1",
+      "description": "✨ Делает набор текста в чатах живым и приятным.\n\n✦ Плавное появление букв и слов при вводе (включая свайп и подписи к фото) с выбором стиля и скорости.\n❄️ Вылет частиц из букв при печати и стирании — снежинки, искры, сердечки, эхо-буквы или любые свои символы.\n✦ Эффекты стирания на Backspace и кастомный скользящий курсор с выбором формы, цвета и шлейфа.\n★ Своя надпись в пустой строке ввода, кнопка случайного подбора эффектов и сохранение своих пресетов.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/type_flow_exteraflow.plugin",
+      "hash": "04c0c1d24b41d12972fd3be0d7ea3720cc217d8bdb07a5e2b0d3797e06746703",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ]
+    },
+    {
+      "id": "edit_saver",
+      "name": "Edit and Media Drafts / Черновики правок и медиа",
+      "author": "@xeate @xeplagin",
+      "version": "1.4.2",
+      "icon": "XPlagin/0",
+      "description": "Collapses selected photos into the input and saves edit and attachment drafts. / Сворачивает выбранные фото в поле ввода и сохраняет черновики правок и вложений.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/edit_saver.plugin",
+      "hash": "51c2824a205462b96223750e954be29a5bc15c1890c022e6dac08389d5ea82aa",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ]
+    },
+    {
       "id": "faceit_live_tracker",
       "name": "FACEIT CS2 Live Tracker",
       "author": "@detourxx",
