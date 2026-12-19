@@ -1,6 +1,23 @@
 {
   "plugins": [
     {
+      "id": "advanced_autodownload",
+      "name": "Advanced Download",
+      "author": "@KUNSESHBOY",
+      "version": "1.0.0",
+      "icon": "M_A665/3",
+      "description": "RU: Автозагрузка фото, видео и файлов отдельно для каждого чата и канала. Управление через сабменю «Плагины» в меню «три точки». Дополнительно настройки лимита кэша и максимальный вес файла/фото/видео для автозагрузки.\n\nОтключите встроенную автозагрузку для мобильной сети и Wi-Fi. Обе ссылки доступны в настройках плагина → «Автозагрузка в Telegram».\n\nEN: Per-chat and per-channel autodownload of photos, videos and files. Controlled from the “Plugins” submenu in the three-dot menu. Also includes a cache limit and a maximum file/photo/video size for autodownload.\n\nTurn off Telegram’s built-in autodownload for mobile data and Wi-Fi. Both links are in the plugin settings → “Telegram autodownload”.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/advanced_autodownload.plugin",
+      "hash": "235f43617c084a3a0ee5385211e2b8e234baf9addf7f7c57bb0af5ba5688e70d",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ]
+    },
+    {
       "id": "soundalive",
       "name": "SoundAlive",
       "author": "@oodze & @Slucket",
@@ -411,23 +428,6 @@
       "description": "Музыкальный раздел: YouTube Music (играет без входа), Яндекс Музыка, SoundCloud, VK Музыка (вход во встроенном окне), Radio Browser; плейлисты, поиск, плеер, офлайн.",
       "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/more_music.plugin",
       "hash": "e508e3edacc120279f326bf1daa487985d5cbd3a0ef39e3abbd607024c16abb9",
-      "app_version": ">=13.1.1",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ]
-    },
-    {
-      "id": "advanced_autodownload",
-      "name": "Advanced Download",
-      "author": "@KUNSESHBOY",
-      "version": "1.0.0",
-      "icon": "M_A665/3",
-      "description": "Автозагрузка фото, видео и файлов отдельно для каждого чата и канала. Управление через сабменю «Плагины» в меню «три точки». Дополнительно настройки лимита кэша и максимальный вес файла/фото/видео для автозагрузки.\n\nОтключите встроенную автозагрузку для мобильной сети и Wi-Fi. Обе ссылки доступны в настройках плагина → «Автозагрузка в Telegram».",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/advanced_autodownload.plugin",
-      "hash": "5f672e744d89af1db487d58c8b8a2a36635f702f539da1be86997167d412721c",
       "app_version": ">=13.1.1",
       "tags": [
         [
