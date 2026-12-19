@@ -1,6 +1,28 @@
 {
   "plugins": [
     {
+      "id": "chat_write_lock",
+      "name": "Chat Write Lock",
+      "author": "@GetXetra",
+      "version": "1.1.0",
+      "icon": "Xetra/0",
+      "description": "Запрещает отправку сообщений и пересылку в выбранные чаты, чтобы случайно ничего не написать.\n\n• Тихие часы: запрет действует только в заданное время.\n• Правила: сразу все личные чаты, группы, каналы или вообще всё.\n• Блокировка и разблокировка на время или до даты: вводите срок (30, 2ч, 3д, 2 мес) или дату (17:00, 25.12 18:30).\n\nВсё в одном окне: отправьте .lock в чат или три точки в чате → Запрет писать. Быстро снять запрет: .unlock или .unlock 30.\n",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/chat_write_lock.plugin",
+      "hash": "631f818273090e687fd6f31d4f9ece97070a9e6181acbe57e3677125884e0d40",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ],
+      "versions": {
+        "1.0.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/chat_write_lock/chat_write_lock_v1.0.0.plugin"
+        }
+      }
+    },
+    {
       "id": "sticker_pack_manager",
       "name": "Sticker Pack Manager",
       "author": "@palas_si",
@@ -372,23 +394,6 @@
         [
           "Informational",
           "key_color_lightblue"
-        ]
-      ]
-    },
-    {
-      "id": "chat_write_lock",
-      "name": "Chat Write Lock",
-      "author": "@GetXetra",
-      "version": "1.0.0",
-      "icon": "Xetra/0",
-      "description": "Запрещает отправку сообщений в выбранных чатах, чтобы случайно ничего не написать. Можно ограничить блокировку ночными часами и временно снять её.\n\nВключить: три точки в чате → Плагины → «Запрет писать» или команда .lock\nСнять: .unlock, на время: .unlock 15 (минут)\n",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/chat_write_lock.plugin",
-      "hash": "17f5185501b70f87cf4e62e7c43653f6b9e72540a57a3982241a7e136a3e9bbc",
-      "app_version": ">=13.1.1",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
         ]
       ]
     },
