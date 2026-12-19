@@ -1,6 +1,33 @@
 {
   "plugins": [
     {
+      "id": "md3_navbars_everywhere",
+      "name": "MD3 Navbars Everywhere",
+      "author": "@Slucket",
+      "version": "1.2.0",
+      "description": "Applies MD3-styled navbars to attach menu, statistics and gifts preview screens. Requires exteraGram's MD3 navbar to be on.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/md3_navbars_everywhere.plugin",
+      "hash": "d43322a1e9cfb79d8b701a0841313603828184079b746b5e7b9801623f26a0fb",
+      "app_version": ">=13.2.0",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ],
+      "versions": {
+        "1.0.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/md3_navbars_everywhere/md3_navbars_everywhere_v1.0.0.plugin"
+        },
+        "1.0.1": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/md3_navbars_everywhere/md3_navbars_everywhere_v1.0.1.plugin"
+        },
+        "1.1.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/md3_navbars_everywhere/md3_navbars_everywhere_v1.1.0.plugin"
+        }
+      }
+    },
+    {
       "id": "more_music",
       "name": "MoreMusic",
       "author": "@Snaps_Game, @Electro_gg, Claude",
@@ -2007,30 +2034,6 @@
         },
         "2.2": {
           "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/ios_overscroll/ios_overscroll_v2.2.plugin"
-        }
-      }
-    },
-    {
-      "id": "md3_navbars_everywhere",
-      "name": "MD3 Navbars Everywhere",
-      "author": "@Slucket",
-      "version": "1.1.0",
-      "description": "Applies MD3-styled navbars to attach menu, statistics and gifts preview screens. Requires exteraGram's MD3 navbar to be on.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/md3_navbars_everywhere.plugin",
-      "hash": "dfecd46242991836dbc7a8fd289d49bc8118f981c7a1f6dd97fd33137c81aad8",
-      "app_version": ">=13.2.0",
-      "tags": [
-        [
-          "Customization",
-          "key_avatar_backgroundViolet"
-        ]
-      ],
-      "versions": {
-        "1.0.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/md3_navbars_everywhere/md3_navbars_everywhere_v1.0.0.plugin"
-        },
-        "1.0.1": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/md3_navbars_everywhere/md3_navbars_everywhere_v1.0.1.plugin"
         }
       }
     },
