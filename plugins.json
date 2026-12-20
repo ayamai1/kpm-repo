@@ -1,6 +1,37 @@
 {
   "plugins": [
     {
+      "id": "antispam",
+      "name": "Antispam",
+      "author": "@lisurgut",
+      "version": "3.0.38",
+      "icon": "SillyKittens6/1",
+      "description": "Сворачивает повторы и быстрый спам в выбранных чатах.\nFolds repeated messages and rapid spam in selected chats.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/antispam.eaf",
+      "hash": "760c9b0cef60bd28e3b2b2a80df642ced673bb0726580c18115f516fadf5c427",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ],
+      "versions": {
+        "2.3.15": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/antispam/antispam_v2.3.15.eaf"
+        },
+        "2.3.21": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/antispam/antispam_v2.3.21.eaf"
+        },
+        "2.3.30": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/antispam/antispam_v2.3.30.eaf"
+        },
+        "3.0.35": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/antispam/antispam_v3.0.35.eaf"
+        }
+      }
+    },
+    {
       "id": "plugin_guard",
       "name": "Plugin Guard",
       "author": "@dekma0091 && @DefinitelyNotDekma",
@@ -1029,34 +1060,6 @@
       "versions": {
         "1.0.0": {
           "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/swipe_reaction_carousel/swipe_reaction_carousel_v1.0.0.plugin"
-        }
-      }
-    },
-    {
-      "id": "antispam",
-      "name": "Antispam",
-      "author": "@lisurgut",
-      "version": "3.0.35",
-      "icon": "SillyKittens6/1",
-      "description": "Сворачивает повторы и быстрый спам в выбранных чатах.\nFolds repeated messages and rapid spam in selected chats.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/antispam.eaf",
-      "hash": "2dfa6ba2a994cec3c50e212284424c0af5c6ce791e8c3198f06b23a92bd8859c",
-      "app_version": ">=13.1.1",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ],
-      "versions": {
-        "2.3.15": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/antispam/antispam_v2.3.15.eaf"
-        },
-        "2.3.21": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/antispam/antispam_v2.3.21.eaf"
-        },
-        "2.3.30": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/antispam/antispam_v2.3.30.eaf"
         }
       }
     },
