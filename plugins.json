@@ -1,6 +1,62 @@
 {
   "plugins": [
     {
+      "id": "settings_tweaker",
+      "name": "Settings Tweaker",
+      "author": "@shaeply",
+      "version": "3.1",
+      "icon": "tgmacicons/14",
+      "description": "Скрытие пунктов настроек, улучшенное меню отладки.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/settings_tweaker.eaf",
+      "hash": "cebcf187844c42a0b10148a57c6fbdddbb25815ae0152f2d387895292bf82e0c",
+      "app_version": ">=12.10.6",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ],
+      "versions": {
+        "2.1": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/settings_tweaker/settings_tweaker_v2.1.plugin"
+        },
+        "3.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/settings_tweaker/settings_tweaker_v3.0.eaf"
+        }
+      }
+    },
+    {
+      "id": "auto_proxy_collector",
+      "name": "Proxy Collector",
+      "author": "@EvilHotDead",
+      "version": "2.0",
+      "icon": "pk_5199573_by_Ctikerubot/65",
+      "description": "Collects proxies from Telegram channels/chats/forum topics and URL subscriptions, verifies them with a real protocol handshake, ranks them and auto-switches on failure. RU: Собирает прокси из каналов, чатов, топиков форумов и подписок, проверяет реальным handshake, сортирует и переключает при обрыве.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/auto_proxy_collector.plugin",
+      "hash": "72cb5f62a305478d649faf2742d896a516cbe950cb3636b37e97ab684d78da62",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ],
+      "versions": {
+        "1.0.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/auto_proxy_collector/auto_proxy_collector_v1.0.0.plugin"
+        },
+        "1.1": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/auto_proxy_collector/auto_proxy_collector_v1.1.plugin"
+        },
+        "1.2": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/auto_proxy_collector/auto_proxy_collector_v1.2.plugin"
+        },
+        "1.3": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/auto_proxy_collector/auto_proxy_collector_v1.3.plugin"
+        }
+      }
+    },
+    {
       "id": "antispam",
       "name": "Antispam",
       "author": "@lisurgut",
@@ -1221,28 +1277,6 @@
       }
     },
     {
-      "id": "settings_tweaker",
-      "name": "Settings Tweaker",
-      "author": "@shaeply",
-      "version": "3.0",
-      "icon": "tgmacicons/14",
-      "description": "Скрытие пунктов настроек, графическое меню отладки.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/settings_tweaker.eaf",
-      "hash": "ee4322ea8b494d6ae44c0cdeae16953812650c4f0d28f4534bd6cad7475270fc",
-      "app_version": ">=12.10.6",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ],
-      "versions": {
-        "2.1": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/settings_tweaker/settings_tweaker_v2.1.plugin"
-        }
-      }
-    },
-    {
       "id": "zwyCompactPlugins",
       "name": "CompactPlugins",
       "author": "@zwylair",
@@ -2261,34 +2295,6 @@
         },
         "2.0.2": {
           "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/meeow_reswaga/meeow_reswaga_v2.0.2.eaf"
-        }
-      }
-    },
-    {
-      "id": "auto_proxy_collector",
-      "name": "Proxy Collector",
-      "author": "@EvilHotDead",
-      "version": "1.3",
-      "icon": "pk_5199573_by_Ctikerubot/65",
-      "description": "Автоматически собирает свежие прокси из каналов, чатов, топиков и ссылок-подписок. Проверяет реальную скорость, поднимает быстрые наверх и переключает при обрыве связи.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/auto_proxy_collector.plugin",
-      "hash": "a6a2daeeee99215526055f5b15dd32a44f1b916388545a4fd188b985514b69af",
-      "app_version": ">=13.1.1",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ],
-      "versions": {
-        "1.0.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/auto_proxy_collector/auto_proxy_collector_v1.0.0.plugin"
-        },
-        "1.1": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/auto_proxy_collector/auto_proxy_collector_v1.1.plugin"
-        },
-        "1.2": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/auto_proxy_collector/auto_proxy_collector_v1.2.plugin"
         }
       }
     },
