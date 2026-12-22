@@ -1,6 +1,48 @@
 {
   "plugins": [
     {
+      "id": "music_tabs",
+      "name": "Плейлисты в тг",
+      "author": "@agroplagins",
+      "version": "4.5",
+      "description": "Вкладки в музыке профиля. В каждую вкладку можно добавлять песни. Настройки: темы, цвета, анимация, язык.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/music_tabs.plugin",
+      "hash": "4e7ae93312f537ed0ace93ea8461d5f74c4e21b6819c72d9e45a54f02fc6d969",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ],
+      "versions": {
+        "3.1": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/music_tabs/music_tabs_v3.1.plugin"
+        }
+      }
+    },
+    {
+      "id": "stars_spent_stats",
+      "name": "Stars Stats",
+      "author": "@unciaa",
+      "version": "1.3.0",
+      "description": "Считает все потраченные Telegram Stars за всё время: итоги, траты по месяцам, категории, статистика по пользователям, история и примерная сумма в USD/EUR/UAH/RUB. Открывается из бокового меню («Статистика звёзд») или из настроек плагина. / Tracks all-time Telegram Stars spending with monthly stats, categories, per-user chat stats, history, and estimated USD/EUR/UAH/RUB value. Open from the side drawer («Stars Stats») or plugin settings.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/stars_spent_stats.plugin",
+      "hash": "b4235361867c6d13764cb1da9322e5f81057174f0e86105ebd4f04fbb68f1e77",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Informational",
+          "key_color_lightblue"
+        ]
+      ],
+      "versions": {
+        "1.2.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/stars_spent_stats/stars_spent_stats_v1.2.0.plugin"
+        }
+      }
+    },
+    {
       "id": "game_arcade",
       "name": "Arcade Games",
       "author": "@Art_727 & @artplugins",
@@ -459,22 +501,6 @@
       ]
     },
     {
-      "id": "stars_spent_stats",
-      "name": "Stars Stats",
-      "author": "@unciaa",
-      "version": "1.2.0",
-      "description": "Считает все потраченные Telegram Stars за всё время: итоги, траты по месяцам, категории, история и примерная сумма в USD/EUR/UAH/RUB. Открывается из бокового меню («Статистика звёзд») или из настроек плагина. / Tracks all-time Telegram Stars spending with monthly stats, categories, history, and estimated USD/EUR/UAH/RUB value. Open from the side drawer («Stars Stats») or plugin settings.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/stars_spent_stats.plugin",
-      "hash": "960260359f9a8a6468d2dda9288b6cfbc4f97eed8d772cdf7b83960c78353945",
-      "app_version": ">=13.1.1",
-      "tags": [
-        [
-          "Informational",
-          "key_color_lightblue"
-        ]
-      ]
-    },
-    {
       "id": "message_cleaner",
       "name": "Message Cleaner",
       "author": "@zxplugins",
@@ -874,22 +900,6 @@
       "description": "HapticPro - flagship haptic engine for exteraGram. Android 12+ (API 31)",
       "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/HapticPro.plugin",
       "hash": "14e069ba86f03971af110ef21b6791ec73c0c7ffc08c9e164200fee847b294a2",
-      "app_version": ">=13.1.1",
-      "tags": [
-        [
-          "Customization",
-          "key_avatar_backgroundViolet"
-        ]
-      ]
-    },
-    {
-      "id": "music_tabs",
-      "name": "Плейлисты в тг",
-      "author": "@agroplagins",
-      "version": "3.1",
-      "description": "Вкладки в музыке профиля (до 20 штук). В каждую вкладку можно добавлять песни. Настройки: темы, цвета, анимация, язык.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/music_tabs.plugin",
-      "hash": "9aca8c1a58ed1cdf14f8155e45986d65d5aac24146e2233d3ce02bcea055cdfe",
       "app_version": ">=13.1.1",
       "tags": [
         [
