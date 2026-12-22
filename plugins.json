@@ -1,6 +1,56 @@
 {
   "plugins": [
     {
+      "id": "game_arcade",
+      "name": "Arcade Games",
+      "author": "@Art_727 & @artplugins",
+      "version": "1.3.0",
+      "icon": "ArtPack99/34",
+      "description": "Нативный Chrome Dino, 2048, Flappy Bird и Out Run (Demo версия) в exteraGram/Ayugram",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/game_arcade.eaf",
+      "hash": "be552a6e5e8b9cbb83a1db7cc55947639651c68be85af998f87d71a496b4ddd0",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Fun",
+          "key_avatar_background2Cyan"
+        ]
+      ],
+      "versions": {
+        "1.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/game_arcade/game_arcade_v1.0.plugin"
+        },
+        "1.1": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/game_arcade/game_arcade_v1.1.plugin"
+        },
+        "1.2": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/game_arcade/game_arcade_v1.2.plugin"
+        }
+      }
+    },
+    {
+      "id": "no_video_compress",
+      "name": "No Video Compress",
+      "author": "@mochensky",
+      "version": "1.1.1",
+      "icon": "no_video_compress/0",
+      "description": "Отправляйте видео без сжатия. Режим можно выбрать в меню вложений.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/no_video_compress.plugin",
+      "hash": "4efb75dbf5195aef3c387d72da0c4fad07ff61d64821efc853c1144e279c0e30",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ],
+      "versions": {
+        "1.0.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/no_video_compress/no_video_compress_v1.0.0.plugin"
+        }
+      }
+    },
+    {
       "id": "Crypter",
       "name": "Crypter",
       "author": "@MRDimons",
@@ -421,23 +471,6 @@
         [
           "Informational",
           "key_color_lightblue"
-        ]
-      ]
-    },
-    {
-      "id": "no_video_compress",
-      "name": "No Video Compress",
-      "author": "@mochensky",
-      "version": "1.0.0",
-      "icon": "no_video_compress/0",
-      "description": "Отправляет видео без перекодирования, чтобы сжатие не раздувало файл и не тратило время. Кнопка режима находится в меню ⋮ при выборе видео.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/no_video_compress.plugin",
-      "hash": "9a4f91e581be4537d932993649d2951e810de2c1c78d0bb58d8136447e1994e2",
-      "app_version": ">=13.1.1",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
         ]
       ]
     },
@@ -1344,31 +1377,6 @@
           "key_avatar_background2Orange"
         ]
       ]
-    },
-    {
-      "id": "game_arcade",
-      "name": "Arcade Games",
-      "author": "@Art_727 & @lerowplug",
-      "version": "1.2",
-      "icon": "ArtPack99/34",
-      "description": "Легендарные игры 2048, Flappy Bird и Chrome Dino прямо в клиенте. Сделан на основе плагина Flappy Bird, автор @hijut",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/game_arcade.plugin",
-      "hash": "fcd6ff107396c03ae3c70526a15830aceb6fdf6bd8ff7e39b5796502d9c22066",
-      "app_version": ">=13.1.1",
-      "tags": [
-        [
-          "Fun",
-          "key_avatar_background2Cyan"
-        ]
-      ],
-      "versions": {
-        "1.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/game_arcade/game_arcade_v1.0.plugin"
-        },
-        "1.1": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/game_arcade/game_arcade_v1.1.plugin"
-        }
-      }
     },
     {
       "id": "circlet",
