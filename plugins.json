@@ -1,6 +1,151 @@
 {
   "plugins": [
     {
+      "id": "Crypter",
+      "name": "Crypter",
+      "author": "@MRDimons",
+      "version": "5.2.1",
+      "icon": "AnimatedEmojies/16",
+      "description": "Шифратор сообщений и файлов на **XChaCha20-Poly1305** + **scrypt**.\nТекст: `.cip [пароль] [текст]` • Файлы: `.mrdcrypt` (сжатие + потоковое AEAD-шифрование).",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/Crypter.plugin",
+      "hash": "388fb4d3b13c8ea56967103b9bacd58d8341910a20a8b6d5d671c4f44b8c94cc",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ],
+      "versions": {
+        "2.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/Crypter/Crypter_v2.0.plugin"
+        }
+      }
+    },
+    {
+      "id": "faceit_live_tracker",
+      "name": "FACEIT CS2 Live Tracker",
+      "author": "@detoPlugins",
+      "version": "1.1.0",
+      "icon": "faceit_live_tracker/0",
+      "description": "Трекер статистики CS2 с FACEIT и HLTV прямо в Telegram: карточки игроков и про-сцены, сравнение 1v1, лайв-матчи, список отслеживаемых игроков, графики и экспорт в PNG.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/faceit_live_tracker.plugin",
+      "hash": "714d7a86013cd4524a7fdb7ac0b4279be1bae87dc254d0d4ea6373f219711407",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Informational",
+          "key_color_lightblue"
+        ]
+      ],
+      "versions": {
+        "1.0.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/faceit_live_tracker/faceit_live_tracker_v1.0.0.plugin"
+        }
+      }
+    },
+    {
+      "id": "ExteraWall",
+      "name": "ExteraWall",
+      "author": "@ExteraWall",
+      "version": "1.3.1",
+      "icon": "MaxExteraPluginsStickers/37",
+      "description": "[EN]: Message wall in your profile, just like good old Telegram. Open the Wall tab in any profile; authorize in plugin settings to post and react.\n\n[RU]: Стена сообщений в профиле, как в старом добром Telegram. Откройте вкладку «Стена» в любом профиле; для отправки записей и реакций авторизуйтесь в настройках плагина.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/ExteraWall.plugin",
+      "hash": "6767e7902a10fd65a0c6efb073d0ebd0c84c97a261dfddd61fcf2c7833a1600a",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ]
+    },
+    {
+      "id": "iOSExp",
+      "name": "iOS Experience",
+      "author": "@itsRin, @rPlugin",
+      "version": "2.0.0",
+      "icon": "stikerpack_54_by_Stickerss2bot/3",
+      "description": "Bringing iOS style to Telegram with Real Liquid Glass, Adaptive Header, smooth animations, and more UI changes.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/iOSExp.plugin",
+      "hash": "7a202457a7d8bde50407edddb24e47467719e22f161dcf15c4ace2a5b420aee3",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ]
+    },
+    {
+      "id": "greeting_sticker_pack",
+      "name": "Greeting Sticker Pack",
+      "author": "@ayankokh",
+      "version": "1.0.0",
+      "icon": "StickersAyankokh/1",
+      "description": "Плагин позволяет зайти в набор приветственного стикера в пустом чате с любым пользователем.\nЗажми по стикеру — открывает набор.\nТап по стикеру — отправляет стикер в чат.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/greeting_sticker_pack.plugin",
+      "hash": "7f8dfb770fcaa0609cbc5049214017dd5d201a015345c59307458c2100575b2d",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ]
+    },
+    {
+      "id": "no_gif_autoload",
+      "name": "No GIF Autoload",
+      "author": "@KUNSESHBOY",
+      "version": "1.0.0",
+      "icon": "M_A665/5",
+      "description": "Отключает автозагрузку и автовоспроизведение GIF в списке до нажатия на GIF.\nОтображает GIF в непрогруженной миниатюре.\n\nDisables auto-downloading and auto-playing of GIFs in the list until you click on a GIF\nDisplays GIF in unloaded thumbnail.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/no_gif_autoload.plugin",
+      "hash": "2590ee7a7c45fe8952a1f36613f70785ba48d037f9370d8a0c0db248b08b880b",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Messages",
+          "key_avatar_backgroundGreen"
+        ]
+      ]
+    },
+    {
+      "id": "markpost",
+      "name": "MarkPost",
+      "author": "@limeplug",
+      "version": "1.1.0",
+      "icon": "ipyoxtdv_by_stickrubot/1",
+      "description": "Открывает Markdown в редакторе постов и сохраняет публикации в .md",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/markpost.plugin",
+      "hash": "ff3752f21983ae4e0999ba981a3ba3339caae4a3a11443e1c0211ac696cdc20b",
+      "app_version": ">=13.2.2",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ]
+    },
+    {
+      "id": "battery_emoji_status",
+      "name": "Battery Emoji Status",
+      "author": "@alfascam",
+      "version": "2.4.0",
+      "description": "Динамический Premium эмодзи-статус: по заряду батареи, по минутам часов, по часам или по дню месяца. Восстанавливает предыдущий статус при отключении.\n\nDynamic Premium emoji status based on battery level, current minute, current hour, or day of the month. Restores the previous status when disabled.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/battery_emoji_status.plugin",
+      "hash": "10549e9f2e9698daccc33c3b45f4877a68f1be695a6d97fdbfc37d33888d67a1",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Informational",
+          "key_color_lightblue"
+        ]
+      ]
+    },
+    {
       "id": "passguard",
       "name": "Security Manager",
       "author": "@xeate, @xeplagin",
@@ -260,23 +405,6 @@
         [
           "Customization",
           "key_avatar_backgroundViolet"
-        ]
-      ]
-    },
-    {
-      "id": "faceit_live_tracker",
-      "name": "FACEIT CS2 Live Tracker",
-      "author": "@detourxx",
-      "version": "1.0.0",
-      "icon": "faceit_live_tracker/0",
-      "description": "Трекер статистики CS2 с FACEIT и HLTV прямо в Telegram: карточки игроков и про-сцены, сравнение 1v1, лайв-матчи, список отслеживаемых игроков, графики и экспорт в PNG.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/faceit_live_tracker.plugin",
-      "hash": "989740235978934178a33b73cb076dd46a3dd429b5fa3f75bf911eeb303d1bbc",
-      "app_version": ">=13.1.1",
-      "tags": [
-        [
-          "Informational",
-          "key_color_lightblue"
         ]
       ]
     },
@@ -16586,23 +16714,6 @@
       "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/forceedge2edge.plugin",
       "hash": "1b8d4a82c7e4f30e884a7bfaa85c82c791dda3a22658b0c71925838f0389b01c",
       "app_version": ">=12.2.3",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ]
-    },
-    {
-      "id": "Crypter",
-      "name": "Crypter",
-      "author": "@MRDimons",
-      "version": "2.0",
-      "icon": "AnimatedEmojies/16",
-      "description": "Простенький шифратор текста с паролем. Пример: .cip [пароль] [текст] \n update: улучшено шифрование, исправлены настройки",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/Crypter.plugin",
-      "hash": "9a0716ed168e66f48fcc637591e7e5f86037d005dc2ccceaaaa5fb7aec0b5c9e",
-      "app_version": ">=11.12.0",
       "tags": [
         [
           "Utilities",
