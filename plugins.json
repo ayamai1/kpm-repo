@@ -1,6 +1,28 @@
 {
   "plugins": [
     {
+      "id": "yt_dlp_lab_medyzua",
+      "name": "yt-dlp Lab",
+      "author": "@medyzua, @rei_plugins, Claude",
+      "version": "5.8.6",
+      "icon": "Dzhekee/1",
+      "description": "Музыкальный менеджер для Telegram: плейлисты из YouTube Music, VK, Яндекс Музыки, Spotify, Deezer, Apple Music и SoundCloud, автозагрузка новых треков в твои каналы, без дублей. Если у сервиса нет звука, трек подбирается на YouTube и SoundCloud.\nНа основе Playlist to Profile от @rei_plugins.\n\nMusic manager for Telegram: playlists from YouTube Music, VK, Yandex Music, Spotify, Deezer, Apple Music and SoundCloud, auto-upload of new tracks to your channels, no duplicates. If a service has no audio, the track is matched on YouTube and SoundCloud.\nBased on Playlist to Profile by @rei_plugins.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/yt_dlp_lab_medyzua.plugin",
+      "hash": "5c35206718278d3e238a9712df4d45fc6288a99621cfb8eb3733922ffbe9f0bd",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ],
+      "versions": {
+        "5.5.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/yt_dlp_lab_medyzua/yt_dlp_lab_medyzua_v5.5.0.plugin"
+        }
+      }
+    },
+    {
       "id": "music_tabs",
       "name": "Плейлисты в тг",
       "author": "@agroplagins",
@@ -1156,23 +1178,6 @@
         [
           "Customization",
           "key_avatar_backgroundViolet"
-        ]
-      ]
-    },
-    {
-      "id": "yt_dlp_lab_medyzua",
-      "name": "yt-dlp Lab",
-      "author": "@medyzua, @rei_plugins, ChatGPT, Claude",
-      "version": "5.5.0",
-      "icon": "Dzhekee/1",
-      "description": "Музыкальный менеджер для Telegram: плейлисты из YouTube Music, VK, Яндекс Музыки, Spotify и SoundCloud, автозагрузка новых треков в твои каналы, без дублей.\nНа основе Playlist to Profile от @rei_plugins.\n\nMusic manager for Telegram: playlists from YouTube Music, VK, Yandex Music, Spotify and SoundCloud, auto-upload of new tracks to your channels, no duplicates.\nBased on Playlist to Profile by @rei_plugins.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/yt_dlp_lab_medyzua.plugin",
-      "hash": "a3f3d51cb850be401b131be1cca2aa8f0002f5570b2843650c1296a05e3923bf",
-      "app_version": ">=13.1.1",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
         ]
       ]
     },
