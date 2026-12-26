@@ -1,6 +1,31 @@
 {
   "plugins": [
     {
+      "id": "direct_drop_send_fork",
+      "name": "DragnDrop Send (Fork)",
+      "author": "original @koshbko, fork by @qe4ank, Gemini",
+      "version": "3.0.8",
+      "icon": "animasha_emoji/20",
+      "description": "Двусторонний Drag&Drop: перетаскивание файлов/медиа/текста (докидывание в альбом, скрепка без сжатия, возврат в чат с таймером, вырезание с фото/Live Photo/видео на паузе и нативный редактор стикера).",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/direct_drop_send_fork.plugin",
+      "hash": "c1b85d447f0b2ba6c09161aa3076c33a81112657487e4d390060a0f406eba998",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ],
+      "versions": {
+        "2.0.23": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/direct_drop_send_fork/direct_drop_send_fork_v2.0.23.plugin"
+        },
+        "2.0.24": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/direct_drop_send_fork/direct_drop_send_fork_v2.0.24.plugin"
+        }
+      }
+    },
+    {
       "id": "tg-streaks",
       "name": "Streaks",
       "author": "@n08i40k_extera & @RoflPlugins",
@@ -6081,27 +6106,6 @@
         },
         "1.9.2": {
           "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/msg_stats/msg_stats_v1.9.2.plugin"
-        }
-      }
-    },
-    {
-      "id": "direct_drop_send_fork",
-      "name": "DragnDrop Send (Fork)",
-      "author": "original @koshbko, fork by @qe4ank, Gemini Argon",
-      "version": "2.0.24",
-      "description": "Двусторонний Drag&Drop: перетаскивание медиа и файлов (с открытием нативного меню файлов и редактора медиа), а также перенос выделенного текста (Форк).",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/direct_drop_send_fork.plugin",
-      "hash": "42b98b2773b008966da706da9960613e28a50bf91e3ec27d1043b22ba166f019",
-      "app_version": ">=12.10.6",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ],
-      "versions": {
-        "2.0.23": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/direct_drop_send_fork/direct_drop_send_fork_v2.0.23.plugin"
         }
       }
     },
