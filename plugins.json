@@ -1,6 +1,271 @@
 {
   "plugins": [
     {
+      "id": "channels_in_common",
+      "name": "Channels in Common",
+      "author": "@itNotMax - @MaxExteraPlugins",
+      "version": "1.0.2",
+      "icon": "MaxExteraPluginsStickers/39",
+      "description": "[EN]: Channels tab in user profiles. Shows the channels you admin and whether the user is subscribed to them.\n\n[RU]: Вкладка «Каналы» в профилях пользователей. Показывает каналы, где вы админ, и подписан ли на них пользователь.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/channels_in_common.plugin",
+      "hash": "d67610c5d89376ec3a452990008c2697647d59c179c8b4b8aa41f5769329d95c",
+      "app_version": ">=12.1.1",
+      "tags": [
+        [
+          "Informational",
+          "key_color_lightblue"
+        ]
+      ],
+      "versions": {
+        "1.0.1": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/channels_in_common/channels_in_common_v1.0.1.plugin"
+        }
+      }
+    },
+    {
+      "id": "headerly_m3e",
+      "name": "Headerly m3e",
+      "author": "@artgora_dev",
+      "version": "1.1.0",
+      "description": "Оформление заголовков и элементов интерфейса exteraGram в стиле Material 3 Expressive.\n\nПлавные формы, адаптивные цвета и живое прогрессивное размытие. Headerly преображает шапки чатов и каналов, панель главного экрана, вкладки папок и другие элементы, сохраняя привычный интерфейс Telegram.\n\nНастраивайте оформление под себя, выбирая подходящие элементы и эффекты.\n\n**После применения плагина перезапустите приложение.**",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/headerly_m3e.eaf",
+      "hash": "9daf3334eedbaea3441d22e4ae24dc2106f7e66c5e2e8f9a6f9e60a8126545b5",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ],
+      "versions": {
+        "1.0.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/headerly_m3e/headerly_m3e_v1.0.0.eaf"
+        }
+      }
+    },
+    {
+      "id": "round_cam_pixel",
+      "name": "Round Cam Fix (Pixel)",
+      "author": "@b1opsiya",
+      "version": "1.2.2",
+      "description": "RU: Фикс камеры кружков для Google Pixel.\n• Фронталка не обрезает кадр при 60 FPS и стабилизации\n• Не открывшаяся камера перезапускается сама\n• Запись не замирает раз в 10 секунд\n• Кнопка телевика стоит на 5× (в AyuGram)\n• Бесшовное переключение выключено: с ним на Pixel 11 Pro камера может упасть посреди записи\nКак включить: Настройки exteraGram → Чаты → Камера, тип камеры Camera X. Чтобы была разница, включите там же «Расширенный диапазон FPS» (60 FPS).\nСделан на Pixel 11 Pro с AyuGram 13.1.1, по отзывам работает на Pixel 8 и 9. Если что-то не так, пришлите @b1opsiya журнал из настроек плагина.\n\nEN: Video message camera fix for Google Pixel.\n• The front camera does not crop the frame with 60 FPS and stabilization on\n• A camera that failed to open restarts by itself\n• Recording does not freeze every 10 seconds\n• The telephoto button is at 5× (in AyuGram)\n• Seamless switching is turned off: on Pixel 11 Pro it can crash the camera while recording\nHow to enable: exteraGram Preferences → Chats → Camera, set Camera Type to Camera X. To see the difference, turn on Extended FPS Range (60 FPS) there too.\nMade on a Pixel 11 Pro with AyuGram 13.1.1, works on Pixel 8 and 9 according to users. If something is wrong, send the log from the plugin settings to @b1opsiya.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/round_cam_pixel.plugin",
+      "hash": "633bd0cfe9fe546df96feb393c459786c36ec91f304aad7bf5c0e550747af712",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ],
+      "versions": {
+        "1.2": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/round_cam_pixel/round_cam_pixel_v1.2.plugin"
+        }
+      }
+    },
+    {
+      "id": "typing_pills",
+      "name": "Typing Pills",
+      "author": "@lisurgut",
+      "version": "2.0.8",
+      "icon": "SillyKittens6/1",
+      "description": "Анимированный индикатор действий в группах, личных чатах и у ботов. При ошибке предлагает отправить TXT-отчёт @lisurgut (ID 6222585321; диагностика, версии, username в имени файла) только после подтверждения. Предпросмотр использует только локально полученные действия текущего аккаунта, включая архив и скрытые чаты. При отсутствии активности показывает ваш профиль как пример.\n\nAnimated typing and activity indicators. On errors, offers to send a TXT diagnostic report to @lisurgut (ID 6222585321; diagnostics, versions, username in filename) only with your confirmation. Preview uses only locally received activity for the current account, including archived and hidden chats. When idle, it shows your profile as an example.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/typing_pills.plugin",
+      "hash": "2265db6027efed9167d65722cc343b72a1543e0933d8f0aff57106704e8668c9",
+      "app_version": ">=13.2.2",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ],
+      "versions": {
+        "2.0.1": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/typing_pills/typing_pills_v2.0.1.plugin"
+        }
+      }
+    },
+    {
+      "id": "no_referral",
+      "name": "No Referral",
+      "author": "@exteraGem",
+      "version": "1.3.0",
+      "icon": "exteraPlugins/0",
+      "description": "Защита от реферальных ссылок на ботов (t.me/бот?start=...). Вместо перехода по ссылке открывается чат с ботом без start-параметра или поиск с его юзернеймом. Реферальные ссылки в сообщениях подсвечиваются выбранным цветом, в том числе под словами. Чаты, где плагин работает, выбираются в настройках или командой .noref в нужном чате.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/no_referral.plugin",
+      "hash": "ee4cc96441846fb8f90b8964938d326c3e8cdd46a3518c019aaec00a7192a187",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ],
+      "versions": {
+        "1.2.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/no_referral/no_referral_v1.2.0.plugin"
+        }
+      }
+    },
+    {
+      "id": "more_music",
+      "name": "MoreMusic",
+      "author": "@Snaps_Game, @Electro_gg, Claude",
+      "version": "2.1.1",
+      "icon": "FortTeams/0",
+      "description": "Музыкальный раздел: YouTube Music (играет без входа), Яндекс Музыка, SoundCloud, VK Музыка (вход во встроенном окне), Radio Browser; плейлисты, поиск, плеер, офлайн.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/more_music.plugin",
+      "hash": "6e3758d192a2792526f45628a278d816007f6409bffdf45181c0d5d1674d0442",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ],
+      "versions": {
+        "2.1": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/more_music/more_music_v2.1.plugin"
+        }
+      }
+    },
+    {
+      "id": "pinned_order",
+      "name": "Move Pinned Plugins",
+      "author": "@ayankokh, @ayaPlugins",
+      "version": "1.0.0",
+      "icon": "StickersAyankokh/2",
+      "description": "Данный плагин позволяет перемещать закреплённые плагины в удобное вам место",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/pinned_order.plugin",
+      "hash": "dd1256907282a06d3dcab8171ecb93e2aebbbd233231ecb34666a083b697392e",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ]
+    },
+    {
+      "id": "postclean",
+      "name": "PostClean",
+      "author": "@Galaxy_RTX1",
+      "version": "1.0.2",
+      "icon": "postclean_icon/0",
+      "description": "Clean outgoing text, preserve code blocks, format JSON/code, and check Telegram length limits locally. / Локальная очистка текста, защита блоков кода, форматирование JSON и проверка лимитов Telegram.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/postclean.plugin",
+      "hash": "26f0885c715f099dfc462676a72ea050d243ff913ba5f8adf1d9b9a7a1d015fe",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ]
+    },
+    {
+      "id": "recent_emoji",
+      "name": "Bastion Emoji ∞",
+      "author": "@Bastion_Online",
+      "version": "1.1.2",
+      "icon": "Bastion_Online/1",
+      "description": "Последние использованные эмодзи идут первыми. Снимает ограничение в 48 записей в панели чата.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/recent_emoji.plugin",
+      "hash": "0745a539f7fd749ae45bf1943d2cdd339daf018a6414929199bb841cd400d6ea",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Informational",
+          "key_color_lightblue"
+        ]
+      ]
+    },
+    {
+      "id": "account_bubbles",
+      "name": "Account Bubbles",
+      "author": "@ruidzi",
+      "version": "0.7",
+      "description": "View your connected Telegram accounts as convenient avatar bubbles and switch between them with a single tap.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/account_bubbles.plugin",
+      "hash": "d9ddbee9a710d1a053aa797575df69beed990286bd39494b8b3d02361b06ee92",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ]
+    },
+    {
+      "id": "unread_inbox",
+      "name": "Unread Inbox",
+      "author": "@ruidzi | @ruiplugins",
+      "version": "2.4.1",
+      "icon": "exteraPlugins/1",
+      "description": "A dedicated inbox for unread chats and stories, with quick replies, reactions, and flexible filters.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/unread_inbox.plugin",
+      "hash": "74f117be0a15ea66ead6572c48f93f0febfa408fbb2a82d63bc068058d87f0e4",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Messages",
+          "key_avatar_backgroundGreen"
+        ]
+      ]
+    },
+    {
+      "id": "schedule",
+      "name": "Schedule",
+      "author": "@scvnms",
+      "version": "1.2.2",
+      "icon": "TgAndroidIcons/112",
+      "description": "Hold send, slide to Schedule, pick a time on a radial dial.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/schedule.plugin",
+      "hash": "da7c467af8f1c6e08c68b3e7926fe0f8c05a18f05f17be041309c4d62156574e",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Informational",
+          "key_color_lightblue"
+        ]
+      ]
+    },
+    {
+      "id": "tg_stats",
+      "name": "tg stats",
+      "author": "@nekn3n, @pluginsnerex",
+      "version": "1.0.0",
+      "icon": "iconstelegram/31",
+      "description": "Считает статистику переписок прямо на телефоне и рисует о тебе акварельную открытку: твой портрет, друзья на воздушных шарах, небо по твоему любимому часу, а в праздники праздничное оформление. При первом запуске скачивает рукописный шрифт из Google Fonts. Сообщения никуда не отправляются.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/tg_stats.plugin",
+      "hash": "04c05e91d4df0ef20fe027b04e50526cef331027e496626e4eb933e6a0358e2a",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Informational",
+          "key_color_lightblue"
+        ]
+      ]
+    },
+    {
+      "id": "voice_gram",
+      "name": "VoiceGram",
+      "author": "morgme (@morgmeplugins)",
+      "version": "2.4.1",
+      "icon": "morgmeplugins/4",
+      "description": "Видео, кружочки и аудио в голосовые. Выберите фрагмент до 5 минут, уберите тишину по краям, настройте скорость и громкость. Сохраните файл или отправьте в чат. Долгое нажатие на сообщение или кнопку отправки видео.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/voice_gram.plugin",
+      "hash": "9acc4da5633da9ed8df8e5e3e57af610c6dd57ef434a6c38c46c00bb767665c3",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ]
+    },
+    {
       "id": "no_video_compress",
       "name": "No Video Compress",
       "author": "@mochensky",
@@ -809,23 +1074,6 @@
           "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/md3_navbars_everywhere/md3_navbars_everywhere_v1.1.0.plugin"
         }
       }
-    },
-    {
-      "id": "more_music",
-      "name": "MoreMusic",
-      "author": "@Snaps_Game, @Electro_gg, Claude",
-      "version": "2.1",
-      "icon": "exteraPlugins/1",
-      "description": "Музыкальный раздел: YouTube Music (играет без входа), Яндекс Музыка, SoundCloud, VK Музыка (вход во встроенном окне), Radio Browser; плейлисты, поиск, плеер, офлайн.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/more_music.plugin",
-      "hash": "e508e3edacc120279f326bf1daa487985d5cbd3a0ef39e3abbd607024c16abb9",
-      "app_version": ">=13.1.1",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ]
     },
     {
       "id": "heatmap",
@@ -2386,22 +2634,6 @@
       "description": "Мульти-свайпы по чатам с точной spring-физикой Telegram iOS 26 (круглые кнопки и классика, полный свайп с дотягом) и iOS Peek & Pop предпросмотр по зажатию с живым GPU-блюром и Liquid Glass меню.",
       "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/ios_chat_list.plugin",
       "hash": "c7818f0d1b19a8031db55bb57c7941158838d3aaec3ea4142897f1508e1fb22a",
-      "app_version": ">=13.1.1",
-      "tags": [
-        [
-          "Customization",
-          "key_avatar_backgroundViolet"
-        ]
-      ]
-    },
-    {
-      "id": "headerly_m3e",
-      "name": "Headerly m3e",
-      "author": "@artgora_dev",
-      "version": "1.0.0",
-      "description": "Оформление заголовков и элементов интерфейса exteraGram в стиле Material 3 Expressive.\n\nПлавные формы, адаптивные цвета и живое прогрессивное размытие. Headerly преображает шапки чатов и каналов, панель главного экрана, вкладки папок и другие элементы, сохраняя привычный интерфейс Telegram.\n\nНастраивайте оформление под себя, выбирая подходящие элементы и эффекты.\n\n**После применения плагина перезапустите приложение.**",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/headerly_m3e.eaf",
-      "hash": "696b8af2a02fcdbc13f3b84b1acc5c25084f7b0208d771555097cef1768521ba",
       "app_version": ">=13.1.1",
       "tags": [
         [
