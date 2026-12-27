@@ -1,6 +1,72 @@
 {
   "plugins": [
     {
+      "id": "chat_colors",
+      "name": "Chat Colors",
+      "author": "@ryohes & @lerowplugin",
+      "version": "1.2.0",
+      "icon": "voodoo/5",
+      "description": "**Свои цвета и градиенты** для чатов в списке: палитра, стили и цвета по типам.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/chat_colors.plugin",
+      "hash": "5ac0674895b6fe6c109f108d7dcb232438716293261f2d3eba9fe4f15af8709a",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ],
+      "versions": {
+        "1.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/chat_colors/chat_colors_v1.0.plugin"
+        }
+      }
+    },
+    {
+      "id": "tweaklet",
+      "name": "Tweaklet",
+      "author": "@akresik",
+      "version": "4.0.0",
+      "icon": "akresIcons/2",
+      "description": "Набор различных твиков в одном плагине. Каждый твик включается отдельно в настройках плагина. Донат через CloudTips — добровольный.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/tweaklet.plugin",
+      "hash": "b65600567a4e817c002ed8ce89dea0a42d99d4c94e80790b66f41ad4252fd45d",
+      "app_version": ">=13.4.6",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ],
+      "versions": {
+        "1.2.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tweaklet/tweaklet_v1.2.0.eaf"
+        }
+      }
+    },
+    {
+      "id": "voice_gram",
+      "name": "VoiceGram",
+      "author": "morgme (@morgmeplugins)",
+      "version": "2.5.1",
+      "icon": "morgmeplugins/4",
+      "description": "Видео, кружочки и аудио в голосовые. Выберите фрагмент до 5 минут, уберите тишину по краям, настройте скорость и громкость. Сохраните файл или отправьте в чат. Долгое нажатие на сообщение или кнопку отправки видео.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/voice_gram.plugin",
+      "hash": "7a53a05002d3ee92192bcb02c258f32596bb1848aa860b0e557380e99826a8b6",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ],
+      "versions": {
+        "2.4.1": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/voice_gram/voice_gram_v2.4.1.plugin"
+        }
+      }
+    },
+    {
       "id": "direct_drop_send_fork",
       "name": "DragnDrop Send (Fork)",
       "author": "original @koshbko, fork by @qe4ank, Gemini",
@@ -379,23 +445,6 @@
         [
           "Informational",
           "key_color_lightblue"
-        ]
-      ]
-    },
-    {
-      "id": "voice_gram",
-      "name": "VoiceGram",
-      "author": "morgme (@morgmeplugins)",
-      "version": "2.4.1",
-      "icon": "morgmeplugins/4",
-      "description": "Видео, кружочки и аудио в голосовые. Выберите фрагмент до 5 минут, уберите тишину по краям, настройте скорость и громкость. Сохраните файл или отправьте в чат. Долгое нажатие на сообщение или кнопку отправки видео.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/voice_gram.plugin",
-      "hash": "9acc4da5633da9ed8df8e5e3e57af610c6dd57ef434a6c38c46c00bb767665c3",
-      "app_version": ">=13.1.1",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
         ]
       ]
     },
@@ -2035,23 +2084,6 @@
         [
           "Utilities",
           "key_avatar_background2Orange"
-        ]
-      ]
-    },
-    {
-      "id": "tweaklet",
-      "name": "Tweaklet",
-      "author": "@akresik",
-      "version": "1.2.0",
-      "icon": "Catz5Emoji/2",
-      "description": "Набор различных твиков в одном плагине. Каждый твик включается отдельно в настройках плагина.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/tweaklet.eaf",
-      "hash": "f42496d051615d2b0439ef74d7f4d55386dbfecbf73382329c10d8498a315654",
-      "app_version": ">=13.2.2",
-      "tags": [
-        [
-          "Customization",
-          "key_avatar_backgroundViolet"
         ]
       ]
     },
@@ -6639,23 +6671,6 @@
           "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/downloader/downloader_v2.5.plugin"
         }
       }
-    },
-    {
-      "id": "chat_colors",
-      "name": "Chat Colors",
-      "author": "@lerowc & @lerowplug",
-      "version": "1.0",
-      "icon": "voodoo/5",
-      "description": "**Свой цвет для выбранных чатов** в списке чатов.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/chat_colors.plugin",
-      "hash": "cda6a79ad8d73d6b3218bb10a441624f39feeb0e39e7989d140a2f41a24916e8",
-      "app_version": ">=12.10.6",
-      "tags": [
-        [
-          "Customization",
-          "key_avatar_backgroundViolet"
-        ]
-      ]
     },
     {
       "id": "camera_flip",
