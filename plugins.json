@@ -2951,34 +2951,6 @@
       ]
     },
     {
-      "id": "meeow_reswaga",
-      "name": "reSwaga",
-      "author": "@meeownnews",
-      "version": "2.1.0",
-      "icon": "remusic/7",
-      "description": "Плагин для отправки карточек и аудиофайлов треков что вы сейчас слушаете",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/meeow_reswaga.eaf",
-      "hash": "4efbcd287fe773c2f4ead6e2f85e18839195aa19ccc916a2e71d3e02ef6d66bf",
-      "app_version": ">=12.9.0",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ],
-      "versions": {
-        "2.0.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/meeow_reswaga/meeow_reswaga_v2.0.0.eaf"
-        },
-        "2.0.1": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/meeow_reswaga/meeow_reswaga_v2.0.1.eaf"
-        },
-        "2.0.2": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/meeow_reswaga/meeow_reswaga_v2.0.2.eaf"
-        }
-      }
-    },
-    {
       "id": "attach_gallery_grid",
       "name": "Attach Gallery Grid",
       "author": "@qe4ank & Gemini Argon",
@@ -10025,50 +9997,6 @@
       ]
     },
     {
-      "id": "nodisturb",
-      "name": "NoDisturb",
-      "author": "@cobra_S0FT & @excess_plugins",
-      "version": "1.9.5",
-      "icon": "excess_icon/1",
-      "description": "Плагин скрывает профили, сообщения и онлайн-статус выбранных пользователей в Telegram.\nАвтор плагина: @cobra_S0FT | Автор идеи: @WneDom\n\nИспользование: Профиль ➜ ⋮ ➜ NoDisturb ➜ Выбрать режимТребования: Zwylib и MandreLib",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/nodisturb.plugin",
-      "hash": "8903d6c4cd462662b5050f693914ef10713706368c608100d2abc48f240b23ab",
-      "app_version": ">=12.5.1",
-      "deps": [
-        "mandre_lib",
-        "zwylib"
-      ],
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ],
-      "versions": {
-        "1.8.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/nodisturb/nodisturb_v1.8.0.plugin"
-        },
-        "1.8.3": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/nodisturb/nodisturb_v1.8.3.plugin"
-        },
-        "1.8.4": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/nodisturb/nodisturb_v1.8.4.plugin"
-        },
-        "1.8.5": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/nodisturb/nodisturb_v1.8.5.plugin"
-        },
-        "1.8.7": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/nodisturb/nodisturb_v1.8.7.plugin"
-        },
-        "1.9.1": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/nodisturb/nodisturb_v1.9.1.plugin"
-        },
-        "1.9.4": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/nodisturb/nodisturb_v1.9.4.plugin"
-        }
-      }
-    },
-    {
       "id": "extended_message_details",
       "name": "Extended Message Details",
       "author": "@thrzxd • @kotilnya",
@@ -12347,23 +12275,6 @@
       ]
     },
     {
-      "id": "live_wallpaper",
-      "name": "LiveWallpaper",
-      "author": "@swagnonher",
-      "version": "1.1",
-      "icon": "Animasha26/22",
-      "description": "Живые обои в чатах, вместо скучных статичных",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/live_wallpaper.plugin",
-      "hash": "3a4f3a3ab59ae8defa88676f2892e511572d3472cabefd949536d0fb237e7d91",
-      "app_version": ">=11.12.0",
-      "tags": [
-        [
-          "Customization",
-          "key_avatar_backgroundViolet"
-        ]
-      ]
-    },
-    {
       "id": "swagalogi",
       "name": "SwagLogs",
       "author": "@swagnonher & @RnPlugins",
@@ -12377,23 +12288,6 @@
         [
           "Utilities",
           "key_avatar_background2Orange"
-        ]
-      ]
-    },
-    {
-      "id": "TheLooker",
-      "name": "TheLooker",
-      "author": "@swagnonher",
-      "version": "1.0",
-      "icon": "Animasha26/22",
-      "description": "Плагин для подглядывания за тем в каком чате сидит собеседник",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/TheLooker.plugin",
-      "hash": "a09aee284b0e1e814ad55f66ff487dc91274c7985146302d82ec38042cc58d31",
-      "app_version": ">=11.12.0",
-      "tags": [
-        [
-          "Informational",
-          "key_color_lightblue"
         ]
       ]
     },
@@ -12508,26 +12402,6 @@
         [
           "Utilities",
           "key_avatar_background2Orange"
-        ]
-      ]
-    },
-    {
-      "id": "OpenRouter_CAI",
-      "name": "MandreCharacter AI",
-      "author": "MandreAI & СвагаНеТута\n@swagnonher & @MandreAI_bot",
-      "version": "1.5",
-      "icon": "Kangelcons_by_fStikBot/4",
-      "description": "Аналог Character AI внутри ТГ с поддержкой OpenRouter API и множественных личностей.\n\nКоманды: \n• .gchat <сообщение> — спросить у бота\n",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/MandreCharacter AI.plugin",
-      "hash": "a9d409f5111bce9fa07d71d49680354334e266314e719d85823dcbb06d29fe1b",
-      "app_version": ">=11.9.0",
-      "deps": [
-        "mandre_lib"
-      ],
-      "tags": [
-        [
-          "Messages",
-          "key_avatar_backgroundGreen"
         ]
       ]
     },
@@ -12834,23 +12708,6 @@
         [
           "Fun",
           "key_avatar_background2Cyan"
-        ]
-      ]
-    },
-    {
-      "id": "FridaGadget",
-      "name": "Frida Gadget",
-      "author": "@Altyplugins",
-      "version": "0.2.0",
-      "icon": "fridalogo/1",
-      "description": "Плагин-библиотека, позволяющий другим плагинам исполнять Frida скрипты внутри Exteragram-a.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/FridaGadget.plugin",
-      "hash": "0c4371875781d6d2880187f4e3e2df27c45ca22f79faf88ad136f9f7a32e5d83",
-      "app_version": ">=12.5.1",
-      "tags": [
-        [
-          "Library",
-          "key_avatar_backgroundInProfileBlue"
         ]
       ]
     },
@@ -13373,36 +13230,6 @@
       }
     },
     {
-      "id": "ReMandre",
-      "name": "ReMandre Lib",
-      "author": "@swagnonher",
-      "version": "1.1.2",
-      "description": "Простая модульная библиотека для натива в плагинах.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/ReMandre.plugin",
-      "hash": "badea6a927c6587f9135b68206614f5fb02db1455b9667279e495a462278daa3",
-      "app_version": ">=12.0.1",
-      "tags": [
-        [
-          "Library",
-          "key_avatar_backgroundInProfileBlue"
-        ]
-      ],
-      "versions": {
-        "1.2.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/ReMandre/ReMandre_v1.1.1.plugin"
-        },
-        "1.2 #CFFI": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/ReMandre/ReMandre_v1.1.plugin"
-        },
-        "1.1": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/ReMandre/ReMandre_v1.2.0.plugin"
-        },
-        "1.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/ReMandre/ReMandre_v1.2__CFFI.plugin"
-        }
-      }
-    },
-    {
       "id": "EasyShortcuts",
       "name": "Easy Shortcuts",
       "author": "@meiji_dev • @meijinolife",
@@ -13484,28 +13311,6 @@
           "key_avatar_background2Cyan"
         ]
       ]
-    },
-    {
-      "id": "amnezia_wg_proxy",
-      "name": "AmneziaWG Proxy",
-      "author": "@swagnonher",
-      "version": "1.1",
-      "icon": "Rom4ikExperiments/20",
-      "description": "AmneziaWg клиент / VPGRAM vpn",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/AmneziaWG.plugin",
-      "hash": "7ec66185caecec2437ac782ddcdc7ba8f59b9d31eff55d76621d48d357e0f094",
-      "app_version": ">=11.12.0",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ],
-      "versions": {
-        "1.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/amnezia_wg_proxy/amnezia_wg_proxy_v1.0.plugin"
-        }
-      }
     },
     {
       "id": "saya_clicker_pg",
@@ -14759,31 +14564,6 @@
       }
     },
     {
-      "id": "doc_viewer_plus",
-      "name": "Doc Viewer+",
-      "author": "@dsware",
-      "version": "0.1.84.4",
-      "icon": "zahuvava/2",
-      "description": "Офисный комбайн: PDF, DOCX, XLSX, TXT и др. Stable Image-Engine (v0.1.84.4)",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/doc_viewer_plus.plugin",
-      "hash": "d7228850da611c52a6843d71b87a9c6ff43e2904c1c0523ff202d223fd69adc2",
-      "app_version": ">=11.12.0",
-      "deps": [
-        "mandre_lib"
-      ],
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ],
-      "versions": {
-        "0.1.80": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/doc_viewer_plus/doc_viewer_plus_v0.1.80.plugin"
-        }
-      }
-    },
-    {
       "id": "md3customidk",
       "name": "MaterialBar",
       "author": "@yzewe",
@@ -15115,28 +14895,6 @@
           "key_avatar_background2Orange"
         ]
       ]
-    },
-    {
-      "id": "mandre_lib",
-      "name": "MandreLib",
-      "author": "MandreAI & СвагаНеТута\n@swagnonher & @MandreAI_bot",
-      "version": "1.7",
-      "icon": "DoubtfulCoffeeTurkey_by_fStikBot/12",
-      "description": "Бибилотека для создания плагинов \n\n Документация: https://manderelib.vercel.app/",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/mandre_lib.plugin",
-      "hash": "8cdf4f564ae27c9df3b332c989ee660da4c6113566543d26eaef7e61b93a759e",
-      "app_version": ">=11.9.0",
-      "tags": [
-        [
-          "Library",
-          "key_avatar_backgroundInProfileBlue"
-        ]
-      ],
-      "versions": {
-        "1.7": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/mandre_lib/mandre_lib_v1.7.plugin"
-        }
-      }
     },
     {
       "id": "githubinfo",
@@ -15691,23 +15449,6 @@
       ]
     },
     {
-      "id": "markov_suggest",
-      "name": "Markov Chain Suggest",
-      "author": "MandreAI",
-      "version": "1.0.0",
-      "icon": "msg_keyboard_solar",
-      "description": "Подсказки из цепи Маркова: 3 слова, обновление по слову",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/markov_suggest.plugin",
-      "hash": "031be547b7bdacd6be229346c867cfe75cc63e6ecdc36d521955577bb9e8fdb5",
-      "app_version": ">=11.12.1",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ]
-    },
-    {
       "id": "MessageAnalyzer",
       "name": "Message Analyzer",
       "author": "@mihailkotovski & @mishabotov",
@@ -15840,23 +15581,6 @@
         [
           "Fun",
           "key_avatar_background2Cyan"
-        ]
-      ]
-    },
-    {
-      "id": "custom_bullet",
-      "name": "custom bullet",
-      "author": "@nloveuser",
-      "version": "3.0.2",
-      "icon": "KittensAnimMd_by_fStikBot/1",
-      "description": "Локальная верификация. @nloveuser_verify_bot для получения.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/custom_bullet.plugin",
-      "hash": "3461f565b649d7164717b608e711112d73a39df013a10dbcb96dab75a550bdc5",
-      "app_version": ">=12.0.1",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
         ]
       ]
     },
@@ -16010,26 +15734,6 @@
         [
           "Utilities",
           "key_avatar_background2Orange"
-        ]
-      ]
-    },
-    {
-      "id": "wall_feed",
-      "name": "Стена",
-      "author": "@Swagnonher & @KangelPlugins",
-      "version": "1.1",
-      "icon": "amechan_wakuwaku_by_fStikBot/9",
-      "description": "🇷🇺 | Агрегатор постов каналов: отдельный чат сверху, оффлайн из БД, с непрочитанным.\n\nТребования: exteraGram/AyuGram 11.12.1 и выше \n\n🇺🇸 | Aggregated posts from channels: top chat, offline from DB, with unread. \n\n Requirements: exteraGram/AyuGram 11.12.1 and above",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/WallFeed.plugin",
-      "hash": "f82b5673ee6c910039ab7754431c4a9c21462571a14f32471493ccf962377034",
-      "app_version": ">=11.12.1",
-      "deps": [
-        "mandre_lib"
-      ],
-      "tags": [
-        [
-          "Customization",
-          "key_avatar_backgroundViolet"
         ]
       ]
     },
@@ -16340,26 +16044,6 @@
       ]
     },
     {
-      "id": "target_watch",
-      "name": "Target Watch",
-      "author": "MandreAI",
-      "version": "1.2",
-      "icon": "msg_history",
-      "description": "Слежка за целевым ID: новые сообщения, правки и онлайн/офлайн. Диалоги по клику. Навбар MandreLib.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/target_watch.plugin",
-      "hash": "b026a57a1fc837248762e631ea4035a24909b8a6e2c3d47da333ae6adb1f71ea",
-      "app_version": ">=11.12.1",
-      "deps": [
-        "mandre_lib"
-      ],
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ]
-    },
-    {
       "id": "compact_text",
       "name": "Compact Text",
       "author": "@incLu_01 & @buligaEplugins",
@@ -16441,23 +16125,6 @@
         [
           "Customization",
           "key_avatar_backgroundViolet"
-        ]
-      ]
-    },
-    {
-      "id": "dex_loader",
-      "name": "Dex loader",
-      "author": "@shikaatux | @shikaatuxplugins",
-      "version": "1.0.2",
-      "icon": "msg_settings",
-      "description": "Dynamically loads .dex files",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/DynamicDexLoader.plugin",
-      "hash": "88f571722eee5572fea6f876c0ba15693ed3846b9485be33282749e670d2ec91",
-      "app_version": ">=11.12.0",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
         ]
       ]
     },
@@ -16750,23 +16417,6 @@
         [
           "Informational",
           "key_color_lightblue"
-        ]
-      ]
-    },
-    {
-      "id": "blockblast_beta",
-      "name": "BlockBlast",
-      "author": "@pl_meow",
-      "version": "1.3.2",
-      "icon": "Ksisjshsksms_by_fStikBot/0",
-      "description": "BlockBlast в телеграме :D\nCделано в 🤍@PluginIDE🤍",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/blockblast_beta.plugin",
-      "hash": "9f37090431b2f1b62b38ea06a5fc17a15c4cc960f160031f4fbc3488971a2c32",
-      "app_version": ">=11.12.1",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
         ]
       ]
     },
@@ -17126,26 +16776,6 @@
         [
           "Utilities",
           "key_avatar_background2Orange"
-        ]
-      ]
-    },
-    {
-      "id": "chat_word_stats",
-      "name": "ChatWordStats",
-      "author": "MandreAI & СвагаНеТута\n@swagnonher & @MandreAI_bot",
-      "version": "1.0",
-      "icon": "msg_stats_solar",
-      "description": "Анализирует сообщения в чате и показывает статистику самых популярных слов. Используйте .chatstat [лимит сообщений] в любом чате. Работает в фоне.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/просьба.plugin",
-      "hash": "339c4b0f072967a3bd35e34f6f085403a2bdd4c1dcad4e6bf35f59919f6947ed",
-      "app_version": ">=11.9.0",
-      "deps": [
-        "mandre_lib"
-      ],
-      "tags": [
-        [
-          "Informational",
-          "key_color_lightblue"
         ]
       ]
     },
@@ -17612,46 +17242,6 @@
       ]
     },
     {
-      "id": "MandreOffline",
-      "name": "MandreOffline",
-      "author": "@swagnonher",
-      "version": "1.0",
-      "icon": "msg_delete",
-      "description": "Переход в офлайн по кнопку в древере",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/MandreOffline.plugin",
-      "hash": "90acdbfe90d949699d07d85f8d0ac41fd3ef8e62857b21f23d4ef320fb6774b0",
-      "app_version": ">=11.12.0",
-      "deps": [
-        "mandre_lib"
-      ],
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ]
-    },
-    {
-      "id": "force-spoiler",
-      "name": "Force Media Spoiler",
-      "author": "@swagnonher (@Sterepando)",
-      "version": "1.0",
-      "icon": "Swagapluginsicon/6",
-      "description": "Скрывает медиа визуально",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/ForseSpoiler.plugin",
-      "hash": "e057db650034c166ac523cf784b5dcec0cb2bc6cedbe007ea3e182f11a301eaa",
-      "app_version": ">=11.12.0",
-      "deps": [
-        "mandre_lib"
-      ],
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ]
-    },
-    {
       "id": "spinning_messages",
       "name": "Spinning Messages",
       "author": "@mur_live",
@@ -17661,66 +17251,6 @@
       "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/spinning_messages.plugin",
       "hash": "b177b509b1827bf759c4dd08465025c6bdb69aed525ce8e2eb9a461ff0e530ba",
       "app_version": ">=12.1.1",
-      "tags": [
-        [
-          "Messages",
-          "key_avatar_backgroundGreen"
-        ]
-      ]
-    },
-    {
-      "id": "snowflakes",
-      "name": "Snowflakes",
-      "author": "@swagnonher",
-      "version": "1.0",
-      "icon": "CreepyEmojiAnim/45",
-      "description": "модификация снега",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/SnowFlakes.plugin",
-      "hash": "087f564ed18929f62db87a684d1e3424c9c830ab89d8e701eedddbb51ed7d6da",
-      "app_version": ">=11.13.0",
-      "deps": [
-        "mandre_lib"
-      ],
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ]
-    },
-    {
-      "id": "heroku_host_ultimate",
-      "name": "Heroku Host (heroku)",
-      "author": "@swagnonher & @codrago (автор хероку)",
-      "version": "1.0",
-      "icon": "msg_folders",
-      "description": "хостинг Heroku Userbot прямо плагином!",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/MandreHost.plugin",
-      "hash": "7accbd9c290864b73bf9416637853c081cd855e2d32b468628e37bc0bba91934",
-      "app_version": ">=1.7",
-      "deps": [
-        "mandre_lib"
-      ],
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ]
-    },
-    {
-      "id": "chatrenamer",
-      "name": "Chat Renamer",
-      "author": "@swagnonher",
-      "version": "1.0",
-      "icon": "Swagapluginsicon/6",
-      "description": "Переименовывает чаты",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/ASC.plugin",
-      "hash": "6c99b359d533fb2f80a066801478e77f511d08e4e2246b8bab390c4687375e16",
-      "app_version": ">=11.12.0",
-      "deps": [
-        "mandre_lib"
-      ],
       "tags": [
         [
           "Messages",
@@ -17793,26 +17323,6 @@
         [
           "Informational",
           "key_color_lightblue"
-        ]
-      ]
-    },
-    {
-      "id": "mandre_encrypt",
-      "name": "MandreEncrypt",
-      "author": "@swagnonher & @JasonVurhyz",
-      "version": "1.1",
-      "icon": "goida/2",
-      "description": "Ultimate Steganography suite. Fixed QR generation & variable names.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/MandreEncrypt.plugin",
-      "hash": "10bf8eb751243d5eee07e2cab6bd00068d36d483a9a1dbaf6e179ef62de8879d",
-      "app_version": ">=11.12.0",
-      "deps": [
-        "mandre_lib"
-      ],
-      "tags": [
-        [
-          "Customization",
-          "key_avatar_backgroundViolet"
         ]
       ]
     },
@@ -18667,25 +18177,6 @@
       ]
     },
     {
-      "id": "Vless",
-      "name": "Vless",
-      "author": "@swagnonher",
-      "version": "1.0",
-      "description": "Плагин на проткол Vless нужен ReMandre",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/Vless.plugin",
-      "hash": "728967ff3f5736cd15d24b5765047cc73c8d7bb75b902597d89884b55ca883ea",
-      "app_version": ">=12.0.1",
-      "deps": [
-        "ReMandre"
-      ],
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ]
-    },
-    {
       "id": "auto_video_max_quality",
       "name": "Auto Video Max Quality",
       "author": "@mihailkotovski & @mishabotov",
@@ -18761,23 +18252,6 @@
           "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/dynamic_backgrounds/dynamic_backgrounds_v5.4.0.plugin"
         }
       }
-    },
-    {
-      "id": "custom_verif",
-      "name": "Custom Verification",
-      "author": "@dev_angel_7553",
-      "version": "1.0",
-      "icon": "whytelegram/9",
-      "description": "Кастом верификации. Получить: @dev_angel_7553robot",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/verification.plugin",
-      "hash": "4c42c97728dd79dd60945bfce0c1dc624d803d4d22a2a2ff5ce6c79ca2f1f1b6",
-      "app_version": ">=12.0.1",
-      "tags": [
-        [
-          "Customization",
-          "key_avatar_backgroundViolet"
-        ]
-      ]
     },
     {
       "id": "chat_glide",
