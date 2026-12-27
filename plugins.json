@@ -1,6 +1,233 @@
 {
   "plugins": [
     {
+      "id": "person_privacy",
+      "name": "Person Privacy",
+      "author": "@zerrkalv",
+      "version": "0.2.0",
+      "icon": "privacy477/0",
+      "description": "настройки конфиденциальности для одного человека прямо из чата. не надо лезть в настройки и искать его в исключениях по каждому пункту",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/person_privacy.plugin",
+      "hash": "04a3d1cc0c35c09a3e060873245ea0e2371d0bf3739ed21b6751d305d7ca277d",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ],
+      "versions": {
+        "0.1.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/person_privacy/person_privacy_v0.1.0.plugin"
+        }
+      }
+    },
+    {
+      "id": "ExteraWall",
+      "name": "ExteraWall",
+      "author": "@ExteraWall",
+      "version": "1.4.0",
+      "icon": "MaxExteraPluginsStickers/37",
+      "description": "[EN]: Message wall in your profile, just like good old Telegram. Open the Wall tab in any profile; authorize in plugin settings to post and react.\n\n[RU]: Стена сообщений в профиле, как в старом добром Telegram. Откройте вкладку «Стена» в любом профиле; для отправки записей и реакций авторизуйтесь в настройках плагина.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/ExteraWall.plugin",
+      "hash": "5549f7d1ab9859d5038fed3718489f1834fc508fcfeb5a7a847d55913b82dc6a",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ],
+      "versions": {
+        "1.3.1": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/ExteraWall/ExteraWall_v1.3.1.plugin"
+        }
+      }
+    },
+    {
+      "id": "circle_reactions",
+      "name": "Circle Reactions",
+      "author": "zelenfoll, euphoric_copse, claude",
+      "version": "1.1.2",
+      "description": "Добавляет в кружки реакции по типу тех, что есть в iOS: если сделать жест рукой, появится соответствующая анимация. Жесты распознаются на телефоне, видео для этого никуда не отправляется.\nПри первом запуске скачивает библиотеку TensorFlow Lite и модели MediaPipe.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/circle_reactions.plugin",
+      "hash": "0df63d37a58b46da127798d4a99b4d80116da9affba1bc48ecf07e84685b98bc",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ]
+    },
+    {
+      "id": "rui_account_switcher",
+      "name": "Account Switcher",
+      "author": "@ruidzi | @ruiplugins",
+      "version": "2.4.0",
+      "icon": "exteraPlugins/1",
+      "description": "Быстро переключайтесь между своими аккаунтами и каналами прямо из любого чата Telegram.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/rui_account_switcher.plugin",
+      "hash": "53258ea279398e0c4bb685f374448db65bb381ea99f05d7f97c4a01e4a3acc99",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ]
+    },
+    {
+      "id": "story_ring_colors",
+      "name": "Story Ring Colors",
+      "author": "@ryohes & @lerowplugin",
+      "version": "1.3.0",
+      "icon": "msg_theme",
+      "description": "Меняет цвет обводки историй: пресеты, палитра с ползунками, градиенты, анимация, отдельные цвета для близких друзей. Канал: @lerowplugin",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/story_ring_colors.plugin",
+      "hash": "e2707647d6e64f8ec882d7f73d0767898820fb2efe65fa80e39f449befcc4efa",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ]
+    },
+    {
+      "id": "visible_tiktok",
+      "name": "Visible TikTok",
+      "author": "@la_cringe | @dmkrjplug (mod)",
+      "version": "1.3.1",
+      "icon": "stickersfailed/31",
+      "description": "Оставляет ссылку TikTok видимой, проверяет видео-превью с задержкой и пишет статус с причиной ошибки.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/visible_tiktok.plugin",
+      "hash": "6f860ba8f1423b410e50abdb73bbdf0972f4215e7762f8f4cdc800a4a51034b8",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Messages",
+          "key_avatar_backgroundGreen"
+        ]
+      ]
+    },
+    {
+      "id": "ams",
+      "name": "AMS",
+      "author": "@KUNSESHBOY",
+      "version": "1.0",
+      "icon": "M_A665/6",
+      "description": "Точки по краям экрана против укачивания",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/ams.plugin",
+      "hash": "ace986d10d0784e6961f583e753c223a6f16375828747b80db120b041356cf64",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ]
+    },
+    {
+      "id": "unwrap_android",
+      "name": "Prism — Smart Scanner",
+      "author": "@void_forum_org",
+      "version": "1.0.0",
+      "icon": "PrismVoidIcons/0",
+      "description": "Сканирование QR-кодов и определение адресов прямо в чате. Настраиваемые карточки и анимации. Вдохновлён проектом Telegram-unwrap (patsoooo).",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/unwrap_android.plugin",
+      "hash": "c72922e10b3bf6f0f40c3b76d3c97fc69000397c84d61ca2780cd919cd4d9e8d",
+      "app_version": "13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ]
+    },
+    {
+      "id": "expressive_qr",
+      "name": "Expressive QR",
+      "author": "@Slucket",
+      "version": "1.0.0",
+      "description": "Implements Material 3 Expressive QR Code look",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/expressive_qr.plugin",
+      "hash": "5132619aa9834e97ac9a3d1d99e0fc4d2cee168ea218abbf7ab242df82eb0e94",
+      "app_version": ">=13.2.0",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ]
+    },
+    {
+      "id": "message_anchors",
+      "name": "Message Anchors",
+      "author": "@heoiz",
+      "version": "0.3.1",
+      "icon": "Wallzone/0",
+      "description": "Ставьте якоря на важные сообщения в чате и быстро возвращайтесь к ним из списка. Якоря можно выбирать по несколько и удалять сразу.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/message_anchors.plugin",
+      "hash": "5b8cca2bebcafd22ddcdfb332298b276eaa7dc6ae39b7f60314409ae51394228",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Messages",
+          "key_avatar_backgroundGreen"
+        ]
+      ]
+    },
+    {
+      "id": "ai_editor_byok",
+      "name": "AI Editor BYOK",
+      "author": "@Sh1n1p",
+      "version": "1.4.0",
+      "icon": "exteraPlugins/1",
+      "description": "Replaces Telegram native AI text formatting backend with your own API key from Gemini, Groq, OpenAI (ChatGPT), or Anthropic (Claude). Keeps the standard Telegram AI editor button visible without lag, blocks requests to Telegram AI servers, and supports instant style switching using your own quota instead of Telegram Premium limits.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/ai_editor_byok.plugin",
+      "hash": "bbf182a355ff5edf9dabcf42088db8d8fa09223ceb1a40bd150fd201e0b4fd3e",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ]
+    },
+    {
+      "id": "proxy_by_network",
+      "name": "Proxy by Network",
+      "author": "@xxx_llllllllll_xxx",
+      "version": "1",
+      "description": "Auto‑selection proxy by network",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/proxy_by_network.plugin",
+      "hash": "fce326a2433a00645f0871132dc78ab1408fe70172096fd6b50cc262b478badf",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ]
+    },
+    {
+      "id": "no_folder_name_limits",
+      "name": "NoFolderNameLimits",
+      "author": "@despensed",
+      "version": "1.0.1",
+      "description": "Длинные названия папок на этом устройстве. На сервер уходят первые 12 символов.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/no_folder_name_limits.plugin",
+      "hash": "d48acc6876fabc06d26495c6262549afb4d2adc44023b3e0cf7e1608c71d7e40",
+      "app_version": ">=13.2.2",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ]
+    },
+    {
       "id": "chat_colors",
       "name": "Chat Colors",
       "author": "@ryohes & @lerowplugin",
@@ -608,23 +835,6 @@
           "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/faceit_live_tracker/faceit_live_tracker_v1.0.0.plugin"
         }
       }
-    },
-    {
-      "id": "ExteraWall",
-      "name": "ExteraWall",
-      "author": "@ExteraWall",
-      "version": "1.3.1",
-      "icon": "MaxExteraPluginsStickers/37",
-      "description": "[EN]: Message wall in your profile, just like good old Telegram. Open the Wall tab in any profile; authorize in plugin settings to post and react.\n\n[RU]: Стена сообщений в профиле, как в старом добром Telegram. Откройте вкладку «Стена» в любом профиле; для отправки записей и реакций авторизуйтесь в настройках плагина.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/ExteraWall.plugin",
-      "hash": "6767e7902a10fd65a0c6efb073d0ebd0c84c97a261dfddd61fcf2c7833a1600a",
-      "app_version": ">=13.1.1",
-      "tags": [
-        [
-          "Customization",
-          "key_avatar_backgroundViolet"
-        ]
-      ]
     },
     {
       "id": "iOSExp",
