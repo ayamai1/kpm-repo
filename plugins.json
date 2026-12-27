@@ -1,6 +1,28 @@
 {
   "plugins": [
     {
+      "id": "unwrap_android",
+      "name": "Prism — Smart Scanner",
+      "author": "@void_forum_org",
+      "version": "1.1.6",
+      "icon": "PrismVoidIcons/0",
+      "description": "QR-коды, текст на фото и геометки в чате. Локальное распознавание номеров и адресов. Вдохновлён проектом Telegram-unwrap (patsoooo).",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/unwrap_android.plugin",
+      "hash": "ea280544cb774d4470757e836574e3ab79fffa733cb5c7793b7bedffbd7ca45f",
+      "app_version": "13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ],
+      "versions": {
+        "1.0.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/unwrap_android/unwrap_android_v1.0.0.plugin"
+        }
+      }
+    },
+    {
       "id": "elyx_downgrade_fix",
       "name": "Elyx Downgrade Fix",
       "author": "@akresik",
@@ -138,23 +160,6 @@
       "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/ams.plugin",
       "hash": "ace986d10d0784e6961f583e753c223a6f16375828747b80db120b041356cf64",
       "app_version": ">=13.1.1",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ]
-    },
-    {
-      "id": "unwrap_android",
-      "name": "Prism — Smart Scanner",
-      "author": "@void_forum_org",
-      "version": "1.0.0",
-      "icon": "PrismVoidIcons/0",
-      "description": "Сканирование QR-кодов и определение адресов прямо в чате. Настраиваемые карточки и анимации. Вдохновлён проектом Telegram-unwrap (patsoooo).",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/unwrap_android.plugin",
-      "hash": "c72922e10b3bf6f0f40c3b76d3c97fc69000397c84d61ca2780cd919cd4d9e8d",
-      "app_version": "13.1.1",
       "tags": [
         [
           "Utilities",
