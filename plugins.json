@@ -1,6 +1,23 @@
 {
   "plugins": [
     {
+      "id": "elyx_downgrade_fix",
+      "name": "Elyx Downgrade Fix",
+      "author": "@akresik",
+      "version": "1.0.0",
+      "icon": "VintageCigarSkins/3",
+      "description": "Позволяет обновлять elyx-плагины файлами формата .plugin: убирает ошибку «already used as a Python module name», сохраняет настройки и возвращает старую версию, если установка не удалась",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/elyx_downgrade_fix.plugin",
+      "hash": "913518878cb9e321b84f921bb776abfbb8cbd0324ecab66edd4935a5a2209c00",
+      "app_version": ">=13.4.6",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ]
+    },
+    {
       "id": "person_privacy",
       "name": "Person Privacy",
       "author": "@zerrkalv",
