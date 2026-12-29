@@ -1,6 +1,23 @@
 {
   "plugins": [
     {
+      "id": "spy_stats",
+      "name": "Spy Stats",
+      "author": "@itNotMax - @MaxExteraPlugins",
+      "version": "1.1.0",
+      "icon": "MaxExteraPluginsStickers/40",
+      "description": "[RU]: Статистика для чужих каналов и групп в стиле Telegram.\n\n[EN]: Statistics for other channels and groups in Telegram style.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/spy_stats.plugin",
+      "hash": "3ad6e13a4743fb64f8fcb73cfdcbb0e3913122d5e43a159632abb54cc412d363",
+      "app_version": ">=12.10.6",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ]
+    },
+    {
       "id": "sticker_pack_manager",
       "name": "Sticker Pack Manager",
       "author": "@palas_si",
