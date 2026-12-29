@@ -1,6 +1,46 @@
 {
   "plugins": [
     {
+      "id": "circlet",
+      "name": "Circlet",
+      "author": "@zxplugins",
+      "version": "3.0",
+      "icon": "UtyaDuckFull/49",
+      "description": "Видео в кружок и аудио в ГС: превью, кадрирование, скорость 0.1–10x, вырезка и звук.\nVideos to circles & audio to voice: preview, crop, 0.1–10x speed, cuts & audio DSP.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/circlet.plugin",
+      "hash": "eaa589910b557628848479fc9205e9db7e007e2e387259b5d88e0a6789d11171",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ],
+      "versions": {
+        "1.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circlet/circlet_v1.0.plugin"
+        },
+        "1.1": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circlet/circlet_v1.1.plugin"
+        },
+        "1.2": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circlet/circlet_v1.2.plugin"
+        },
+        "2.1": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circlet/circlet_v2.1.plugin"
+        },
+        "2.2": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circlet/circlet_v2.2.plugin"
+        },
+        "2.3": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circlet/circlet_v2.3.plugin"
+        },
+        "2.4": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circlet/circlet_v2.4.plugin"
+        }
+      }
+    },
+    {
       "id": "circle_reactions",
       "name": "Circle Reactions",
       "author": "zelenfoll, euphoric_copse, claude",
@@ -2066,43 +2106,6 @@
           "key_avatar_background2Orange"
         ]
       ]
-    },
-    {
-      "id": "circlet",
-      "name": "Circlet",
-      "author": "@zxplugins",
-      "version": "2.4",
-      "icon": "UtyaDuckFull/49",
-      "description": "Отправка видео кружком и аудио голосовым сообщением с живым превью и обрезкой.\n\n• Видео → кружок: полноэкранное превью кадрирования (перемещение одним пальцем, масштаб двумя), обрезка до 60 с, поворот, отражение, «без звука», перенос правок редактора Telegram.\n• Аудио → голосовое: выбор отрезка по волне с прослушиванием и конвертацией в Opus.\n• Одноразовые кружки и голосовые в личных чатах.\n• Настройки разрешения кружка (240–640), битрейта ГС (64–160 кбит/с), очистки кэша и статуса отправки видеосообщения в чате (TL_messages_setTyping, можно отключить).\n\nSend videos as round video messages and audio files as voice messages with live preview, crop, trim, view-once support, resolution/bitrate settings, cache cleanup, and optional chat upload activity.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/circlet.plugin",
-      "hash": "79e47c2d6da69bada30d549a852f069a07d66f9a7b3bd3632c45b68ed7f2ce62",
-      "app_version": ">=13.1.1",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ],
-      "versions": {
-        "1.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circlet/circlet_v1.0.plugin"
-        },
-        "1.1": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circlet/circlet_v1.1.plugin"
-        },
-        "1.2": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circlet/circlet_v1.2.plugin"
-        },
-        "2.1": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circlet/circlet_v2.1.plugin"
-        },
-        "2.2": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circlet/circlet_v2.2.plugin"
-        },
-        "2.3": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circlet/circlet_v2.3.plugin"
-        }
-      }
     },
     {
       "id": "zwyCompactPlugins",
