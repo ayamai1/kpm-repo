@@ -1,6 +1,52 @@
 {
   "plugins": [
     {
+      "id": "circle_reactions",
+      "name": "Circle Reactions",
+      "author": "zelenfoll, euphoric_copse, claude",
+      "version": "2.0",
+      "description": "Добавляет в кружки реакции по типу тех, что есть в iOS: если сделать жест рукой, появится соответствующая анимация. Жесты распознаются на телефоне, видео для этого никуда не отправляется.\nПри первом запуске скачивает библиотеку TensorFlow Lite и модели MediaPipe.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/circle_reactions.plugin",
+      "hash": "a308e151773aba56b9910447cbec5fb8999d0b32d2aa165cd369d44e61589d68",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ],
+      "versions": {
+        "1.1.2": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circle_reactions/circle_reactions_v1.1.2.plugin"
+        }
+      }
+    },
+    {
+      "id": "tweaklet",
+      "name": "Tweaklet",
+      "author": "@akresik",
+      "version": "4.0.1",
+      "icon": "akresIcons/2",
+      "description": "Набор различных твиков в одном плагине. Каждый твик включается отдельно в настройках плагина. Донат через CloudTips — добровольный.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/tweaklet.plugin",
+      "hash": "22a92fe0362bc675b2cd60b73d87e3670c6bab8ce05635dbf634691041468d14",
+      "app_version": ">=13.4.6",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ],
+      "versions": {
+        "1.2.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tweaklet/tweaklet_v1.2.0.eaf"
+        },
+        "4.0.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tweaklet/tweaklet_v4.0.0.plugin"
+        }
+      }
+    },
+    {
       "id": "unwrap_android",
       "name": "Prism — Smart Scanner",
       "author": "@void_forum_org",
@@ -82,22 +128,6 @@
           "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/ExteraWall/ExteraWall_v1.3.1.plugin"
         }
       }
-    },
-    {
-      "id": "circle_reactions",
-      "name": "Circle Reactions",
-      "author": "zelenfoll, euphoric_copse, claude",
-      "version": "1.1.2",
-      "description": "Добавляет в кружки реакции по типу тех, что есть в iOS: если сделать жест рукой, появится соответствующая анимация. Жесты распознаются на телефоне, видео для этого никуда не отправляется.\nПри первом запуске скачивает библиотеку TensorFlow Lite и модели MediaPipe.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/circle_reactions.plugin",
-      "hash": "0df63d37a58b46da127798d4a99b4d80116da9affba1bc48ecf07e84685b98bc",
-      "app_version": ">=13.1.1",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ]
     },
     {
       "id": "rui_account_switcher",
@@ -268,28 +298,6 @@
       "versions": {
         "1.0": {
           "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/chat_colors/chat_colors_v1.0.plugin"
-        }
-      }
-    },
-    {
-      "id": "tweaklet",
-      "name": "Tweaklet",
-      "author": "@akresik",
-      "version": "4.0.0",
-      "icon": "akresIcons/2",
-      "description": "Набор различных твиков в одном плагине. Каждый твик включается отдельно в настройках плагина. Донат через CloudTips — добровольный.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/tweaklet.plugin",
-      "hash": "b65600567a4e817c002ed8ce89dea0a42d99d4c94e80790b66f41ad4252fd45d",
-      "app_version": ">=13.4.6",
-      "tags": [
-        [
-          "Customization",
-          "key_avatar_backgroundViolet"
-        ]
-      ],
-      "versions": {
-        "1.2.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tweaklet/tweaklet_v1.2.0.eaf"
         }
       }
     },
