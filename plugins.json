@@ -1,6 +1,34 @@
 {
   "plugins": [
     {
+      "id": "direct_drop_send_fork",
+      "name": "DragnDrop Send (Fork)",
+      "author": "original @koshbko, fork by @qe4ank",
+      "version": "3.0.10",
+      "icon": "animasha_emoji/20",
+      "description": "Двусторонний Drag&Drop: перетаскивание файлов/медиа/текста (докидывание в альбом, скрепка без сжатия, возврат в чат с таймером, вырезание с фото/Live Photo/видео на паузе и нативный редактор стикера).",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/direct_drop_send_fork.plugin",
+      "hash": "5d695c06e5a5c6ad7782356bf096e6c2e82468f3676f489c731ad88388463103",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ],
+      "versions": {
+        "2.0.23": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/direct_drop_send_fork/direct_drop_send_fork_v2.0.23.plugin"
+        },
+        "2.0.24": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/direct_drop_send_fork/direct_drop_send_fork_v2.0.24.plugin"
+        },
+        "3.0.8": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/direct_drop_send_fork/direct_drop_send_fork_v3.0.8.plugin"
+        }
+      }
+    },
+    {
       "id": "editmedia_121",
       "name": "editmedia_121",
       "author": "@easyliku",
@@ -409,31 +437,6 @@
       "versions": {
         "2.4.1": {
           "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/voice_gram/voice_gram_v2.4.1.plugin"
-        }
-      }
-    },
-    {
-      "id": "direct_drop_send_fork",
-      "name": "DragnDrop Send (Fork)",
-      "author": "original @koshbko, fork by @qe4ank, Gemini",
-      "version": "3.0.8",
-      "icon": "animasha_emoji/20",
-      "description": "Двусторонний Drag&Drop: перетаскивание файлов/медиа/текста (докидывание в альбом, скрепка без сжатия, возврат в чат с таймером, вырезание с фото/Live Photo/видео на паузе и нативный редактор стикера).",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/direct_drop_send_fork.plugin",
-      "hash": "c1b85d447f0b2ba6c09161aa3076c33a81112657487e4d390060a0f406eba998",
-      "app_version": ">=13.1.1",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ],
-      "versions": {
-        "2.0.23": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/direct_drop_send_fork/direct_drop_send_fork_v2.0.23.plugin"
-        },
-        "2.0.24": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/direct_drop_send_fork/direct_drop_send_fork_v2.0.24.plugin"
         }
       }
     },
