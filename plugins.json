@@ -1,6 +1,31 @@
 {
   "plugins": [
     {
+      "id": "sticker_pack_manager",
+      "name": "Sticker Pack Manager",
+      "author": "@palas_si",
+      "version": "4.0",
+      "icon": "PereezdovyeStickery/105",
+      "description": "Многофункциональный менеджер стикер- и эмодзи-паков: создание из фото, видео, GIF и чужих стикеров, глобальный поиск и просмотр паков, клонирование, ручная и автосортировка, автоподбор эмодзи, смена иконки, перенос и массовое удаление.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/sticker_pack_manager.plugin",
+      "hash": "f25de539bead6cf6cfbdba353a4108f72e91ec26e919e6d026b2c8eddda1aab6",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ],
+      "versions": {
+        "3.3": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/sticker_pack_manager/sticker_pack_manager_v3.3.plugin"
+        },
+        "3.8": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/sticker_pack_manager/sticker_pack_manager_v3.8.plugin"
+        }
+      }
+    },
+    {
       "id": "direct_drop_send_fork",
       "name": "DragnDrop Send (Fork)",
       "author": "original @koshbko, fork by @qe4ank",
@@ -1470,28 +1495,6 @@
       "versions": {
         "1.0.0": {
           "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/chat_write_lock/chat_write_lock_v1.0.0.plugin"
-        }
-      }
-    },
-    {
-      "id": "sticker_pack_manager",
-      "name": "Sticker Pack Manager",
-      "author": "@palas_si",
-      "version": "3.8",
-      "icon": "PereezdovyeStickery/105",
-      "description": "Многофункциональный менеджер стикер- и эмодзи-паков: создание из фото, видео, GIF и чужих стикеров, глобальный поиск и просмотр паков, клонирование, ручная и автосортировка, автоподбор эмодзи, смена иконки, перенос и массовое удаление.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/sticker_pack_manager.plugin",
-      "hash": "38d2b6b54a8602a35e8372c6c3dca1a294b5bd477f6e6ebac18878318fe67f2d",
-      "app_version": ">=13.1.1",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ],
-      "versions": {
-        "3.3": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/sticker_pack_manager/sticker_pack_manager_v3.3.plugin"
         }
       }
     },
