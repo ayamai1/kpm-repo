@@ -1,6 +1,23 @@
 {
   "plugins": [
     {
+      "id": "customgreeting",
+      "name": "CustomGreeting",
+      "author": "@pyginx & @MLPlugins",
+      "version": "1.0.0",
+      "icon": "oshiNoKo_by_pinterest_to_stickerbot/0",
+      "description": "Greeting sticker changer",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/customgreeting.plugin",
+      "hash": "cf3a139b0ed9b0ccf71ce54dcff3ab4f9fc0491b2cb79fd880f695ffffebc6fe",
+      "app_version": ">=13.2.2",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ]
+    },
+    {
       "id": "spy_stats",
       "name": "Spy Stats",
       "author": "@itNotMax - @MaxExteraPlugins",
