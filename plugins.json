@@ -1,6 +1,23 @@
 {
   "plugins": [
     {
+      "id": "ylw_sa",
+      "name": "SwipeAccounts",
+      "author": "@optimist_opti (@LuPlugins)",
+      "version": "1.0",
+      "icon": "OptiPlugins/2",
+      "description": "Переключение аккаунтов вертикальным свайпом по аватару в нижней панели",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/ylw_sa.plugin",
+      "hash": "57e52735b579a5ad2bd91cf6f5d4c2d44408e823ced934d378c876c1d3bf2ae0",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ]
+    },
+    {
       "id": "circlet",
       "name": "Circlet",
       "author": "@zxplugins",
