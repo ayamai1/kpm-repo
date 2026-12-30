@@ -1,6 +1,23 @@
 {
   "plugins": [
     {
+      "id": "bot_builder",
+      "name": "Bot Builder",
+      "author": "@mr_Vestr",
+      "version": "1.0",
+      "icon": "mr_vestr/14",
+      "description": "Конструктор ботов прямо в Telegram.\\n\\nBot builder right in Telegram.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/bot_builder.eaf",
+      "hash": "c38f593d9030809cc996b7b1d21bd60929e4531c84ab928e812953ad31427991",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ]
+    },
+    {
       "id": "channels_in_common",
       "name": "Channels in Common",
       "author": "@itNotMax - @MaxExteraPlugins",
