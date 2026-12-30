@@ -1,6 +1,95 @@
 {
   "plugins": [
     {
+      "id": "bookmarks_121",
+      "name": "bookmarks_121",
+      "author": "@easyliku",
+      "version": "1.2.3",
+      "description": "Закладки сообщений и медиа в любых чатах и каналах с заметками, пересылкой и общим списком в настройках.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/bookmarks_121.eaf",
+      "hash": "183f267eaf7be141887ca9ac85731d71c2fc8ba0c6a628c2d474afca601d9d6f",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Messages",
+          "key_avatar_backgroundGreen"
+        ]
+      ],
+      "versions": {
+        "1.2.1": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/bookmarks_121/bookmarks_121_v1.2.1.eaf"
+        }
+      }
+    },
+    {
+      "id": "file_format_changer",
+      "name": "File Format Changer",
+      "author": "@wihikk | claude, gemini",
+      "version": "1.11.0",
+      "icon": "exteraPlugins/1",
+      "description": "Конвертация (PNG/JPG/WEBP/PDF), переименование и смена расширения файла прямо перед отправкой. Распаковка ZIP/TAR/GZ перед отправкой. Вызов зажатием кнопки отправки, из меню чата или при каждой отправке.\n\nConvert (PNG/JPG/WEBP/PDF), rename or change a file extension right before sending. Unpack ZIP/TAR/GZ before sending. Triggered by long-pressing Send, from the chat menu or on every send.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/file_format_changer.plugin",
+      "hash": "447326208a713881bc0729e6b52a34254fe9069aab9517e6849bdd878bf3cb70",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ]
+    },
+    {
+      "id": "gift_value",
+      "name": "Gift Value",
+      "author": "@RedPlugin",
+      "version": "1.0",
+      "icon": "moonplug/3",
+      "description": "Считает стоимость подарков профиля",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/gift_value.plugin",
+      "hash": "496ec20c2ff0d1742d3ab6931fa2abd45d24eb7047114f7b18595523084fa243",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ]
+    },
+    {
+      "id": "music_theme",
+      "name": "Music Theme",
+      "author": "@AJ_Plugins",
+      "version": "1.0",
+      "icon": "ajsplugins/6",
+      "description": "Colors Telegram with your album cover: the accent follows the song you're playing",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/music_theme.plugin",
+      "hash": "732470591717792f650619fb9aecb9718c17d24a6427cba227e4f696d1ca1cbc",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ]
+    },
+    {
+      "id": "gift_bento",
+      "name": "Gift Bento Grid",
+      "author": "@moski_i",
+      "version": "4.1.0",
+      "icon": "Oblozka8/0",
+      "description": "Customizes profile gift grids into 2D Bento layouts (1x1..3x3) via edge-dragging and live NFT drag-and-drop without deforming stickers, backdrops, or patterns.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/gift_bento.plugin",
+      "hash": "2aa03374990d428a11054f33b9e1aaceda7e362c6a8a8f7feb6fcd92cb1f69ca",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Fun",
+          "key_avatar_background2Cyan"
+        ]
+      ]
+    },
+    {
       "id": "link_preview",
       "name": "Link Preview",
       "author": "@kotilnyaplugins",
@@ -219,22 +308,6 @@
         [
           "Utilities",
           "key_avatar_background2Orange"
-        ]
-      ]
-    },
-    {
-      "id": "bookmarks_121",
-      "name": "bookmarks_121",
-      "author": "@easyliku",
-      "version": "1.2.1",
-      "description": "Закладки сообщений и медиа в любых чатах и каналах с заметками, пересылкой и общим списком в настройках.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/bookmarks_121.eaf",
-      "hash": "f9ba666e99f17cd46452d19cf8b21e5fe5fc8a1aeeb32a67c0823ca23b6f2c91",
-      "app_version": ">=13.1.1",
-      "tags": [
-        [
-          "Messages",
-          "key_avatar_backgroundGreen"
         ]
       ]
     },
