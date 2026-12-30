@@ -1,6 +1,28 @@
 {
   "plugins": [
     {
+      "id": "gift_bento",
+      "name": "Gift Bento Grid",
+      "author": "@moski_i",
+      "version": "4.2.0",
+      "icon": "Oblozka8/0",
+      "description": "Customizes profile gift grids into 2D Bento layouts (1x1..3x3) via edge-dragging and live NFT drag-and-drop without deforming stickers, backdrops, or patterns.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/gift_bento.plugin",
+      "hash": "a5f38ac319718bb2f384ead2c0d5c8928dc00a11b9356b97ab4982c5af77f494",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Fun",
+          "key_avatar_background2Cyan"
+        ]
+      ],
+      "versions": {
+        "4.1.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/gift_bento/gift_bento_v4.1.0.plugin"
+        }
+      }
+    },
+    {
       "id": "ai_editor_byok",
       "name": "AI Editor BYOK",
       "author": "@Sh1n1p",
@@ -158,23 +180,6 @@
         [
           "Customization",
           "key_avatar_backgroundViolet"
-        ]
-      ]
-    },
-    {
-      "id": "gift_bento",
-      "name": "Gift Bento Grid",
-      "author": "@moski_i",
-      "version": "4.1.0",
-      "icon": "Oblozka8/0",
-      "description": "Customizes profile gift grids into 2D Bento layouts (1x1..3x3) via edge-dragging and live NFT drag-and-drop without deforming stickers, backdrops, or patterns.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/gift_bento.plugin",
-      "hash": "2aa03374990d428a11054f33b9e1aaceda7e362c6a8a8f7feb6fcd92cb1f69ca",
-      "app_version": ">=13.1.1",
-      "tags": [
-        [
-          "Fun",
-          "key_avatar_background2Cyan"
         ]
       ]
     },
