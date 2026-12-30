@@ -1,6 +1,31 @@
 {
   "plugins": [
     {
+      "id": "channels_in_common",
+      "name": "Channels in Common",
+      "author": "@itNotMax - @MaxExteraPlugins",
+      "version": "1.0.3",
+      "icon": "MaxExteraPluginsStickers/39",
+      "description": "[EN]: Channels tab in user profiles. Shows the channels you admin and whether the user is subscribed to them.\n\n[RU]: Вкладка «Каналы» в профилях пользователей. Показывает каналы, где вы админ, и подписан ли на них пользователь.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/channels_in_common.plugin",
+      "hash": "19f61042e3c592add1e31c367002c18ff9c9598f4fcd0a2ac48098676ab4b9ad",
+      "app_version": ">=12.1.1",
+      "tags": [
+        [
+          "Informational",
+          "key_color_lightblue"
+        ]
+      ],
+      "versions": {
+        "1.0.1": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/channels_in_common/channels_in_common_v1.0.1.plugin"
+        },
+        "1.0.2": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/channels_in_common/channels_in_common_v1.0.2.plugin"
+        }
+      }
+    },
+    {
       "id": "bookmarks_121",
       "name": "bookmarks_121",
       "author": "@easyliku",
@@ -797,28 +822,6 @@
       "versions": {
         "1.0": {
           "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/hide_feed_ads/hide_feed_ads_v1.0.plugin"
-        }
-      }
-    },
-    {
-      "id": "channels_in_common",
-      "name": "Channels in Common",
-      "author": "@itNotMax - @MaxExteraPlugins",
-      "version": "1.0.2",
-      "icon": "MaxExteraPluginsStickers/39",
-      "description": "[EN]: Channels tab in user profiles. Shows the channels you admin and whether the user is subscribed to them.\n\n[RU]: Вкладка «Каналы» в профилях пользователей. Показывает каналы, где вы админ, и подписан ли на них пользователь.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/channels_in_common.plugin",
-      "hash": "d67610c5d89376ec3a452990008c2697647d59c179c8b4b8aa41f5769329d95c",
-      "app_version": ">=12.1.1",
-      "tags": [
-        [
-          "Informational",
-          "key_color_lightblue"
-        ]
-      ],
-      "versions": {
-        "1.0.1": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/channels_in_common/channels_in_common_v1.0.1.plugin"
         }
       }
     },
