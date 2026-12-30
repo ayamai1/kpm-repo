@@ -338,22 +338,6 @@
       }
     },
     {
-      "id": "editmedia_121",
-      "name": "editmedia_121",
-      "author": "@easyliku",
-      "version": "1.2.1",
-      "description": "Включите нужные функции в настройках.\\nПосле установки перезапустите exteraGram.\\nРедактирование и спойлер для фото, видео, GIF, стикеров, аудио, голосовых и альбомов (editmedia / editmedia all), автосокращение длинных ссылок при отправке с менеджером сервисов, поиском сервисов в интернете и авторотацией каждые 10 ссылок (по умолчанию от 31 символа), кнопка звонка в шапке с опцией авто-подтверждения, удаление из галереи и широкоформатное поле ввода с нижней строкой под скрепку и календарь.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/editmedia_121.eaf",
-      "hash": "082fd6567b2fab91dc783359240a661f290e7ea14e421838693d485053dc36e9",
-      "app_version": ">=13.1.1",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ]
-    },
-    {
       "id": "ylw_sa",
       "name": "SwipeAccounts",
       "author": "@optimist_opti (@LuPlugins)",
