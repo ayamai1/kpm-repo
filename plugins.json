@@ -1,6 +1,74 @@
 {
   "plugins": [
     {
+      "id": "link_preview",
+      "name": "Link Preview",
+      "author": "@kotilnyaplugins",
+      "version": "1.0.0",
+      "icon": "kotekeblinb/5",
+      "description": "Shows a Telegram preview above a link when it is held in a chat.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/link_preview.plugin",
+      "hash": "a1ce1162397d0530176a29dfd1af723d1c6c77bf1177be74147f50c782544d08",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ]
+    },
+    {
+      "id": "lu_seenby",
+      "name": "Seen By",
+      "author": "@lyzos @LuPlugins",
+      "version": "1.0.0",
+      "icon": "exteraPlugins/1",
+      "description": "|- Под каждым сообщением в группе видны все, кто его прочитал. Нажмите на аватарки, чтобы увидеть имена, реакции и время прочтения. Идея и прототип Live Avatars — Tom Svorobovich (svorobovichtom).",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/lu_seenby.eaf",
+      "hash": "9bb254527cf6ad90a55aec0e0b62e7a8a33c3c9b63a4824605bf7116971ebcf2",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Informational",
+          "key_color_lightblue"
+        ]
+      ]
+    },
+    {
+      "id": "fileRename",
+      "name": "Переименовыватель",
+      "author": "@nekn3n, @pluginsnerex",
+      "version": "1.0.0",
+      "icon": "TgAndroidIcons/82",
+      "description": "Карандашик у файлов в меню «Файл»: меняет имя прямо в Telegram",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/fileRename.plugin",
+      "hash": "47ec65f3e7d7439a254f2affaf2cea849d21b5e809d9ced631cdd69244a06fea",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Informational",
+          "key_color_lightblue"
+        ]
+      ]
+    },
+    {
+      "id": "save_to_topic",
+      "name": "Save to Topic",
+      "author": "@mm1v_plug",
+      "version": "1.0.0",
+      "icon": "mm1v_plug/4",
+      "description": "Быстрое сохранение сообщений в топики выбранной группы-форума из меню сообщения или режима выделения. Поддержка альбомов, создание тем и форумов.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/save_to_topic.eaf",
+      "hash": "a6352381a795bb9ebaa402ebb8868a927acf20be04aa88f0815e80cc9364ea69",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ]
+    },
+    {
       "id": "spy_stats",
       "name": "Spy Stats",
       "author": "@itNotMax - @MaxExteraPlugins",
