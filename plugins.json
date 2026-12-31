@@ -1,6 +1,31 @@
 {
   "plugins": [
     {
+      "id": "screenshot_privacy",
+      "name": "Screenshot Privacy",
+      "author": "@idkwhatlhavetodotobewithyou & @meeownnews",
+      "version": "2.3.0",
+      "icon": "exteraPlugins/3",
+      "description": "Скрытие ников, аватарок, времени и шапки на скриншотах / Mask nicknames, avatars, timestamps & header on screenshots",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/screenshot_privacy.plugin",
+      "hash": "8a52dfeb47554a3b137a2d76c4e3435608481c2642ee2ff61c74f585d008dd53",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ],
+      "versions": {
+        "1.0.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/screenshot_privacy/screenshot_privacy_v1.0.0.plugin"
+        },
+        "1.4.2": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/screenshot_privacy/screenshot_privacy_v1.4.2.plugin"
+        }
+      }
+    },
+    {
       "id": "ayu_lyrics_sources",
       "name": "Lyrics Sources",
       "author": "@idkwhatlhavetodotobewithyou & @meeownnews",
@@ -4840,28 +4865,6 @@
         },
         "3.1": {
           "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/antimat_plugin/antimat_plugin_v3.1.plugin"
-        }
-      }
-    },
-    {
-      "id": "screenshot_privacy",
-      "name": "Screenshot Privacy",
-      "author": "@idkwhatlhavetodotobewithyou & @meeownnews",
-      "version": "1.4.2",
-      "icon": "exteraPlugins/3",
-      "description": "Скрытие ников, аватарок, времени и шапки на скриншотах / Mask nicknames, avatars, timestamps & header on screenshots",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/screenshot_privacy.plugin",
-      "hash": "ce11a973f667623b84aadd1fc68d50fedf410e605759c251789383641cbef23e",
-      "app_version": ">=13.1.1",
-      "tags": [
-        [
-          "Customization",
-          "key_avatar_backgroundViolet"
-        ]
-      ],
-      "versions": {
-        "1.0.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/screenshot_privacy/screenshot_privacy_v1.0.0.plugin"
         }
       }
     },
