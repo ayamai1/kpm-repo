@@ -1,6 +1,31 @@
 {
   "plugins": [
     {
+      "id": "voice_gram",
+      "name": "VoiceGram",
+      "author": "morgme (@morgmeplugins)",
+      "version": "2.7.0",
+      "icon": "morgmeplugins/4",
+      "description": "Видео, кружочки и аудио в голосовые. Выберите фрагмент до 5 минут, уберите тишину по краям, настройте скорость и громкость. Сохраните файл или отправьте в чат. Долгое нажатие на сообщение или кнопку отправки видео.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/voice_gram.plugin",
+      "hash": "39febad367555529c523992a662b633ac7f5ef8ecca3efd23afa77e51c608436",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ],
+      "versions": {
+        "2.4.1": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/voice_gram/voice_gram_v2.4.1.plugin"
+        },
+        "2.5.1": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/voice_gram/voice_gram_v2.5.1.plugin"
+        }
+      }
+    },
+    {
       "id": "gift_bento",
       "name": "Gift Bento Grid",
       "author": "@moski_i",
@@ -727,28 +752,6 @@
       "versions": {
         "1.0": {
           "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/chat_colors/chat_colors_v1.0.plugin"
-        }
-      }
-    },
-    {
-      "id": "voice_gram",
-      "name": "VoiceGram",
-      "author": "morgme (@morgmeplugins)",
-      "version": "2.5.1",
-      "icon": "morgmeplugins/4",
-      "description": "Видео, кружочки и аудио в голосовые. Выберите фрагмент до 5 минут, уберите тишину по краям, настройте скорость и громкость. Сохраните файл или отправьте в чат. Долгое нажатие на сообщение или кнопку отправки видео.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/voice_gram.plugin",
-      "hash": "7a53a05002d3ee92192bcb02c258f32596bb1848aa860b0e557380e99826a8b6",
-      "app_version": ">=13.1.1",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ],
-      "versions": {
-        "2.4.1": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/voice_gram/voice_gram_v2.4.1.plugin"
         }
       }
     },
