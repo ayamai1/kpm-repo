@@ -1,6 +1,708 @@
 {
   "plugins": [
     {
+      "id": "classic_profiles",
+      "name": "Classic Profiles",
+      "author": "@nlvxm",
+      "version": "1.0",
+      "description": "Возвращает классический стиль профилей из 11.14.1\nлучше использовать с [ClassicUI](https://t.me/swagnonher/670)\n\nReturns classic profiles UI from 11.14.1\nrecommended to use with [ClassicUI](https://t.me/swagnonher/670)\n\nthx @sophietelle",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/classic_profiles.plugin",
+      "hash": "9d6690df08ef2f57d3206cd98026fa742e8a44dc0356873d4415bd098f00e46e",
+      "app_version": ">=13.5.0",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ]
+    },
+    {
+      "id": "forward_plus",
+      "name": "Forward Plus",
+      "author": "@zxplugins",
+      "version": "1.2",
+      "icon": "UtyaDuckFull/37",
+      "description": "Редактирование пересылаемых сообщений, ответ при пересылке и скрепка при вводе.\nEdit forwarded messages, reply while forwarding, and keep the attach button while typing.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/forward_plus.plugin",
+      "hash": "b4481d72ed103c512c4e5edbd2b05d05d796b7851f0332753b9b71afc2be3b53",
+      "app_version": ">=13.5.0",
+      "tags": [
+        [
+          "Informational",
+          "key_color_lightblue"
+        ]
+      ],
+      "versions": {
+        "1.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/forward_plus/forward_plus_v1.0.plugin"
+        },
+        "1.1": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/forward_plus/forward_plus_v1.1.plugin"
+        }
+      }
+    },
+    {
+      "id": "litegram",
+      "name": "LiteGram",
+      "author": "fork: @nonPlugins, origin author: @wepinek",
+      "version": "2.2",
+      "icon": "feature_plugins/8",
+      "description": "A highly customizable plugin to **remove paid and bloated features** from Telegram.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/litegram.plugin",
+      "hash": "b15245d42383e6b12aa3379a77c15a05b1bef09a436476617823c95f503d7a91",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ],
+      "versions": {
+        "1.3": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/litegram/litegram_v1.3.1.plugin"
+        },
+        "1.4": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/litegram/litegram_v1.4.1.plugin"
+        },
+        "1.3.1": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/litegram/litegram_v1.4.plugin"
+        },
+        "1.5": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/litegram/litegram_v1.5.plugin"
+        },
+        "1.5.1": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/litegram/LiteGram.plugin"
+        },
+        "1.6": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/litegram/LiteGram_v1.6.plugin"
+        },
+        "1.6.1": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/litegram/LiteGram_v1.6.1.plugin"
+        },
+        "1.6.2": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/litegram/litegram_v1.6.2.plugin"
+        },
+        "2.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/litegram/litegram_v2.0.plugin"
+        },
+        "2.1": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/litegram/litegram_v2.1.plugin"
+        }
+      }
+    },
+    {
+      "id": "circlet",
+      "name": "Circlet",
+      "author": "@zxplugins",
+      "version": "3.1",
+      "icon": "UtyaDuckFull/49",
+      "description": "Видео в кружок и аудио в ГС: формы кружков с плавной анимацией и авто-переключением, превью, кадрирование, скорость 0.1–10x, вырезка и звук.\nVideos to circles & audio to voice: morphing circle shapes with auto-cycle & speed slider, preview, crop, 0.1–10x speed, cuts & audio DSP.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/circlet.plugin",
+      "hash": "d8e2e9342948f120ce356d0eb90d1792f6b10a8a5c175a5b4bf1f63254c31173",
+      "app_version": ">=13.5.0",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ],
+      "versions": {
+        "1.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circlet/circlet_v1.0.plugin"
+        },
+        "1.1": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circlet/circlet_v1.1.plugin"
+        },
+        "1.2": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circlet/circlet_v1.2.plugin"
+        },
+        "2.1": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circlet/circlet_v2.1.plugin"
+        },
+        "2.2": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circlet/circlet_v2.2.plugin"
+        },
+        "2.3": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circlet/circlet_v2.3.plugin"
+        },
+        "2.4": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circlet/circlet_v2.4.plugin"
+        },
+        "3.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circlet/circlet_v3.0.plugin"
+        }
+      }
+    },
+    {
+      "id": "attach_gallery_grid",
+      "name": "Attach Gallery Grid",
+      "author": "@qe4ank",
+      "version": "2.0.5",
+      "icon": "animasha_emoji/16",
+      "description": "Расширяет встроенную сетку фото, стикеров, GIF и эмодзи: больше колонок, сортировка в скрепке, настройка расстояния щипка, и раскрытие клавиатуры свайпом вверх.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/attach_gallery_grid.plugin",
+      "hash": "bec648c1667b9b9dbc815bb60efedce9f827f98eb0f2acf23cecb8849bdfe77b",
+      "app_version": ">=13.5.0",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ],
+      "versions": {
+        "1.1.1": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/attach_gallery_grid/attach_gallery_grid_v1.1.1.plugin"
+        },
+        "1.1.4": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/attach_gallery_grid/attach_gallery_grid_v1.1.4.plugin"
+        },
+        "1.4.46": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/attach_gallery_grid/attach_gallery_grid_v1.4.46.plugin"
+        },
+        "1.4.50": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/attach_gallery_grid/attach_gallery_grid_v1.4.50.plugin"
+        }
+      }
+    },
+    {
+      "id": "circle_reactions",
+      "name": "Circle Reactions",
+      "author": "zelenfoll, euphoric_copse, claude",
+      "version": "2.0.5",
+      "description": "Добавляет в кружки реакции по типу тех, что есть в iOS: если сделать жест рукой, появится соответствующая анимация. Жесты распознаются на телефоне, видео для этого никуда не отправляется.\nПри первом запуске скачивает библиотеку TensorFlow Lite и модели MediaPipe.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/circle_reactions.plugin",
+      "hash": "3c714e9ef865ad5584de12e4a1c4614db828a8eb006c239f771a26847c6f41e7",
+      "app_version": ">=13.5.0",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ],
+      "versions": {
+        "1.1.2": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circle_reactions/circle_reactions_v1.1.2.plugin"
+        },
+        "2.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circle_reactions/circle_reactions_v2.0.plugin"
+        }
+      }
+    },
+    {
+      "id": "channels_in_common",
+      "name": "Channels in Common",
+      "author": "@itNotMax - @MaxExteraPlugins",
+      "version": "1.0.7",
+      "icon": "MaxExteraPluginsStickers/39",
+      "description": "[EN]: Channels tab in user profiles. Shows the channels you admin and whether the user is subscribed to them.\n\n[RU]: Вкладка «Каналы» в профилях пользователей. Показывает каналы, где вы админ, и подписан ли на них пользователь.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/channels_in_common.plugin",
+      "hash": "fc0993a83d43267aa77810e5f8db6beaad73c448cd4c20506442e33355a991cf",
+      "app_version": ">=12.1.1",
+      "tags": [
+        [
+          "Informational",
+          "key_color_lightblue"
+        ]
+      ],
+      "versions": {
+        "1.0.1": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/channels_in_common/channels_in_common_v1.0.1.plugin"
+        },
+        "1.0.2": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/channels_in_common/channels_in_common_v1.0.2.plugin"
+        },
+        "1.0.3": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/channels_in_common/channels_in_common_v1.0.3.plugin"
+        }
+      }
+    },
+    {
+      "id": "spy_stats",
+      "name": "Spy Stats",
+      "author": "@itNotMax - @MaxExteraPlugins",
+      "version": "1.1.6",
+      "icon": "MaxExteraPluginsStickers/40",
+      "description": "[RU]: Статистика для чужих каналов и групп в стиле Telegram.\n\n[EN]: Statistics for other channels and groups in Telegram style.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/spy_stats.plugin",
+      "hash": "68352915aafcdda9fa20f78a15658c43ac934690b9d73a752011c335dbaeebfc",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ],
+      "versions": {
+        "1.1.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/spy_stats/spy_stats_v1.1.0.plugin"
+        },
+        "1.1.1": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/spy_stats/spy_stats_v1.1.1.plugin"
+        }
+      }
+    },
+    {
+      "id": "del_my_msgs",
+      "name": "Delete My Messages",
+      "author": "@akresik",
+      "version": "1.2.1",
+      "icon": "SpottyAndPersikAnimated/6",
+      "description": "Добавляет в меню чата кнопку, которая удаляет все ваши сообщения в текущем чате (с запросом подтверждения).",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/del_my_msgs.plugin",
+      "hash": "de5c7eb1be41d4e8056320a44f71ecabd76e7fa0525b4fce099e0f1d2f8cc3d9",
+      "app_version": ">=13.5.0",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ],
+      "versions": {
+        "1.1.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/del_my_msgs/del_my_msgs_v1.1.0.plugin"
+        }
+      }
+    },
+    {
+      "id": "profile_info",
+      "name": "Profile Info",
+      "author": "@akresik",
+      "version": "1.1.1",
+      "icon": "Clawde/65",
+      "description": "Информация о профиле по команде .pi и битва профилей .pb: ИИ оценивает участников и называет победителя. Работает по ответу, юзернейму или ID.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/profile_info.eaf",
+      "hash": "1ca834f47e2baf6ac8f4e7a5e7f1de5c5383011aa45210f0e5b7fa754390a5ce",
+      "app_version": ">=13.5.0",
+      "tags": [
+        [
+          "Fun",
+          "key_avatar_background2Cyan"
+        ]
+      ],
+      "versions": {
+        "1.0.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/profile_info/profile_info_v1.0.0.plugin"
+        }
+      }
+    },
+    {
+      "id": "elyx_downgrade_fix",
+      "name": "Elyx Downgrade Fix",
+      "author": "@akresik",
+      "version": "1.0.1",
+      "icon": "VintageCigarSkins/3",
+      "description": "Позволяет обновлять elyx-плагины файлами формата .plugin: убирает ошибку «already used as a Python module name», сохраняет настройки и возвращает старую версию, если установка не удалась",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/elyx_downgrade_fix.plugin",
+      "hash": "cd8b29d8da09d5a67958c18dbf29660d3646ad845541e61c2895e24bf2ab04c6",
+      "app_version": ">=13.5.0",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ],
+      "versions": {
+        "1.0.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/elyx_downgrade_fix/elyx_downgrade_fix_v1.0.0.plugin"
+        }
+      }
+    },
+    {
+      "id": "music_tab",
+      "name": "Music Tab",
+      "author": "@akresik",
+      "version": "1.1.2",
+      "icon": "Clawde/40",
+      "description": "Заменяет кнопку «Контакты» на главном экране кнопкой «Музыка». По нажатию открывается последняя или первая музыка из Избранного или из выбранного чата, либо трек из профиля.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/music_tab.plugin",
+      "hash": "43ce2cfde0aed02ee324bebf003e6895c25db8028360b9c3761f582ffeee5b95",
+      "app_version": ">=13.5.0",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ],
+      "versions": {
+        "1.0.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/music_tab/music_tab_v1.0.0.plugin"
+        },
+        "1.1.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/music_tab/music_tab_v1.1.0.plugin"
+        }
+      }
+    },
+    {
+      "id": "account_hider",
+      "name": "AccountHider",
+      "author": "@RnPlugins",
+      "version": "1.0.5",
+      "icon": "RnDev/10",
+      "description": "Скрывает аккаунты из списков. Зажми «Аккаунт» в настройках, 2 раза тапни по профилю в навигации или зажми стрелку в боковом меню.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/account_hider.plugin",
+      "hash": "2879f31abaf23eef35224306d3c71d8ab5b1e93f2ba4b2cdcde5538d3dc16eb3",
+      "app_version": ">=13.5.0",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ],
+      "versions": {
+        "1.0.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/account_hider/account_hider_v1.0.0.plugin"
+        },
+        "1.0.1": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/account_hider/account_hider_v1.0.1_1.plugin"
+        },
+        "1.0.3": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/account_hider/account_hider_v1.0.3.plugin"
+        }
+      }
+    },
+    {
+      "id": "uname-in-name",
+      "name": "UserName-In-Name",
+      "author": "@n08i40k_extera",
+      "version": "1.1.1",
+      "icon": "LedScreenEmoji/47",
+      "description": "Отображение юзернейма в имени пользователя по заданному шаблону",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/uname-in-name.plugin",
+      "hash": "8f9e3399f25a6caa1481193ad68f9d7e0bda56d5686e05f9cca0c87cc568f5d4",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ],
+      "versions": {
+        "1.0.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/uname-in-name/uname-in-name_v1.0.0.plugin"
+        },
+        "1.1.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/uname-in-name/uname-in-name_v1.1.0.plugin"
+        }
+      }
+    },
+    {
+      "id": "tweaklet",
+      "name": "Tweaklet",
+      "author": "@akresik",
+      "version": "4.2.0",
+      "icon": "akresIcons/2",
+      "description": "Набор различных твиков в одном плагине. Каждый твик включается отдельно в настройках плагина. Донат через CloudTips — добровольный.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/tweaklet.plugin",
+      "hash": "95293f03ca1040ebf0649f44100584b0fc162bfd0d7f1433c0a6460a832573ad",
+      "app_version": ">=13.5.0",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ],
+      "versions": {
+        "1.2.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tweaklet/tweaklet_v1.2.0.eaf"
+        },
+        "4.0.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tweaklet/tweaklet_v4.0.0.plugin"
+        },
+        "4.0.1": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tweaklet/tweaklet_v4.0.1.plugin"
+        }
+      }
+    },
+    {
+      "id": "ayuakres",
+      "name": "AyuAkres",
+      "author": "@akresik",
+      "version": "1.1.0",
+      "icon": "akresIcons/3",
+      "description": "Добавляет практически все функции AyuGram: режим призрака, сохранение удалённых сообщений и истории правок, фильтры сообщений, локальный Premium и снятие запретов на копирование.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/ayuakres.plugin",
+      "hash": "c2d2b12daee510bdb3ec49ab45108ffb60afb0c85720b8600b6787f7bf6cb484",
+      "app_version": ">=13.5.0",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ],
+      "versions": {
+        "1.0.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/ayuakres/ayuakres_v1.0.0.plugin"
+        }
+      }
+    },
+    {
+      "id": "quanta",
+      "name": "Quanta!",
+      "author": "@luvztroy",
+      "version": "1.1.0",
+      "icon": "luvztroyIcons/0",
+      "description": "Tweak it like we intended!",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/quanta.eaf",
+      "hash": "5e0eb75f56c3a712ffca21ef315b60c847ac3deb1b4af92b5427e9c397419faa",
+      "app_version": ">=13.5.0",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ],
+      "versions": {
+        "1.0.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/quanta/quanta_v1.0.0.eaf"
+        },
+        "1.0.1": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/quanta/quanta_v1.0.1.eaf"
+        }
+      }
+    },
+    {
+      "id": "tg-streaks",
+      "name": "Streaks",
+      "author": "@n08i40k_extera & @RoflPlugins",
+      "version": "2.25.1",
+      "icon": "tiktok_streak/4",
+      "description": "Аналог стриков TikTok для Telegram",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/tg-streaks.plugin",
+      "hash": "faca192b14255a49dc226047f8e84c08888e3d77fa48508619276566917538b2",
+      "app_version": ">=12.1.1",
+      "tags": [
+        [
+          "Fun",
+          "key_avatar_background2Cyan"
+        ]
+      ],
+      "versions": {
+        "1.4.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tg-streaks/tg-streaks_v2.1.2.plugin"
+        },
+        "2.9.1": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tg-streaks/tg-streaks_v2.12.0.plugin"
+        },
+        "2.12.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tg-streaks/tg-streaks_v2.13.0.plugin"
+        },
+        "2.1.2": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tg-streaks/tg-streaks_v2.5.0.plugin"
+        },
+        "2.5.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tg-streaks/tg-streaks_v2.6.0.plugin"
+        },
+        "2.6.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tg-streaks/tg-streaks_v2.7.6.plugin"
+        },
+        "2.7.6": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tg-streaks/tg-streaks_v2.8.0.plugin"
+        },
+        "2.8.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tg-streaks/tg-streaks_v2.9.1.plugin"
+        },
+        "2.15.1": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tg-streaks/tg-streaks_v2.15.1.plugin"
+        },
+        "2.16.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tg-streaks/tg-streaks.plugin"
+        },
+        "2.16.1": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tg-streaks/tg-streaks_v2.16.1.plugin"
+        },
+        "2.16.2": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tg-streaks/tg-streaks_v2.16.2.plugin"
+        },
+        "2.17.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tg-streaks/tg-streaks_v2.17.0.plugin"
+        },
+        "2.19.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tg-streaks/tg-streaks_v2.19.0.plugin"
+        },
+        "2.19.2": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tg-streaks/tg-streaks_v2.19.2.plugin"
+        },
+        "2.20.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tg-streaks/tg-streaks_v2.20.0.plugin"
+        },
+        "2.20.1": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tg-streaks/tg-streaks_v2.20.1.plugin"
+        },
+        "2.21.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tg-streaks/tg-streaks_v2.21.0.plugin"
+        },
+        "2.21.1": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tg-streaks/tg-streaks_v2.21.1.plugin"
+        },
+        "2.21.2": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tg-streaks/tg-streaks_v2.21.2.plugin"
+        },
+        "2.22.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tg-streaks/tg-streaks_v2.22.0.plugin"
+        },
+        "2.22.4": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tg-streaks/tg-streaks_v2.22.4.plugin"
+        },
+        "2.23.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tg-streaks/tg-streaks_v2.23.0.plugin"
+        },
+        "2.25.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tg-streaks/tg-streaks_v2.25.0.plugin"
+        }
+      }
+    },
+    {
+      "id": "dekma_performance",
+      "name": "DKPerf",
+      "author": "@dekma0091 && @DefinitelyNotDekma",
+      "version": "1.0",
+      "icon": "pixelcamera/22",
+      "description": "Легкий, быстрый и понятный детектор текущих или тормозящих плагинов. Утечки в нативе, зависшие экраны, лишние потоки, медленные хуки, анализ кучи, дамп HPROF и тд и тп",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/dekma_performance.eaf",
+      "hash": "9570c4d6c662b82529e988533286d1b608388d411dc91e0ca4dba3a842e0f5e7",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Informational",
+          "key_color_lightblue"
+        ]
+      ]
+    },
+    {
+      "id": "recap",
+      "name": "Recap",
+      "author": "@n08i40k_extera | @CactusPlugins",
+      "version": "1.1.0",
+      "icon": "ColorfulFontEmoji/53",
+      "description": "Рекап за год или любой другой период: сообщения, люди, слова, эмодзи, звонки.\nЕсть отдельный рекап лички и своего канала.\n\nВсё считается на телефоне.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/recap.plugin",
+      "hash": "c92a7f8ec4f8742810f48ee7e576af0676d78fc1650d42e50f1306f3c198033a",
+      "app_version": ">=12.1.1",
+      "tags": [
+        [
+          "Informational",
+          "key_color_lightblue"
+        ]
+      ]
+    },
+    {
+      "id": "account_swipe",
+      "name": "Account Swipe",
+      "author": "@void_forum_org",
+      "version": "1.12.1",
+      "icon": "FluffyCats/0",
+      "description": "Быстрое переключение между аккаунтами вертикальными свайпами. Анимации чатов, значков и нижней панели, точки аккаунтов и зимние украшения.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/account_swipe.plugin",
+      "hash": "d1927956d83f86fa19bc7f2e68503b64d48a1707ca69e361215175b35f77cfba",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ]
+    },
+    {
+      "id": "stories_drawer",
+      "name": "Истории в боковом меню",
+      "author": "@aplexxy , Claude",
+      "version": "1.4.0",
+      "description": "Переносит истории из шапки списка чатов в боковое меню.\n\nКак пользоваться: боковое меню → «Истории» → нажмите. Закрыть список: свайп вправо, жест «назад» или нажатие в пустое место.\n\nВ настройках: скрытие в шапке и архиве, архивные истории в списке, размытие. После изменения настроек шапки перезапустите приложение.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/stories_drawer.plugin",
+      "hash": "83469c11576cd23f3021c190333438b91900c68401cddea43f75e5414d8225c6",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ]
+    },
+    {
+      "id": "expressive_pixel_motion",
+      "name": "Expressive Pixel Motion",
+      "author": "@cryptoxmaple",
+      "version": "3.4",
+      "icon": "materialexpressive/57",
+      "description": "[RU] Анимации значков при нажатии, подбираются под твой икон-пак. [EN] Icon tap animations that adapt to your icon pack.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/expressive_pixel_motion.plugin",
+      "hash": "bdffbdfe4aaf54301319d6d6446e91c2d2220af215d4d3df5a65e224cb7f02d4",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ]
+    },
+    {
+      "id": "channel_year_recap",
+      "name": "Channel Year Recap",
+      "author": "@Allpf",
+      "version": "1.0",
+      "description": "Итоги года для Telegram-каналов: отчёт, графики, топ постов, комментаторы и 6 PNG-карточек / Yearly recap for Telegram channels: report, charts, top posts, commenters & 6 PNG cards",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/channel_year_recap.plugin",
+      "hash": "784fee07efac1bf9562697202d42140f880854b3c80c75cace4e227930c7c84d",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Informational",
+          "key_color_lightblue"
+        ]
+      ]
+    },
+    {
+      "id": "SoundDock",
+      "name": "SoundDock",
+      "author": "@wirerep",
+      "version": "1.0",
+      "icon": "randomshareui/0",
+      "description": "Добавляйте свои звуки и включайте их в личных звонках Telegram. На оформление настроек вдохновил плагин iOS Experience от @itsRin / @rPlugin.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/SoundDock.plugin",
+      "hash": "39f9976b191bc3ca5cb3964df3e1de9e274d3f6ece78a04ae4b455bf5400bf92",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ]
+    },
+    {
+      "id": "meeownnews_InAppNotifications",
+      "name": "In-App Notifications",
+      "author": "@meeownnews",
+      "version": "2.0",
+      "icon": "remusic/8",
+      "description": "Плагин с гибкими настройками отображающий уведомления Telegram локально внутри приложения",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/meeownnews_InAppNotifications.eaf",
+      "hash": "16c4aa9b8803b9cb22b25698cc01d609927c7056337709838f9355a1dcd3333f",
+      "app_version": ">=12.9.0",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ]
+    },
+    {
+      "id": "meeow_reswaga",
+      "name": "reSwaga",
+      "author": "@meeownnews",
+      "version": "2.2.0",
+      "icon": "remusic/7",
+      "description": "Плагин для отправки карточек и аудиофайлов треков что вы сейчас слушаете",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/meeow_reswaga.eaf",
+      "hash": "9901561ec41dc90c0c4b3bbcd52633e3d79e244091bc5eca3e536f87b78c9a7f",
+      "app_version": ">=12.9.0",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ]
+    },
+    {
       "id": "screenshot_privacy",
       "name": "Screenshot Privacy",
       "author": "@idkwhatlhavetodotobewithyou & @meeownnews",
@@ -168,31 +870,6 @@
       ]
     },
     {
-      "id": "channels_in_common",
-      "name": "Channels in Common",
-      "author": "@itNotMax - @MaxExteraPlugins",
-      "version": "1.0.3",
-      "icon": "MaxExteraPluginsStickers/39",
-      "description": "[EN]: Channels tab in user profiles. Shows the channels you admin and whether the user is subscribed to them.\n\n[RU]: Вкладка «Каналы» в профилях пользователей. Показывает каналы, где вы админ, и подписан ли на них пользователь.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/channels_in_common.plugin",
-      "hash": "19f61042e3c592add1e31c367002c18ff9c9598f4fcd0a2ac48098676ab4b9ad",
-      "app_version": ">=12.1.1",
-      "tags": [
-        [
-          "Informational",
-          "key_color_lightblue"
-        ]
-      ],
-      "versions": {
-        "1.0.1": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/channels_in_common/channels_in_common_v1.0.1.plugin"
-        },
-        "1.0.2": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/channels_in_common/channels_in_common_v1.0.2.plugin"
-        }
-      }
-    },
-    {
       "id": "bookmarks_121",
       "name": "bookmarks_121",
       "author": "@easyliku",
@@ -333,74 +1010,6 @@
       ]
     },
     {
-      "id": "spy_stats",
-      "name": "Spy Stats",
-      "author": "@itNotMax - @MaxExteraPlugins",
-      "version": "1.1.1",
-      "icon": "MaxExteraPluginsStickers/40",
-      "description": "[RU]: Статистика для чужих каналов и групп в стиле Telegram.\n\n[EN]: Statistics for other channels and groups in Telegram style.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/spy_stats.plugin",
-      "hash": "f77470270addaaaccf94f638205e842ff7f7d620a040f2e95e89fac45250148f",
-      "app_version": ">=13.1.1",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ],
-      "versions": {
-        "1.1.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/spy_stats/spy_stats_v1.1.0.plugin"
-        }
-      }
-    },
-    {
-      "id": "litegram",
-      "name": "LiteGram",
-      "author": "fork: @nonPlugins, origin author: @wepinek",
-      "version": "2.1",
-      "icon": "feature_plugins/8",
-      "description": "A highly customizable plugin to **remove paid and bloated features** from Telegram.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/litegram.plugin",
-      "hash": "fd996a996e4690ce00ec0d6f2309bd8e043839518798a17c6888beb47c74c84a",
-      "app_version": ">=13.1.1",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ],
-      "versions": {
-        "1.3": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/litegram/litegram_v1.3.1.plugin"
-        },
-        "1.4": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/litegram/litegram_v1.4.1.plugin"
-        },
-        "1.3.1": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/litegram/litegram_v1.4.plugin"
-        },
-        "1.5": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/litegram/litegram_v1.5.plugin"
-        },
-        "1.5.1": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/litegram/LiteGram.plugin"
-        },
-        "1.6": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/litegram/LiteGram_v1.6.plugin"
-        },
-        "1.6.1": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/litegram/LiteGram_v1.6.1.plugin"
-        },
-        "1.6.2": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/litegram/litegram_v1.6.2.plugin"
-        },
-        "2.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/litegram/litegram_v2.0.plugin"
-        }
-      }
-    },
-    {
       "id": "customgreeting",
       "name": "CustomGreeting",
       "author": "@pyginx & @MLPlugins",
@@ -488,92 +1097,6 @@
       ]
     },
     {
-      "id": "circlet",
-      "name": "Circlet",
-      "author": "@zxplugins",
-      "version": "3.0",
-      "icon": "UtyaDuckFull/49",
-      "description": "Видео в кружок и аудио в ГС: превью, кадрирование, скорость 0.1–10x, вырезка и звук.\nVideos to circles & audio to voice: preview, crop, 0.1–10x speed, cuts & audio DSP.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/circlet.plugin",
-      "hash": "eaa589910b557628848479fc9205e9db7e007e2e387259b5d88e0a6789d11171",
-      "app_version": ">=13.1.1",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ],
-      "versions": {
-        "1.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circlet/circlet_v1.0.plugin"
-        },
-        "1.1": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circlet/circlet_v1.1.plugin"
-        },
-        "1.2": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circlet/circlet_v1.2.plugin"
-        },
-        "2.1": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circlet/circlet_v2.1.plugin"
-        },
-        "2.2": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circlet/circlet_v2.2.plugin"
-        },
-        "2.3": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circlet/circlet_v2.3.plugin"
-        },
-        "2.4": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circlet/circlet_v2.4.plugin"
-        }
-      }
-    },
-    {
-      "id": "circle_reactions",
-      "name": "Circle Reactions",
-      "author": "zelenfoll, euphoric_copse, claude",
-      "version": "2.0",
-      "description": "Добавляет в кружки реакции по типу тех, что есть в iOS: если сделать жест рукой, появится соответствующая анимация. Жесты распознаются на телефоне, видео для этого никуда не отправляется.\nПри первом запуске скачивает библиотеку TensorFlow Lite и модели MediaPipe.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/circle_reactions.plugin",
-      "hash": "a308e151773aba56b9910447cbec5fb8999d0b32d2aa165cd369d44e61589d68",
-      "app_version": ">=13.1.1",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ],
-      "versions": {
-        "1.1.2": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circle_reactions/circle_reactions_v1.1.2.plugin"
-        }
-      }
-    },
-    {
-      "id": "tweaklet",
-      "name": "Tweaklet",
-      "author": "@akresik",
-      "version": "4.0.1",
-      "icon": "akresIcons/2",
-      "description": "Набор различных твиков в одном плагине. Каждый твик включается отдельно в настройках плагина. Донат через CloudTips — добровольный.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/tweaklet.plugin",
-      "hash": "22a92fe0362bc675b2cd60b73d87e3670c6bab8ce05635dbf634691041468d14",
-      "app_version": ">=13.4.6",
-      "tags": [
-        [
-          "Customization",
-          "key_avatar_backgroundViolet"
-        ]
-      ],
-      "versions": {
-        "1.2.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tweaklet/tweaklet_v1.2.0.eaf"
-        },
-        "4.0.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tweaklet/tweaklet_v4.0.0.plugin"
-        }
-      }
-    },
-    {
       "id": "unwrap_android",
       "name": "Prism — Smart Scanner",
       "author": "@void_forum_org",
@@ -594,23 +1117,6 @@
           "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/unwrap_android/unwrap_android_v1.0.0.plugin"
         }
       }
-    },
-    {
-      "id": "elyx_downgrade_fix",
-      "name": "Elyx Downgrade Fix",
-      "author": "@akresik",
-      "version": "1.0.0",
-      "icon": "VintageCigarSkins/3",
-      "description": "Позволяет обновлять elyx-плагины файлами формата .plugin: убирает ошибку «already used as a Python module name», сохраняет настройки и возвращает старую версию, если установка не удалась",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/elyx_downgrade_fix.plugin",
-      "hash": "913518878cb9e321b84f921bb776abfbb8cbd0324ecab66edd4935a5a2209c00",
-      "app_version": ">=13.4.6",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ]
     },
     {
       "id": "person_privacy",
@@ -808,94 +1314,6 @@
       "versions": {
         "1.0": {
           "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/chat_colors/chat_colors_v1.0.plugin"
-        }
-      }
-    },
-    {
-      "id": "tg-streaks",
-      "name": "Streaks",
-      "author": "@n08i40k_extera & @RoflPlugins",
-      "version": "2.25.0",
-      "icon": "tiktok_streak/4",
-      "description": "Аналог стриков TikTok для Telegram",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/tg-streaks.plugin",
-      "hash": "7b590260c65d33f8f2cd1f4d9a7d8921fcfbd5240abda7f0d05ec414221d8be4",
-      "app_version": ">=12.1.1",
-      "tags": [
-        [
-          "Fun",
-          "key_avatar_background2Cyan"
-        ]
-      ],
-      "versions": {
-        "1.4.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tg-streaks/tg-streaks_v2.1.2.plugin"
-        },
-        "2.9.1": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tg-streaks/tg-streaks_v2.12.0.plugin"
-        },
-        "2.12.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tg-streaks/tg-streaks_v2.13.0.plugin"
-        },
-        "2.1.2": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tg-streaks/tg-streaks_v2.5.0.plugin"
-        },
-        "2.5.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tg-streaks/tg-streaks_v2.6.0.plugin"
-        },
-        "2.6.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tg-streaks/tg-streaks_v2.7.6.plugin"
-        },
-        "2.7.6": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tg-streaks/tg-streaks_v2.8.0.plugin"
-        },
-        "2.8.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tg-streaks/tg-streaks_v2.9.1.plugin"
-        },
-        "2.15.1": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tg-streaks/tg-streaks_v2.15.1.plugin"
-        },
-        "2.16.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tg-streaks/tg-streaks.plugin"
-        },
-        "2.16.1": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tg-streaks/tg-streaks_v2.16.1.plugin"
-        },
-        "2.16.2": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tg-streaks/tg-streaks_v2.16.2.plugin"
-        },
-        "2.17.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tg-streaks/tg-streaks_v2.17.0.plugin"
-        },
-        "2.19.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tg-streaks/tg-streaks_v2.19.0.plugin"
-        },
-        "2.19.2": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tg-streaks/tg-streaks_v2.19.2.plugin"
-        },
-        "2.20.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tg-streaks/tg-streaks_v2.20.0.plugin"
-        },
-        "2.20.1": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tg-streaks/tg-streaks_v2.20.1.plugin"
-        },
-        "2.21.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tg-streaks/tg-streaks_v2.21.0.plugin"
-        },
-        "2.21.1": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tg-streaks/tg-streaks_v2.21.1.plugin"
-        },
-        "2.21.2": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tg-streaks/tg-streaks_v2.21.2.plugin"
-        },
-        "2.22.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tg-streaks/tg-streaks_v2.22.0.plugin"
-        },
-        "2.22.4": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tg-streaks/tg-streaks_v2.22.4.plugin"
-        },
-        "2.23.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/tg-streaks/tg-streaks_v2.23.0.plugin"
         }
       }
     },
@@ -2130,28 +2548,6 @@
       }
     },
     {
-      "id": "forward_plus",
-      "name": "Forward Plus",
-      "author": "@zxplugins",
-      "version": "1.1",
-      "icon": "UtyaDuckFull/37",
-      "description": "Редактирование пересылаемых сообщений, ответ при пересылке и скрепка при вводе.\nEdit forwarded messages, reply while forwarding, and keep the attach button while typing.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/forward_plus.plugin",
-      "hash": "38c16e1e1eaae9d928882c30db5c55a120c417cbc738723b00e312c67b3c9fa5",
-      "app_version": ">=13.2.2",
-      "tags": [
-        [
-          "Informational",
-          "key_color_lightblue"
-        ]
-      ],
-      "versions": {
-        "1.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/forward_plus/forward_plus_v1.0.plugin"
-        }
-      }
-    },
-    {
       "id": "classic_ui",
       "name": "ClassicUI",
       "author": "@sterepando",
@@ -2522,28 +2918,6 @@
       "versions": {
         "1.0": {
           "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/unlimited_rounds/unlimited_rounds_v1.0.plugin"
-        }
-      }
-    },
-    {
-      "id": "quanta",
-      "name": "Quanta!",
-      "author": "@luvztroy",
-      "version": "1.0.1",
-      "icon": "luvztroyIcons/0",
-      "description": "Tweak it like we intended!",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/quanta.eaf",
-      "hash": "ce6ae539c48927b7819e33d696c6b85bd68e86ce11aecb937a2bd16f8949c1c2",
-      "app_version": ">=13.1.1",
-      "tags": [
-        [
-          "Customization",
-          "key_avatar_backgroundViolet"
-        ]
-      ],
-      "versions": {
-        "1.0.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/quanta/quanta_v1.0.0.eaf"
         }
       }
     },
@@ -3311,34 +3685,6 @@
           "key_avatar_backgroundViolet"
         ]
       ]
-    },
-    {
-      "id": "attach_gallery_grid",
-      "name": "Attach Gallery Grid",
-      "author": "@qe4ank & Gemini Argon",
-      "version": "1.4.50",
-      "icon": "animasha_emoji/16",
-      "description": "Сетка галереи вложений, стикеров, GIF и эмодзи: масштабирование колонок жестом щипка, квадратные ячейки, раскрытие клавиатуры свайпом вверх и сортировка медиа в скрепке.\n\nКак пользоваться:\n• Сведите или разведите два пальца (щипок) на сетке фото, стикеров, GIF или эмодзи для изменения количества колонок.\n• Проведите пальцем вверх у верхнего края клавиатуры, чтобы раскрыть её на весь экран (свайп вниз сворачивает обратно).\n• В меню скрепки (три точки) доступна быстрая сортировка фото по дате, размеру и типу.\n• Дополнительные параметры сетки и анимаций настраиваются в настройках плагина.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/attach_gallery_grid.plugin",
-      "hash": "0e4fc3124e6bab64190255065aa799a363a3624316a894f931670f023a658a72",
-      "app_version": ">=13.1.1",
-      "tags": [
-        [
-          "Customization",
-          "key_avatar_backgroundViolet"
-        ]
-      ],
-      "versions": {
-        "1.1.1": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/attach_gallery_grid/attach_gallery_grid_v1.1.1.plugin"
-        },
-        "1.1.4": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/attach_gallery_grid/attach_gallery_grid_v1.1.4.plugin"
-        },
-        "1.4.46": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/attach_gallery_grid/attach_gallery_grid_v1.4.46.plugin"
-        }
-      }
     },
     {
       "id": "ios_overscroll",
@@ -5160,28 +5506,6 @@
       }
     },
     {
-      "id": "music_tab",
-      "name": "Music Tab",
-      "author": "@akresik",
-      "version": "1.1.0",
-      "icon": "Clawde/40",
-      "description": "Заменяет кнопку «Контакты» на главном экране кнопкой «Музыка». По нажатию открывается последняя или первая музыка из Избранного или из выбранного чата, либо трек из профиля.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/music_tab.plugin",
-      "hash": "9efb91906d808e41fe012d076a46cb93ddd923d98946804b5491f05fef087624",
-      "app_version": ">=13.1.1",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ],
-      "versions": {
-        "1.0.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/music_tab/music_tab_v1.0.0.plugin"
-        }
-      }
-    },
-    {
       "id": "subtitles_plus",
       "name": "Subtitles+",
       "author": "@kovidoff",
@@ -5212,23 +5536,6 @@
         [
           "Customization",
           "key_avatar_backgroundViolet"
-        ]
-      ]
-    },
-    {
-      "id": "profile_info",
-      "name": "Profile Info",
-      "author": "@akresik",
-      "version": "1.0.0",
-      "icon": "Clawde/65",
-      "description": "Информация о профиле по команде .pi и битва профилей .pb: ИИ оценивает участников и называет победителя. Работает по ответу, юзернейму или ID.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/profile_info.plugin",
-      "hash": "69076df05ba89c804d0b9e944c1ecc17ed6b69e9eb0f9051c7c57ffef6722792",
-      "app_version": ">=12.10.6",
-      "tags": [
-        [
-          "Fun",
-          "key_avatar_background2Cyan"
         ]
       ]
     },
@@ -6796,31 +7103,6 @@
       ]
     },
     {
-      "id": "account_hider",
-      "name": "AccountHider",
-      "author": "@RnPlugins",
-      "version": "1.0.3",
-      "icon": "RnDev/37",
-      "description": "Скрывает аккаунты из списков. Зажми «Аккаунт» в настройках, 2 раза тапни по профилю в навигации или зажми стрелку в боковом меню.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/account_hider.plugin",
-      "hash": "bf5153b03ca70f3d3127c2a3fb896b69e38c7c370519868512d48609bac7276f",
-      "app_version": ">=12.10.6",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ],
-      "versions": {
-        "1.0.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/account_hider/account_hider_v1.0.0.plugin"
-        },
-        "1.0.1": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/account_hider/account_hider_v1.0.1_1.plugin"
-        }
-      }
-    },
-    {
       "id": "memory_monitor_pro",
       "name": "Memory Monitor Pro",
       "author": "@chestertech",
@@ -6991,23 +7273,6 @@
       "description": "Действие по нажатию на заголовок exteraGram",
       "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/plugins_menu.plugin",
       "hash": "eaa6a095e3f70171345719a1e9240b0a81c0555e5eb5aef7ca2761e1d116b11e",
-      "app_version": ">=12.10.6",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ]
-    },
-    {
-      "id": "del_my_msgs",
-      "name": "Delete My Messages",
-      "author": "@akresik",
-      "version": "1.1.0",
-      "icon": "SpottyAndPersikAnimated/6",
-      "description": "Добавляет в меню чата кнопку, которая удаляет все ваши сообщения в текущем чате (с запросом подтверждения).",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/del_my_msgs.plugin",
-      "hash": "7583f39da01111868ff78d6c5149d38a02a75fea6739e52e4b4ad9f64540dfea",
       "app_version": ">=12.10.6",
       "tags": [
         [
@@ -8895,28 +9160,6 @@
       "versions": {
         "2.2.0": {
           "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/animtou/animtou_v2.2.0.plugin"
-        }
-      }
-    },
-    {
-      "id": "uname-in-name",
-      "name": "UserName-In-Name",
-      "author": "@n08i40k_extera",
-      "version": "1.1.0",
-      "icon": "LedScreenEmoji/47",
-      "description": "Отображение юзернейма в имени пользователя по заданному шаблону",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/uname-in-name.plugin",
-      "hash": "00467ef1057c66bae747bf7e00c27db27f9aedf6617d8b64a5950d85f1ccc5dc",
-      "app_version": ">=12.1.1",
-      "tags": [
-        [
-          "Customization",
-          "key_avatar_backgroundViolet"
-        ]
-      ],
-      "versions": {
-        "1.0.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/uname-in-name/uname-in-name_v1.0.0.plugin"
         }
       }
     },
@@ -11638,28 +11881,6 @@
         },
         "2.0": {
           "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/ExteraRSS/ExteraRSS.plugin"
-        }
-      }
-    },
-    {
-      "id": "mnd_global_sf_font",
-      "name": "Global Fonts",
-      "author": "@swagnonher & @KangelPlugins",
-      "version": "1.2",
-      "icon": "LostChocolateFlamingo_by_fStikBot/51",
-      "description": "Применяет выбранный шрифт ко всему интерфейсу Telegram. Включает магазин шрифтов Google Fonts.\nТребования: exteraGram/AyuGram 12.1.1 или выше\n\nApplies the selected font to the entire Telegram interface. Includes the Google Fonts store.\nRequirements: exteraGram/AyuGram 12.1.1 or higher",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/SFGlobalFont.plugin",
-      "hash": "845d7467defb6f9460f859fbc9c3f22307f4e6a1d0ad7537d825314c59997076",
-      "app_version": ">=12.1.1",
-      "tags": [
-        [
-          "Customization",
-          "key_avatar_backgroundViolet"
-        ]
-      ],
-      "versions": {
-        "1.1.1": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/mnd_global_sf_font/SFGlobalFont.plugin"
         }
       }
     },
