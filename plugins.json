@@ -1,6 +1,30 @@
 {
   "plugins": [
     {
+      "id": "round_cam_pixel",
+      "name": "Round Cam Fix (Pixel)",
+      "author": "@b1opsiya",
+      "version": "1.2.6",
+      "description": "RU: Фикс камеры кружков для Google Pixel.\n• Фронталка не обрезает кадр при 60 FPS и стабилизации\n• Не открывшаяся камера перезапускается сама\n• Запись не замирает раз в 10 секунд\n• Бесшовное переключение и кружок с двух камер сразу выключены: с ними на Pixel 11 Pro камера может упасть посреди записи. Вернуть можно в настройках плагина\nКак включить: Настройки exteraGram → Чаты → Камера, тип камеры Camera X. Чтобы была разница, включите там же «Расширенный диапазон FPS» (60 FPS).\nПроверен на Pixel 11 Pro с AyuGram 13.5.0, по отзывам работает на Pixel 8 и 9. Если что-то не так, пришлите @b1opsiya журнал из настроек плагина.\n\nEN: Video message camera fix for Google Pixel.\n• The front camera does not crop the frame with 60 FPS and stabilization on\n• A camera that failed to open restarts by itself\n• Recording does not freeze every 10 seconds\n• Seamless switching and recording with both cameras at once are turned off: on Pixel 11 Pro they can crash the camera while recording. You can bring them back in the plugin settings\nHow to enable: exteraGram Preferences → Chats → Camera, set Camera Type to Camera X. To see the difference, turn on Extended FPS Range (60 FPS) there too.\nTested on a Pixel 11 Pro with AyuGram 13.5.0, works on Pixel 8 and 9 according to users. If something is wrong, send the log from the plugin settings to @b1opsiya.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/round_cam_pixel.plugin",
+      "hash": "8a3808ed9985b31e895fa9eecc9be15058224ba5e857f437c12a1b8799fdadc8",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ],
+      "versions": {
+        "1.2": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/round_cam_pixel/round_cam_pixel_v1.2.plugin"
+        },
+        "1.2.2": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/round_cam_pixel/round_cam_pixel_v1.2.2.plugin"
+        }
+      }
+    },
+    {
       "id": "custom_profile",
       "name": "Custom Profile",
       "author": "@RoflPlugins",
@@ -1460,27 +1484,6 @@
       "versions": {
         "1.0.0": {
           "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/headerly_m3e/headerly_m3e_v1.0.0.eaf"
-        }
-      }
-    },
-    {
-      "id": "round_cam_pixel",
-      "name": "Round Cam Fix (Pixel)",
-      "author": "@b1opsiya",
-      "version": "1.2.2",
-      "description": "RU: Фикс камеры кружков для Google Pixel.\n• Фронталка не обрезает кадр при 60 FPS и стабилизации\n• Не открывшаяся камера перезапускается сама\n• Запись не замирает раз в 10 секунд\n• Кнопка телевика стоит на 5× (в AyuGram)\n• Бесшовное переключение выключено: с ним на Pixel 11 Pro камера может упасть посреди записи\nКак включить: Настройки exteraGram → Чаты → Камера, тип камеры Camera X. Чтобы была разница, включите там же «Расширенный диапазон FPS» (60 FPS).\nСделан на Pixel 11 Pro с AyuGram 13.1.1, по отзывам работает на Pixel 8 и 9. Если что-то не так, пришлите @b1opsiya журнал из настроек плагина.\n\nEN: Video message camera fix for Google Pixel.\n• The front camera does not crop the frame with 60 FPS and stabilization on\n• A camera that failed to open restarts by itself\n• Recording does not freeze every 10 seconds\n• The telephoto button is at 5× (in AyuGram)\n• Seamless switching is turned off: on Pixel 11 Pro it can crash the camera while recording\nHow to enable: exteraGram Preferences → Chats → Camera, set Camera Type to Camera X. To see the difference, turn on Extended FPS Range (60 FPS) there too.\nMade on a Pixel 11 Pro with AyuGram 13.1.1, works on Pixel 8 and 9 according to users. If something is wrong, send the log from the plugin settings to @b1opsiya.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/round_cam_pixel.plugin",
-      "hash": "633bd0cfe9fe546df96feb393c459786c36ec91f304aad7bf5c0e550747af712",
-      "app_version": ">=13.1.1",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ],
-      "versions": {
-        "1.2": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/round_cam_pixel/round_cam_pixel_v1.2.plugin"
         }
       }
     },
