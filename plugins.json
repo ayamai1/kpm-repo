@@ -1,6 +1,28 @@
 {
   "plugins": [
     {
+      "id": "save_to_topic",
+      "name": "Save to Topic",
+      "author": "@mm1v_plug",
+      "version": "1.0.2",
+      "icon": "mm1v_plug/4",
+      "description": "Быстрое сохранение сообщений и альбомов в топики форумов и обычные каналы из меню сообщения или режима выделения. Поддержка нескольких целей одновременно, создание тем и форумов.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/save_to_topic.eaf",
+      "hash": "a88853922bdfb871bf8b28f76f7de051e061ea5d34287139aafbebc8dd1b30e3",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ],
+      "versions": {
+        "1.0.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/save_to_topic/save_to_topic_v1.0.0.eaf"
+        }
+      }
+    },
+    {
       "id": "visual_ecstasy",
       "name": "Visual Ecstasy",
       "author": "@HzzzPlugins <- @exoseo",
@@ -1145,23 +1167,6 @@
         [
           "Informational",
           "key_color_lightblue"
-        ]
-      ]
-    },
-    {
-      "id": "save_to_topic",
-      "name": "Save to Topic",
-      "author": "@mm1v_plug",
-      "version": "1.0.0",
-      "icon": "mm1v_plug/4",
-      "description": "Быстрое сохранение сообщений в топики выбранной группы-форума из меню сообщения или режима выделения. Поддержка альбомов, создание тем и форумов.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/save_to_topic.eaf",
-      "hash": "a6352381a795bb9ebaa402ebb8868a927acf20be04aa88f0815e80cc9364ea69",
-      "app_version": ">=13.1.1",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
         ]
       ]
     },
