@@ -1,6 +1,43 @@
 {
   "plugins": [
     {
+      "id": "wiki_search",
+      "name": "Wikipedia Search",
+      "author": "@exteraDev, fixed by @Slowmyy",
+      "version": "3.0",
+      "icon": "exteraDevPlugins/1",
+      "description": "Wikipedia article search with .wiki [query]",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/wiki_search.eaf",
+      "hash": "0dd29bd3b43cc2eb7f03c618eccfd52a86b7e9d59fb393bec70a2c20fea69d2b",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Informational",
+          "key_color_lightblue"
+        ]
+      ],
+      "versions": {
+        "unknown": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/wiki_search/wiki_search.plugin"
+        },
+        "1.2": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/wiki_search/wiki_search_v1.2.plugin"
+        },
+        "2.4": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/wiki_search/wiki_search_v2.4.plugin"
+        },
+        "2.5": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/wiki_search/wiki_search_v2.5.plugin"
+        },
+        "2.6": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/wiki_search/wiki_search_v2.6.eaf"
+        },
+        "2.9": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/wiki_search/wiki_search_v2.9.eaf"
+        }
+      }
+    },
+    {
       "id": "save_to_topic",
       "name": "Save to Topic",
       "author": "@mm1v_plug",
@@ -5471,40 +5508,6 @@
         },
         "3.0.1": {
           "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/re_extera_dex/re_extera_dex_v3.0.1.plugin"
-        }
-      }
-    },
-    {
-      "id": "wiki_search",
-      "name": "Wikipedia Search",
-      "author": "@exteraDev, fixed by @Slowmyy",
-      "version": "2.9",
-      "icon": "exteraDevPlugins/1",
-      "description": "Поиск .wiki [term] с выбором языка из списка",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/wiki_search.eaf",
-      "hash": "6d79b61a3536e079cef4a180ba63d75f610f511ebb77c8559d89bd66da946778",
-      "app_version": ">=12.10.6",
-      "tags": [
-        [
-          "Informational",
-          "key_color_lightblue"
-        ]
-      ],
-      "versions": {
-        "unknown": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/wiki_search/wiki_search.plugin"
-        },
-        "1.2": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/wiki_search/wiki_search_v1.2.plugin"
-        },
-        "2.4": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/wiki_search/wiki_search_v2.4.plugin"
-        },
-        "2.5": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/wiki_search/wiki_search_v2.5.plugin"
-        },
-        "2.6": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/wiki_search/wiki_search_v2.6.eaf"
         }
       }
     },
