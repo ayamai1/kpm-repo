@@ -1,6 +1,155 @@
 {
   "plugins": [
     {
+      "id": "forward_plus",
+      "name": "Forward Plus",
+      "author": "@zxplugins",
+      "version": "1.2.1",
+      "icon": "UtyaDuckFull/37",
+      "description": "Редактирование пересылаемых сообщений, ответ при пересылке и скрепка при вводе.\nEdit forwarded messages, reply while forwarding, and keep the attach button while typing.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/forward_plus.plugin",
+      "hash": "ed283b48c2323d5e3cb84183bb1bf24dc7f790e86f03fcf90e8adb7f370fec38",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Informational",
+          "key_color_lightblue"
+        ]
+      ],
+      "versions": {
+        "1.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/forward_plus/forward_plus_v1.0.plugin"
+        },
+        "1.1": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/forward_plus/forward_plus_v1.1.plugin"
+        },
+        "1.2": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/forward_plus/forward_plus_v1.2.plugin"
+        }
+      }
+    },
+    {
+      "id": "circlet",
+      "name": "Circlet",
+      "author": "@zxplugins",
+      "version": "3.1.1",
+      "icon": "UtyaDuckFull/49",
+      "description": "Видео в кружок и аудио в ГС: формы кружков с плавной анимацией и авто-переключением, превью, кадрирование, скорость 0.1–10x, вырезка и звук.\nVideos to circles & audio to voice: morphing circle shapes with auto-cycle & speed slider, preview, crop, 0.1–10x speed, cuts & audio DSP.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/circlet.plugin",
+      "hash": "1699526b4a705837c98a56a7d0d99dc8e8943eb913265b374f25161744465c57",
+      "app_version": ">=13.5.0",
+      "tags": [
+        [
+          "Utilities",
+          "key_avatar_background2Orange"
+        ]
+      ],
+      "versions": {
+        "1.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circlet/circlet_v1.0.plugin"
+        },
+        "1.1": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circlet/circlet_v1.1.plugin"
+        },
+        "1.2": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circlet/circlet_v1.2.plugin"
+        },
+        "2.1": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circlet/circlet_v2.1.plugin"
+        },
+        "2.2": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circlet/circlet_v2.2.plugin"
+        },
+        "2.3": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circlet/circlet_v2.3.plugin"
+        },
+        "2.4": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circlet/circlet_v2.4.plugin"
+        },
+        "3.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circlet/circlet_v3.0.plugin"
+        },
+        "3.1": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circlet/circlet_v3.1.plugin"
+        }
+      }
+    },
+    {
+      "id": "notif_reaction",
+      "name": "Notification Reaction",
+      "author": "@zxplugins",
+      "version": "1.1.1",
+      "icon": "UtyaDuckFull/55",
+      "description": "Добавляет в уведомление кнопку с эмодзи для быстрой реакции прямо из шторки. Поддерживает быструю реакцию Telegram (включая премиум-эмодзи) или своё эмодзи, индивидуальные настройки для каждого аккаунта в отдельном окне и переключение режима прочтения.\n\nAdds an emoji reaction button directly to message notifications. Supports Telegram's default quick reaction (including Premium emoji) or a custom emoji, per-account settings in a BottomSheet, and reliable multi-account read marking.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/notif_reaction.plugin",
+      "hash": "c4e0beaf361ed296272af064918d5f1ef4b946ced009faa1bdab3b9e3d0bb9e2",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Informational",
+          "key_color_lightblue"
+        ]
+      ],
+      "versions": {
+        "1.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/notif_reaction/notif_reaction_v1.0.plugin"
+        }
+      }
+    },
+    {
+      "id": "message_cleaner",
+      "name": "Message Cleaner",
+      "author": "@zxplugins",
+      "version": "1.7.1",
+      "icon": "UtyaDuckFull/60",
+      "description": "Массовая очистка ваших сообщений и снятие собственных реакций по чатам и каналам с фильтрами по всем категориям, списком исключений, продолжением после сбоя, сворачиваемым фоновым индикатором и нативной поддержкой re:extera и AyuGram. Также доступно в меню ⋮ открытого чата.\n\nBulk-deletes your messages and removes your own reactions across chats and channels with full category/reaction filters, persistent chat exclusions, crash resume, minimizable background progress overlay, and native re:extera & AyuGram support. Also available in the ⋮ menu of an open chat.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/message_cleaner.plugin",
+      "hash": "eb3023d2be25530dc01bfd2514dc8eb6cdddd0524ef6e4bac5d7a9cf8cb1d440",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Messages",
+          "key_avatar_backgroundGreen"
+        ]
+      ],
+      "versions": {
+        "1.0": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/message_cleaner/message_cleaner_v1.0.plugin"
+        },
+        "1.1": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/message_cleaner/message_cleaner_v1.1.plugin"
+        },
+        "1.2": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/message_cleaner/message_cleaner_v1.2.plugin"
+        },
+        "1.5": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/message_cleaner/message_cleaner_v1.5.plugin"
+        }
+      }
+    },
+    {
+      "id": "expressive_pixel_motion",
+      "name": "Expressive Pixel Motion",
+      "author": "@cryptoxmaple",
+      "version": "4.1",
+      "icon": "materialexpressive/57",
+      "description": "[RU] Умные анимации под каждый значок: пресеты, вспышки, искры, волны и тактильный отклик. [EN] Icon-adaptive tap animations with presets, bursts, sparkles, ripples, and haptics.",
+      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/expressive_pixel_motion.plugin",
+      "hash": "95b68ac3ddf4a449fc046cd4fa24a1f775c8801b827997bb4c95925590ea95c0",
+      "app_version": ">=13.1.1",
+      "tags": [
+        [
+          "Customization",
+          "key_avatar_backgroundViolet"
+        ]
+      ],
+      "versions": {
+        "3.4": {
+          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/expressive_pixel_motion/expressive_pixel_motion_v3.4.plugin"
+        }
+      }
+    },
+    {
       "id": "iphone_like_Portret",
       "name": "iPhone Like Portret",
       "author": "@dekma0091 && @DefinitelyNotDekma",
@@ -346,31 +495,6 @@
       ]
     },
     {
-      "id": "forward_plus",
-      "name": "Forward Plus",
-      "author": "@zxplugins",
-      "version": "1.2",
-      "icon": "UtyaDuckFull/37",
-      "description": "Редактирование пересылаемых сообщений, ответ при пересылке и скрепка при вводе.\nEdit forwarded messages, reply while forwarding, and keep the attach button while typing.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/forward_plus.plugin",
-      "hash": "b4481d72ed103c512c4e5edbd2b05d05d796b7851f0332753b9b71afc2be3b53",
-      "app_version": ">=13.5.0",
-      "tags": [
-        [
-          "Informational",
-          "key_color_lightblue"
-        ]
-      ],
-      "versions": {
-        "1.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/forward_plus/forward_plus_v1.0.plugin"
-        },
-        "1.1": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/forward_plus/forward_plus_v1.1.plugin"
-        }
-      }
-    },
-    {
       "id": "litegram",
       "name": "LiteGram",
       "author": "fork: @nonPlugins, origin author: @wepinek",
@@ -416,49 +540,6 @@
         },
         "2.1": {
           "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/litegram/litegram_v2.1.plugin"
-        }
-      }
-    },
-    {
-      "id": "circlet",
-      "name": "Circlet",
-      "author": "@zxplugins",
-      "version": "3.1",
-      "icon": "UtyaDuckFull/49",
-      "description": "Видео в кружок и аудио в ГС: формы кружков с плавной анимацией и авто-переключением, превью, кадрирование, скорость 0.1–10x, вырезка и звук.\nVideos to circles & audio to voice: morphing circle shapes with auto-cycle & speed slider, preview, crop, 0.1–10x speed, cuts & audio DSP.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/circlet.plugin",
-      "hash": "d8e2e9342948f120ce356d0eb90d1792f6b10a8a5c175a5b4bf1f63254c31173",
-      "app_version": ">=13.5.0",
-      "tags": [
-        [
-          "Utilities",
-          "key_avatar_background2Orange"
-        ]
-      ],
-      "versions": {
-        "1.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circlet/circlet_v1.0.plugin"
-        },
-        "1.1": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circlet/circlet_v1.1.plugin"
-        },
-        "1.2": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circlet/circlet_v1.2.plugin"
-        },
-        "2.1": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circlet/circlet_v2.1.plugin"
-        },
-        "2.2": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circlet/circlet_v2.2.plugin"
-        },
-        "2.3": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circlet/circlet_v2.3.plugin"
-        },
-        "2.4": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circlet/circlet_v2.4.plugin"
-        },
-        "3.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/circlet/circlet_v3.0.plugin"
         }
       }
     },
@@ -939,23 +1020,6 @@
       "description": "Переносит истории из шапки списка чатов в боковое меню.\n\nКак пользоваться: боковое меню → «Истории» → нажмите. Закрыть список: свайп вправо, жест «назад» или нажатие в пустое место.\n\nВ настройках: скрытие в шапке и архиве, архивные истории в списке, размытие. После изменения настроек шапки перезапустите приложение.",
       "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/stories_drawer.plugin",
       "hash": "83469c11576cd23f3021c190333438b91900c68401cddea43f75e5414d8225c6",
-      "app_version": ">=13.1.1",
-      "tags": [
-        [
-          "Customization",
-          "key_avatar_backgroundViolet"
-        ]
-      ]
-    },
-    {
-      "id": "expressive_pixel_motion",
-      "name": "Expressive Pixel Motion",
-      "author": "@cryptoxmaple",
-      "version": "3.4",
-      "icon": "materialexpressive/57",
-      "description": "[RU] Анимации значков при нажатии, подбираются под твой икон-пак. [EN] Icon tap animations that adapt to your icon pack.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/expressive_pixel_motion.plugin",
-      "hash": "bdffbdfe4aaf54301319d6d6446e91c2d2220af215d4d3df5a65e224cb7f02d4",
       "app_version": ">=13.1.1",
       "tags": [
         [
@@ -2342,34 +2406,6 @@
       ]
     },
     {
-      "id": "message_cleaner",
-      "name": "Message Cleaner",
-      "author": "@zxplugins",
-      "version": "1.5",
-      "icon": "UtyaDuckFull/60",
-      "description": "Массовая очистка ваших сообщений в чатах с поддержкой фильтров по всем категориям (текст, текст с медиа, фото, видео, GIF, стикеры, голосовые, кружочки, музыка, файлы, премиум-эмодзи, ссылки, геометки, контакты, опросы, пересланные и др.) и по реакциям, а также полной очисткой в re:extera. Также доступно в меню ⋮ открытого чата.\n\nBulk-deletes your messages across chats with filtering by all content categories (text, captioned media, photos, videos, GIFs, stickers, voice, video notes, audio, files, premium emoji, links, locations, contacts, polls, forwards, etc.) and reactions, plus full re:extera purge support. Also available in the ⋮ menu of an open chat.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/message_cleaner.plugin",
-      "hash": "8d88eb59d81c3954aef44d39e154f18ea4e86a2b7ae22f44931cf3e3b3afe905",
-      "app_version": ">=13.1.1",
-      "tags": [
-        [
-          "Messages",
-          "key_avatar_backgroundGreen"
-        ]
-      ],
-      "versions": {
-        "1.0": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/message_cleaner/message_cleaner_v1.0.plugin"
-        },
-        "1.1": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/message_cleaner/message_cleaner_v1.1.plugin"
-        },
-        "1.2": {
-          "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/legacy_versions/message_cleaner/message_cleaner_v1.2.plugin"
-        }
-      }
-    },
-    {
       "id": "mdplayer_mini",
       "name": "MDPlayer Mini",
       "author": "@shaeply",
@@ -2908,23 +2944,6 @@
         [
           "Customization",
           "key_avatar_backgroundViolet"
-        ]
-      ]
-    },
-    {
-      "id": "notif_reaction",
-      "name": "Notification Reaction",
-      "author": "@zxplugins",
-      "version": "1.0",
-      "icon": "UtyaDuckFull/46",
-      "description": "Добавляет в уведомление кнопку с эмодзи для быстрой реакции прямо из шторки. Поддерживает быструю реакцию Telegram (включая премиум-эмодзи) или своё эмодзи, индивидуальные настройки для каждого аккаунта в отдельном окне и переключение режима прочтения.\n\nAdds an emoji reaction button directly to message notifications. Supports Telegram's default quick reaction (including Premium emoji) or a custom emoji, per-account settings in a BottomSheet, and reliable multi-account read marking.",
-      "link": "https://raw.githubusercontent.com/Kangel-Plugins/Plugins-Store/main/Plugins/notif_reaction.plugin",
-      "hash": "45aafa5b9011b9a718166a7cf0e205bf49594d729c318cb836a28b21f7129a14",
-      "app_version": ">=13.2.2",
-      "tags": [
-        [
-          "Informational",
-          "key_color_lightblue"
         ]
       ]
     },
